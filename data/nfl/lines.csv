@@ -4809,10 +4809,10 @@ game_id,season,week,date,home_team,away_team,provider,spread_home,spread_open,to
 2026_12_WAS_ARI,2026,12,2026-11-29,ARI,WAS,nflverse_close,6.0,,41.5,,252.0,-310.0,1
 2026_12_CAR_TB,2026,12,2026-11-30,TB,CAR,nflverse_close,-3.5,,43.5,,-190.0,159.0,1
 2026_13_KC_LA,2026,13,2026-12-03,LA,KC,nflverse_close,2.5,,42.5,,110.0,-130.0,1
-2026_13_BUF_NE,2026,13,2026-12-06,NE,BUF,nflverse_close,9.5,,42.5,,376.0,-489.0,1
+2026_13_BUF_NE,2026,13,2026-12-06,NE,BUF,nflverse_close,9.5,,42.5,,374.0,-486.0,1
 2026_13_CAR_MIN,2026,13,2026-12-06,MIN,CAR,nflverse_close,-6.5,,43.5,,-270.0,221.0,1
 2026_13_CIN_CLE,2026,13,2026-12-06,CLE,CIN,nflverse_close,6.5,,42.5,,250.0,-307.0,1
-2026_13_DET_ATL,2026,13,2026-12-06,ATL,DET,nflverse_close,5.5,,54.5,,213.0,-260.0,1
+2026_13_DET_ATL,2026,13,2026-12-06,ATL,DET,nflverse_close,5.5,,54.5,,213.0,-259.0,1
 2026_13_GB_NO,2026,13,2026-12-06,NO,GB,nflverse_close,6.5,,43.5,,247.0,-304.0,1
 2026_13_HOU_PIT,2026,13,2026-12-06,PIT,HOU,nflverse_close,2.5,,39.5,,116.0,-136.0,1
 2026_13_JAX_CHI,2026,13,2026-12-06,CHI,JAX,nflverse_close,-3.5,,46.5,,-184.0,155.0,1
