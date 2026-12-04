@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "sport": "nfl",
   "break_even": 51.75,
   "venue": "kalshi_taker",
@@ -15,14 +15,14 @@
       "clv": null
     },
     "all_games": {
-      "n": 179,
+      "n": 180,
       "wins": 87,
-      "losses": 92,
+      "losses": 93,
       "pushes": 0,
-      "win_pct": 48.6,
+      "win_pct": 48.3,
       "units": 0.0,
       "roi": 0.0,
-      "clv": -0.26
+      "clv": -0.27
     },
     "last2weeks": {
       "n": 0,
@@ -34,18 +34,18 @@
       "roi": 0.0,
       "clv": null
     },
-    "mae": 10.54,
+    "mae": 10.57,
     "by_edge": [
       {
         "bucket": "0-1",
-        "n": 57,
+        "n": 58,
         "wins": 27,
-        "losses": 30,
+        "losses": 31,
         "pushes": 0,
-        "win_pct": 47.4,
+        "win_pct": 46.6,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.07
+        "clv": -0.09
       },
       {
         "bucket": "1-2",
@@ -105,11 +105,11 @@
       "clv": -0.75
     },
     "all_games": {
-      "n": 179,
+      "n": 180,
       "wins": 80,
-      "losses": 93,
+      "losses": 94,
       "pushes": 6,
-      "win_pct": 46.2,
+      "win_pct": 46.0,
       "units": -0.36,
       "roi": -100.0,
       "clv": -0.18
@@ -124,7 +124,7 @@
       "roi": -100.0,
       "clv": -0.75
     },
-    "mae": 9.34,
+    "mae": 9.32,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -161,14 +161,14 @@
       },
       {
         "bucket": "3-5",
-        "n": 22,
+        "n": 23,
         "wins": 10,
-        "losses": 12,
+        "losses": 13,
         "pushes": 0,
-        "win_pct": 45.5,
+        "win_pct": 43.5,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.66
+        "clv": -0.63
       },
       {
         "bucket": "5-7",
@@ -291,14 +291,23 @@
       "played": 0,
       "cum_total": 0.0,
       "cum_spread": -0.36
+    },
+    {
+      "week": 13,
+      "games": 1,
+      "total_units": 0.0,
+      "spread_units": 0.0,
+      "played": 0,
+      "cum_total": 0.0,
+      "cum_spread": -0.36
     }
   ],
   "teasers": {
-    "legs": 32,
-    "wins": 25,
+    "legs": 33,
+    "wins": 26,
     "losses": 7,
-    "win_pct": 78.1,
+    "win_pct": 78.8,
     "break_even": 73.9,
-    "two_team_ev": 11.9
+    "two_team_ev": 13.8
   }
 }

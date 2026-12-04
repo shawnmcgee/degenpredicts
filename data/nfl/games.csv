@@ -4818,7 +4818,7 @@ game_id,season,week,season_type,playoff_round,date,tip_et,kickoff_utc,start_time
 2026_13_JAX_CHI,2026,13,REG,0,2026-12-06,"Sun Dec 06, 1:00 PM",2026-12-06T13:00:00-05:00,False,Sunday,CHI,JAX,,,,,False,False,NFC North,AFC South,10.0,7.0,outdoors,grass,,,CHI98,Caleb Williams,Trevor Lawrence,False
 2026_13_LAC_TB,2026,13,REG,0,2026-12-06,"Sun Dec 06, 1:00 PM",2026-12-06T13:00:00-05:00,False,Sunday,TB,LAC,,,,,False,False,NFC South,AFC West,6.0,7.0,outdoors,grass,,,TAM00,Baker Mayfield,DJ Uiagalelei,False
 2026_13_MIA_DEN,2026,13,REG,0,2026-12-06,"Sun Dec 06, 4:05 PM",2026-12-06T16:05:00-05:00,False,Sunday,DEN,MIA,,,,,False,False,AFC West,AFC East,9.0,7.0,outdoors,grass,,,DEN00,Bo Nix,Kyle McCord,False
-2026_13_PHI_ARI,2026,13,REG,0,2026-12-06,"Sun Dec 06, 4:05 PM",2026-12-06T16:05:00-05:00,False,Sunday,ARI,PHI,,,,,False,False,NFC West,NFC East,7.0,10.0,,grass,,,PHO00,Carson Beck,Joe Milton III,False
+2026_13_PHI_ARI,2026,13,REG,0,2026-12-06,"Sun Dec 06, 4:05 PM",2026-12-06T16:05:00-05:00,False,Sunday,ARI,PHI,,,,,False,False,NFC West,NFC East,7.0,10.0,,grass,,,PHO00,Kedon Slovis,Joe Milton III,False
 2026_13_SF_NYG,2026,13,REG,0,2026-12-06,"Sun Dec 06, 1:00 PM",2026-12-06T13:00:00-05:00,False,Sunday,NYG,SF,,,,,False,False,NFC East,NFC West,7.0,7.0,outdoors,fieldturf,,,NYC01,J.J. McCarthy,Brock Purdy,False
 2026_13_WAS_TEN,2026,13,REG,0,2026-12-06,"Sun Dec 06, 1:00 PM",2026-12-06T13:00:00-05:00,False,Sunday,TEN,WAS,,,,,False,False,AFC South,NFC East,7.0,7.0,outdoors,grass,,,NAS00,Cam Ward,Jayden Daniels,False
 2026_13_DAL_SEA,2026,13,REG,0,2026-12-07,"Mon Dec 07, 8:15 PM",2026-12-07T20:15:00-05:00,False,Monday,SEA,DAL,,,,,False,False,NFC West,NFC East,8.0,11.0,outdoors,fieldturf,,,SEA00,Sam Darnold,Dak Prescott,False
