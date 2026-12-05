@@ -29622,9 +29622,9 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401869542,2026,14,regular,2026-12-04,False,"Fri Dec 04, 8:00 PM",Boise State,San Diego State,28.0,17.0,45.0,11.0,False,False,Pac-12,Pac-12,True,2026-12-04T20:00:00-05:00,Fri,fbs,fbs
 401869546,2026,14,regular,2026-12-04,False,"Fri Dec 04, 7:00 PM",Georgia Southern,Louisiana Tech,41.0,17.0,58.0,24.0,False,False,Sun Belt,Sun Belt,True,2026-12-04T19:00:00-05:00,Fri,fbs,fbs
 401874049,2026,14,regular,2026-12-04,False,"Fri Dec 04, 9:00 PM",New Mexico,North Dakota State,30.0,27.0,57.0,3.0,False,False,Mountain West,Mountain West,True,2026-12-04T21:00:00-05:00,Fri,fbs,fbs
-401858318,2026,14,regular,2026-12-05,False,"Sat Dec 05, 12:00 PM",Miami,Wake Forest,,,,,True,False,ACC,ACC,False,2026-12-05T12:00:00-05:00,Sat,fbs,fbs
+401858318,2026,14,regular,2026-12-05,False,"Sat Dec 05, 12:00 PM",Miami,Wake Forest,31.0,34.0,65.0,-3.0,True,False,ACC,ACC,True,2026-12-05T12:00:00-05:00,Sat,fbs,fbs
 401869532,2026,14,regular,2026-12-05,False,"Sat Dec 05, 8:00 PM",UTSA,North Texas,,,,,False,False,American Athletic,American Athletic,False,2026-12-05T20:00:00-05:00,Sat,fbs,fbs
 401869534,2026,14,regular,2026-12-05,False,"Sat Dec 05, 8:00 PM",Indiana,UCLA,,,,,True,False,Big Ten,Big Ten,False,2026-12-05T20:00:00-05:00,Sat,fbs,fbs
-401869536,2026,14,regular,2026-12-05,False,"Sat Dec 05, 12:00 PM",Buffalo,Toledo,,,,,True,False,Mid-American,Mid-American,False,2026-12-05T12:00:00-05:00,Sat,fbs,fbs
+401869536,2026,14,regular,2026-12-05,False,"Sat Dec 05, 12:00 PM",Buffalo,Toledo,16.0,17.0,33.0,-1.0,True,False,Mid-American,Mid-American,True,2026-12-05T12:00:00-05:00,Sat,fbs,fbs
 401869545,2026,14,regular,2026-12-05,False,"Sat Dec 05, 4:00 PM",Georgia,Texas,,,,,True,False,SEC,SEC,False,2026-12-05T16:00:00-05:00,Sat,fbs,fbs
 401862844,2026,15,regular,2026-12-12,False,"Sat Dec 12, 3:00 PM",Army,Navy,,,,,True,True,American Athletic,American Athletic,False,2026-12-12T15:00:00-05:00,Sat,fbs,fbs
