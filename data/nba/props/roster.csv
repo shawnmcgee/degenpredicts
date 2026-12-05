@@ -236,10 +236,10 @@ PHX,4888725,Ryan Dunn,0,F
 PHX,5105977,Rasheer Fleming,20,F
 PHX,4278585,Collin Gillespie,12,G
 PHX,4278402,Jordan Goodwin,23,G
-PHX,4437244,Jalen Green,4,G
 PHX,4601023,Oso Ighodaro,11,F
 PHX,3913174,Luke Kennard,8,G
 PHX,5203685,Khaman Maluach,10,C
+PHX,3907497,Dejounte Murray,,G
 PHX,5041953,Koa Peat,18,F
 PHX,4066268,Duop Reath,26,C
 PHX,4592714,Pat Spencer,61,G
@@ -390,6 +390,7 @@ MEM,5112087,Jaylen Wells,0,F
 NOP,4397136,Saddiq Bey,41,F
 NOP,4712862,Malik Dia,8,F
 NOP,5144091,Jeremiah Fears,0,G
+NOP,4437244,Jalen Green,,G
 NOP,5170947,AJ Johnson,14,G
 NOP,4277813,Herbert Jones,2,F
 NOP,3442,DeAndre Jordan,6,C
@@ -398,7 +399,6 @@ NOP,4997538,Karlo Matkovic,17,F
 NOP,4576086,Bryce McGowens,11,G
 NOP,5061589,Yves Missi,21,C
 NOP,4397688,Trey Murphy III,25,F
-NOP,3907497,Dejounte Murray,5,G
 NOP,4703115,Jaron Pierre Jr.,10,G
 NOP,4277956,Jordan Poole,3,G
 NOP,4869780,Derik Queen,22,C
