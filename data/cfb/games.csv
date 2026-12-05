@@ -29617,11 +29617,11 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401871083,2026,13,regular,2026-11-28,False,"Sat Nov 28, 2:00 PM",Middle Tennessee,New Mexico State,49.0,35.0,84.0,14.0,False,True,Conference USA,Conference USA,True,2026-11-28T14:00:00-05:00,Sat,fbs,fbs
 401871102,2026,13,regular,2026-11-28,False,"Sat Nov 28, 1:00 PM",UL Monroe,Marshall,17.0,27.0,44.0,-10.0,False,True,Sun Belt,Sun Belt,True,2026-11-28T13:00:00-05:00,Sat,fbs,fbs
 401871103,2026,13,regular,2026-11-28,False,"Sat Nov 28, 1:00 PM",Old Dominion,Southern Miss,10.0,27.0,37.0,-17.0,False,True,Sun Belt,Sun Belt,True,2026-11-28T13:00:00-05:00,Sat,fbs,fbs
-401869533,2026,14,regular,2026-12-04,False,"Fri Dec 04, 8:00 PM",Utah,Texas Tech,,,,,True,False,Big 12,Big 12,False,2026-12-04T20:00:00-05:00,Fri,fbs,fbs
-401869535,2026,14,regular,2026-12-04,False,"Fri Dec 04, 6:00 PM",Liberty,Jacksonville State,,,,,False,False,Conference USA,Conference USA,False,2026-12-04T18:00:00-05:00,Fri,fbs,fbs
-401869542,2026,14,regular,2026-12-04,False,"Fri Dec 04, 8:00 PM",Boise State,San Diego State,,,,,False,False,Pac-12,Pac-12,False,2026-12-04T20:00:00-05:00,Fri,fbs,fbs
-401869546,2026,14,regular,2026-12-04,False,"Fri Dec 04, 7:00 PM",Georgia Southern,Louisiana Tech,,,,,False,False,Sun Belt,Sun Belt,False,2026-12-04T19:00:00-05:00,Fri,fbs,fbs
-401874049,2026,14,regular,2026-12-04,False,"Fri Dec 04, 9:00 PM",New Mexico,North Dakota State,,,,,False,False,Mountain West,Mountain West,False,2026-12-04T21:00:00-05:00,Fri,fbs,fbs
+401869533,2026,14,regular,2026-12-04,False,"Fri Dec 04, 8:00 PM",Utah,Texas Tech,34.0,33.0,67.0,1.0,True,False,Big 12,Big 12,True,2026-12-04T20:00:00-05:00,Fri,fbs,fbs
+401869535,2026,14,regular,2026-12-04,False,"Fri Dec 04, 6:00 PM",Liberty,Jacksonville State,17.0,20.0,37.0,-3.0,False,False,Conference USA,Conference USA,True,2026-12-04T18:00:00-05:00,Fri,fbs,fbs
+401869542,2026,14,regular,2026-12-04,False,"Fri Dec 04, 8:00 PM",Boise State,San Diego State,28.0,17.0,45.0,11.0,False,False,Pac-12,Pac-12,True,2026-12-04T20:00:00-05:00,Fri,fbs,fbs
+401869546,2026,14,regular,2026-12-04,False,"Fri Dec 04, 7:00 PM",Georgia Southern,Louisiana Tech,41.0,17.0,58.0,24.0,False,False,Sun Belt,Sun Belt,True,2026-12-04T19:00:00-05:00,Fri,fbs,fbs
+401874049,2026,14,regular,2026-12-04,False,"Fri Dec 04, 9:00 PM",New Mexico,North Dakota State,30.0,27.0,57.0,3.0,False,False,Mountain West,Mountain West,True,2026-12-04T21:00:00-05:00,Fri,fbs,fbs
 401858318,2026,14,regular,2026-12-05,False,"Sat Dec 05, 12:00 PM",Miami,Wake Forest,,,,,True,False,ACC,ACC,False,2026-12-05T12:00:00-05:00,Sat,fbs,fbs
 401869532,2026,14,regular,2026-12-05,False,"Sat Dec 05, 8:00 PM",UTSA,North Texas,,,,,False,False,American Athletic,American Athletic,False,2026-12-05T20:00:00-05:00,Sat,fbs,fbs
 401869534,2026,14,regular,2026-12-05,False,"Sat Dec 05, 8:00 PM",Indiana,UCLA,,,,,True,False,Big Ten,Big Ten,False,2026-12-05T20:00:00-05:00,Sat,fbs,fbs
