@@ -29628,3 +29628,35 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401869536,2026,14,regular,2026-12-05,False,"Sat Dec 05, 12:00 PM",Buffalo,Toledo,16.0,17.0,33.0,-1.0,True,False,Mid-American,Mid-American,True,2026-12-05T12:00:00-05:00,Sat,fbs,fbs
 401869545,2026,14,regular,2026-12-05,False,"Sat Dec 05, 4:00 PM",Georgia,Texas,34.0,17.0,51.0,17.0,True,False,SEC,SEC,True,2026-12-05T16:00:00-05:00,Sat,fbs,fbs
 401862844,2026,15,regular,2026-12-12,False,"Sat Dec 12, 3:00 PM",Army,Navy,,,,,True,True,American Athletic,American Athletic,False,2026-12-12T15:00:00-05:00,Sat,fbs,fbs
+401874404,2026,1,postseason,2026-12-15,False,"Tue Dec 15, 9:00 PM",Buffalo,North Texas,,,,,True,False,Mid-American,American Athletic,False,2026-12-15T21:00:00-05:00,Tue,fbs,fbs
+401874295,2026,1,postseason,2026-12-18,False,"Fri Dec 18, 8:00 PM",BYU,Indiana,,,,,False,False,Big 12,Big Ten,False,2026-12-18T20:00:00-05:00,Fri,fbs,fbs
+401874406,2026,1,postseason,2026-12-18,False,"Fri Dec 18, 2:30 PM",Alabama,Cincinnati,,,,,True,False,SEC,Big 12,False,2026-12-18T14:30:00-05:00,Fri,fbs,fbs
+401874296,2026,1,postseason,2026-12-19,False,"Sat Dec 19, 12:00 PM",Tennessee,Iowa,,,,,False,False,SEC,Big Ten,False,2026-12-19T12:00:00-05:00,Sat,fbs,fbs
+401874297,2026,1,postseason,2026-12-19,False,"Sat Dec 19, 3:30 PM",Texas,Boise State,,,,,False,False,SEC,Pac-12,False,2026-12-19T15:30:00-05:00,Sat,fbs,fbs
+401874298,2026,1,postseason,2026-12-19,False,"Sat Dec 19, 7:30 PM",Miami,Texas Tech,,,,,False,False,ACC,Big 12,False,2026-12-19T19:30:00-05:00,Sat,fbs,fbs
+401874407,2026,1,postseason,2026-12-21,False,"Mon Dec 21, 11:00 AM",Middle Tennessee,App State,,,,,True,False,Conference USA,Sun Belt,False,2026-12-21T11:00:00-05:00,Mon,fbs,fbs
+401874408,2026,1,postseason,2026-12-21,False,"Mon Dec 21, 2:30 PM",Texas State,Western Michigan,,,,,True,False,Pac-12,Mid-American,False,2026-12-21T14:30:00-05:00,Mon,fbs,fbs
+401874409,2026,1,postseason,2026-12-22,False,"Tue Dec 22, 1:30 PM",Miami (OH),Delaware,,,,,True,False,Mid-American,Conference USA,False,2026-12-22T13:30:00-05:00,Tue,fbs,fbs
+401874410,2026,1,postseason,2026-12-22,False,"Tue Dec 22, 5:00 PM",Georgia Southern,Toledo,,,,,True,False,Sun Belt,Mid-American,False,2026-12-22T17:00:00-05:00,Tue,fbs,fbs
+401874411,2026,1,postseason,2026-12-22,False,"Tue Dec 22, 8:30 PM",Washington,Arizona State,,,,,True,False,Big Ten,Big 12,False,2026-12-22T20:30:00-05:00,Tue,fbs,fbs
+401874412,2026,1,postseason,2026-12-23,False,"Wed Dec 23, 2:00 PM",Jacksonville State,Louisiana,,,,,True,False,Conference USA,Sun Belt,False,2026-12-23T14:00:00-05:00,Wed,fbs,fbs
+401874413,2026,1,postseason,2026-12-23,False,"Wed Dec 23, 5:30 PM",Air Force,UTSA,,,,,True,False,Mountain West,American Athletic,False,2026-12-23T17:30:00-05:00,Wed,fbs,fbs
+401874414,2026,1,postseason,2026-12-23,False,"Wed Dec 23, 9:00 PM",New Mexico,Liberty,,,,,True,False,Mountain West,Conference USA,False,2026-12-23T21:00:00-05:00,Wed,fbs,fbs
+401874415,2026,1,postseason,2026-12-24,False,"Thu Dec 24, 2:30 PM",Tulane,Wyoming,,,,,True,False,American Athletic,Mountain West,False,2026-12-24T14:30:00-05:00,Thu,fbs,fbs
+401874416,2026,1,postseason,2026-12-24,False,"Thu Dec 24, 7:00 PM",UNLV,San Diego State,,,,,True,False,Mountain West,Pac-12,False,2026-12-24T19:00:00-05:00,Thu,fbs,fbs
+401874417,2026,1,postseason,2026-12-26,False,"Sat Dec 26, 12:00 PM",Northwestern,Virginia,,,,,True,False,Big Ten,ACC,False,2026-12-26T12:00:00-05:00,Sat,fbs,fbs
+401874418,2026,1,postseason,2026-12-26,False,"Sat Dec 26, 2:00 PM",Pittsburgh,James Madison,,,,,True,False,ACC,Sun Belt,False,2026-12-26T14:00:00-05:00,Sat,fbs,fbs
+401874419,2026,1,postseason,2026-12-26,False,"Sat Dec 26, 3:30 PM",North Carolina,Illinois,,,,,True,False,ACC,Big Ten,False,2026-12-26T15:30:00-05:00,Sat,fbs,fbs
+401874422,2026,1,postseason,2026-12-26,False,"Sat Dec 26, 7:30 PM",UCF,Minnesota,,,,,True,False,Big 12,Big Ten,False,2026-12-26T19:30:00-05:00,Sat,fbs,fbs
+401874423,2026,1,postseason,2026-12-28,False,"Mon Dec 28, 2:00 PM",Virginia Tech,Army,,,,,True,False,ACC,American Athletic,False,2026-12-28T14:00:00-05:00,Mon,fbs,fbs
+401874424,2026,1,postseason,2026-12-29,False,"Tue Dec 29, 2:00 PM",South Carolina,East Carolina,,,,,True,False,SEC,American Athletic,False,2026-12-29T14:00:00-05:00,Tue,fbs,fbs
+401874425,2026,1,postseason,2026-12-29,False,"Tue Dec 29, 5:30 PM",Clemson,Oklahoma State,,,,,True,False,ACC,Big 12,False,2026-12-29T17:30:00-05:00,Tue,fbs,fbs
+401874426,2026,1,postseason,2026-12-29,False,"Tue Dec 29, 9:00 PM",Oregon,Houston,,,,,True,False,Big Ten,Big 12,False,2026-12-29T21:00:00-05:00,Tue,fbs,fbs
+401874427,2026,1,postseason,2026-12-30,False,"Wed Dec 30, 11:30 AM",Auburn,Louisville,,,,,True,False,SEC,ACC,False,2026-12-30T11:30:00-05:00,Wed,fbs,fbs
+401874428,2026,1,postseason,2026-12-30,False,"Wed Dec 30, 3:00 PM",Kentucky,Penn State,,,,,True,False,SEC,Big Ten,False,2026-12-30T15:00:00-05:00,Wed,fbs,fbs
+401874429,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 12:00 PM",Nebraska,Florida,,,,,True,False,Big Ten,SEC,False,2026-12-31T12:00:00-05:00,Thu,fbs,fbs
+401874430,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 3:45 PM",Ole Miss,USC,,,,,True,False,SEC,Big Ten,False,2026-12-31T15:45:00-05:00,Thu,fbs,fbs
+401874431,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 7:30 PM",Missouri,Baylor,,,,,True,False,SEC,Big 12,False,2026-12-31T19:30:00-05:00,Thu,fbs,fbs
+401874395,2026,1,postseason,2027-01-02,False,"Sat Jan 02, 7:30 PM",LSU,Iowa State,,,,,True,False,SEC,Big 12,False,2027-01-02T19:30:00-05:00,Sat,fbs,fbs
+401874432,2026,1,postseason,2027-01-02,False,"Sat Jan 02, 12:00 PM",Wisconsin,Oklahoma,,,,,True,False,Big Ten,SEC,False,2027-01-02T12:00:00-05:00,Sat,fbs,fbs
+401874433,2026,1,postseason,2027-01-02,False,"Sat Jan 02, 3:30 PM",Louisiana Tech,Memphis,,,,,True,False,Sun Belt,American Athletic,False,2027-01-02T15:30:00-05:00,Sat,fbs,fbs
