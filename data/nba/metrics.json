@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sport": "nba",
   "break_even": 52.38,
   "venue": "sportsbook",
@@ -16,9 +16,9 @@
       "expected_pct": 49.7
     },
     "all_games": {
-      "n": 321,
-      "wins": 167,
-      "losses": 154,
+      "n": 323,
+      "wins": 168,
+      "losses": 155,
       "pushes": 0,
       "win_pct": 52.0,
       "units": -2.52,
@@ -26,7 +26,7 @@
       "clv": -0.08,
       "expected_pct": 49.9
     },
-    "mae": 10.66,
+    "mae": 10.67,
     "by_edge": [
       {
         "bucket": "0-0.5",
@@ -46,14 +46,14 @@
         "bucket": "0.5-1",
         "lo": 0.5,
         "hi": 1,
-        "n": 90,
-        "wins": 47,
-        "losses": 43,
+        "n": 92,
+        "wins": 48,
+        "losses": 44,
         "pushes": 0,
         "win_pct": 52.2,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.01,
+        "clv": -0.03,
         "expected_pct": 49.8
       },
       {
@@ -113,27 +113,27 @@
       "expected_pct": null
     },
     "all_games": {
-      "n": 321,
-      "wins": 178,
-      "losses": 143,
+      "n": 323,
+      "wins": 179,
+      "losses": 144,
       "pushes": 0,
-      "win_pct": 55.5,
+      "win_pct": 55.4,
       "units": 0.0,
       "roi": 0.0,
-      "clv": -0.11,
+      "clv": -0.12,
       "expected_pct": 50.0
     },
-    "mae": 14.42,
+    "mae": 14.48,
     "by_edge": [
       {
         "bucket": "0-1",
         "lo": 0,
         "hi": 1,
-        "n": 169,
-        "wins": 90,
+        "n": 170,
+        "wins": 91,
         "losses": 79,
         "pushes": 0,
-        "win_pct": 53.3,
+        "win_pct": 53.5,
         "units": 0.0,
         "roi": 0.0,
         "clv": -0.16,
@@ -143,14 +143,14 @@
         "bucket": "1-2",
         "lo": 1,
         "hi": 2,
-        "n": 101,
+        "n": 102,
         "wins": 61,
-        "losses": 40,
+        "losses": 41,
         "pushes": 0,
-        "win_pct": 60.4,
+        "win_pct": 59.8,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.02,
+        "clv": -0.03,
         "expected_pct": 50.0
       },
       {
@@ -210,15 +210,15 @@
       "expected_pct": null
     },
     "all_games": {
-      "n": 321,
-      "wins": 189,
+      "n": 323,
+      "wins": 191,
       "losses": 132,
       "pushes": 0,
-      "win_pct": 58.9,
+      "win_pct": 59.1,
       "units": 0.0,
       "roi": 0.0,
-      "clv": 0.46,
-      "expected_pct": 60.8
+      "clv": 0.49,
+      "expected_pct": 60.7
     },
     "mae": null,
     "by_edge": [
@@ -226,15 +226,15 @@
         "bucket": "-1.00-+0.00",
         "lo": -1.0,
         "hi": 0.0,
-        "n": 205,
-        "wins": 122,
+        "n": 207,
+        "wins": 124,
         "losses": 83,
         "pushes": 0,
-        "win_pct": 59.5,
+        "win_pct": 59.9,
         "units": 0.0,
         "roi": 0.0,
-        "clv": 0.52,
-        "expected_pct": 63.9
+        "clv": 0.57,
+        "expected_pct": 63.7
       },
       {
         "bucket": "+0.00-+0.02",
@@ -343,7 +343,7 @@
     },
     {
       "week": "2026-W49",
-      "games": 31,
+      "games": 33,
       "spread_units": 0.0,
       "cum_spread": -2.52,
       "total_units": 0.0,

@@ -326,8 +326,8 @@ game_id,season,game_type,date,tip_utc,home_team,away_team,home_points,away_point
 401910089,2026,R,2026-12-03,2026-12-04T03:00:00Z,POR,UTA,118.0,109.0,True,False,4.0,Portland,103.0,106.28,104.64,hoopr
 401909450,2026,R,2026-12-04,2026-12-05T00:00:00Z,ATL,PHI,107.0,98.0,True,False,4.0,Atlanta,93.36,97.0,95.18,hoopr
 401909451,2026,R,2026-12-04,2026-12-05T02:30:00Z,DAL,SAS,122.0,129.0,True,False,4.0,Dallas,100.68,101.2,100.94,hoopr
-401909452,2026,R,2026-12-05,2026-12-06T00:30:00Z,DET,BOS,,,False,False,,Detroit,,,,hoopr
-401909453,2026,R,2026-12-05,2026-12-06T03:00:00Z,POR,MEM,,,False,False,,Portland,,,,hoopr
+401909452,2026,R,2026-12-05,2026-12-06T00:30:00Z,DET,BOS,103.0,117.0,True,False,4.0,Detroit,94.16,96.24,95.19999999999999,hoopr
+401909453,2026,R,2026-12-05,2026-12-06T03:00:00Z,POR,MEM,88.0,102.0,True,False,4.0,Portland,96.16,91.04,93.6,hoopr
 401937096,2026,R,2026-12-06,2026-12-06T20:30:00Z,HOU,PHX,,,False,False,,Houston,,,,hoopr
 401937097,2026,R,2026-12-06,2026-12-06T22:00:00Z,UTA,MIL,,,False,False,,Salt Lake City,,,,hoopr
 401937098,2026,R,2026-12-06,2026-12-06T23:00:00Z,CLE,ORL,,,False,False,,Cleveland,,,,hoopr
@@ -339,6 +339,8 @@ game_id,season,game_type,date,tip_utc,home_team,away_team,home_points,away_point
 401937104,2026,R,2026-12-07,2026-12-08T00:30:00Z,TOR,CHA,,,False,False,,Toronto,,,,hoopr
 401937105,2026,R,2026-12-07,2026-12-08T01:00:00Z,CHI,BKN,,,False,False,,Chicago,,,,hoopr
 401937106,2026,R,2026-12-07,2026-12-08T01:00:00Z,NOP,GSW,,,False,False,,New Orleans,,,,hoopr
+401937079,2026,R,2026-12-08,2026-12-09T00:00:00Z,ATL,BOS,,,False,False,,Atlanta,,,,hoopr
+401937080,2026,R,2026-12-08,2026-12-09T02:30:00Z,MEM,SAS,,,False,False,,Memphis,,,,hoopr
 401937107,2026,R,2026-12-10,2026-12-11T00:00:00Z,CHA,NYK,,,False,False,,Charlotte,,,,hoopr
 401937108,2026,R,2026-12-10,2026-12-11T00:00:00Z,ORL,CHI,,,False,False,,Orlando,,,,hoopr
 401937109,2026,R,2026-12-10,2026-12-11T00:00:00Z,WAS,IND,,,False,False,,Washington,,,,hoopr
@@ -350,6 +352,8 @@ game_id,season,game_type,date,tip_utc,home_team,away_team,home_points,away_point
 401937115,2026,R,2026-12-10,2026-12-11T03:00:00Z,LAL,UTA,,,False,False,,Los Angeles,,,,hoopr
 401937116,2026,R,2026-12-10,2026-12-11T03:00:00Z,SAC,MIN,,,False,False,,Sacramento,,,,hoopr
 401937117,2026,R,2026-12-10,2026-12-11T03:30:00Z,LAC,HOU,,,False,False,,Inglewood,,,,hoopr
+401938680,2026,R,2026-12-10,2026-12-11T00:00:00Z,PHI,DET,,,False,False,,Philadelphia,,,,hoopr
+401938765,2026,R,2026-12-10,2026-12-11T01:00:00Z,DAL,POR,,,False,False,,Dallas,,,,hoopr
 401910090,2026,R,2026-12-12,2026-12-12T22:00:00Z,MEM,MIL,,,False,False,,Memphis,,,,hoopr
 401910091,2026,R,2026-12-12,2026-12-13T00:00:00Z,WAS,CHA,,,False,False,,Washington,,,,hoopr
 401910092,2026,R,2026-12-12,2026-12-13T00:30:00Z,PHI,ORL,,,False,False,,Philadelphia,,,,hoopr
