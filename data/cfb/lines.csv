@@ -12422,7 +12422,7 @@ game_id,season,week,date,home_team,away_team,spread_home,spread_open,total_line,
 401862841,2026,13,2026-11-28,Rice,Army,4.5,6.5,45.5,48.5,Bovada,2
 401862842,2026,13,2026-11-28,Charlotte,Navy,17.0,15.5,51.5,55.5,Bovada,2
 401862843,2026,13,2026-11-28,North Texas,UAB,-2.5,-3.5,45.0,48.0,Bovada,2
-401862844,2026,15,2026-12-12,Army,Navy,-1.0,-1.0,38.0,38.0,Bovada,2
+401862844,2026,15,2026-12-12,Army,Navy,-1.0,-1.0,37.0,38.0,Bovada,2
 401864424,2026,1,2026-09-03,Delaware,Merrimack,-31.5,-28.5,56.5,55.5,DraftKings,1
 401864425,2026,1,2026-09-03,Kennesaw State,West Georgia,-22.5,-22.5,50.5,51.5,DraftKings,1
 401864432,2026,1,2026-09-05,Nevada,Western Kentucky,-1.0,4.0,51.5,53.5,Bovada,2
@@ -13370,3 +13370,7 @@ game_id,season,week,date,home_team,away_team,spread_home,spread_open,total_line,
 401934108,2026,14,2026-12-05,Lamar,Austin Peay,1.5,1.5,56.5,55.5,DraftKings,1
 401934109,2026,14,2026-12-05,Stephen F. Austin,Lehigh,-17.5,-16.5,50.5,51.5,DraftKings,1
 401934110,2026,14,2026-12-05,Youngstown State,Tennessee Tech,-12.5,-11.5,62.5,62.5,DraftKings,1
+401874295,2026,1,2026-12-18,BYU,Indiana,-1.5,1.0,44.0,44.0,Bovada,2
+401874296,2026,1,2026-12-19,Tennessee,Iowa,-4.0,-5.0,37.5,37.5,Bovada,2
+401874297,2026,1,2026-12-19,Texas,Boise State,-20.0,-20.0,51.5,50.5,Bovada/DraftKings,2
+401874298,2026,1,2026-12-19,Miami,Texas Tech,-6.5,-6.5,63.5,63.5,DraftKings/Bovada,2
