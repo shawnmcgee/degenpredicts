@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-07",
-  "n_rungs": 28176,
-  "brier_model": 0.1579,
+  "updated": "2026-12-08",
+  "n_rungs": 28462,
+  "brier_model": 0.1578,
   "brier_published": 0.1534,
   "brier_kalshi": 0.1536,
-  "clv_cents": 0.44,
+  "clv_cents": 0.43,
   "shrink": {
     "best": 0.2,
-    "n": 28176,
+    "n": 28462,
     "ready": true,
     "in_use": 0.25
   },
@@ -20,29 +20,29 @@
   },
   "by_market": {
     "anytime_td": {
-      "n": 2218,
-      "brier_model": 0.1343,
-      "brier_kalshi": 0.1326
+      "n": 2239,
+      "brier_model": 0.134,
+      "brier_kalshi": 0.1323
     },
     "pass_yds": {
-      "n": 1801,
-      "brier_model": 0.1609,
-      "brier_kalshi": 0.1564
+      "n": 1819,
+      "brier_model": 0.1614,
+      "brier_kalshi": 0.1573
     },
     "rec_yds": {
-      "n": 11443,
-      "brier_model": 0.1682,
-      "brier_kalshi": 0.1656
+      "n": 11560,
+      "brier_model": 0.1679,
+      "brier_kalshi": 0.1653
     },
     "receptions": {
-      "n": 7617,
-      "brier_model": 0.1398,
-      "brier_kalshi": 0.136
+      "n": 7694,
+      "brier_model": 0.1395,
+      "brier_kalshi": 0.1358
     },
     "rush_yds": {
-      "n": 5097,
-      "brier_model": 0.1713,
-      "brier_kalshi": 0.161
+      "n": 5150,
+      "brier_model": 0.1716,
+      "brier_kalshi": 0.1618
     }
   }
 }
