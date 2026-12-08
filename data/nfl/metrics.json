@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "sport": "nfl",
   "break_even": 51.75,
   "venue": "kalshi_taker",
@@ -15,14 +15,14 @@
       "clv": null
     },
     "all_games": {
-      "n": 192,
-      "wins": 92,
+      "n": 193,
+      "wins": 93,
       "losses": 100,
       "pushes": 0,
-      "win_pct": 47.9,
+      "win_pct": 48.2,
       "units": 0.0,
       "roi": 0.0,
-      "clv": -0.34
+      "clv": -0.33
     },
     "last2weeks": {
       "n": 0,
@@ -34,7 +34,7 @@
       "roi": 0.0,
       "clv": null
     },
-    "mae": 10.65,
+    "mae": 10.62,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -49,14 +49,14 @@
       },
       {
         "bucket": "1-2",
-        "n": 62,
-        "wins": 28,
+        "n": 63,
+        "wins": 29,
         "losses": 34,
         "pushes": 0,
-        "win_pct": 45.2,
+        "win_pct": 46.0,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.39
+        "clv": -0.37
       },
       {
         "bucket": "2-3",
@@ -105,14 +105,14 @@
       "clv": -0.75
     },
     "all_games": {
-      "n": 192,
-      "wins": 88,
+      "n": 193,
+      "wins": 89,
       "losses": 98,
       "pushes": 6,
-      "win_pct": 47.3,
+      "win_pct": 47.6,
       "units": -0.36,
       "roi": -100.0,
-      "clv": -0.16
+      "clv": -0.17
     },
     "last2weeks": {
       "n": 2,
@@ -124,7 +124,7 @@
       "roi": -100.0,
       "clv": -0.75
     },
-    "mae": 9.27,
+    "mae": 9.32,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -139,14 +139,14 @@
       },
       {
         "bucket": "1-2",
-        "n": 58,
-        "wins": 29,
+        "n": 59,
+        "wins": 30,
         "losses": 27,
         "pushes": 2,
-        "win_pct": 51.8,
+        "win_pct": 52.6,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.13
+        "clv": -0.14
       },
       {
         "bucket": "2-3",
@@ -294,7 +294,7 @@
     },
     {
       "week": 13,
-      "games": 13,
+      "games": 14,
       "total_units": 0.0,
       "spread_units": 0.0,
       "played": 0,
