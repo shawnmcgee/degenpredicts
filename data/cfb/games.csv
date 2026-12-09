@@ -29629,7 +29629,7 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401869545,2026,14,regular,2026-12-05,False,"Sat Dec 05, 4:00 PM",Georgia,Texas,34.0,17.0,51.0,17.0,True,False,SEC,SEC,True,2026-12-05T16:00:00-05:00,Sat,fbs,fbs
 401862844,2026,15,regular,2026-12-12,False,"Sat Dec 12, 3:00 PM",Army,Navy,,,,,True,True,American Athletic,American Athletic,False,2026-12-12T15:00:00-05:00,Sat,fbs,fbs
 401874403,2026,1,postseason,2026-12-15,False,"Tue Dec 15, 5:30 PM",Tulsa,Kennesaw State,,,,,True,False,American Athletic,Conference USA,False,2026-12-15T17:30:00-05:00,Tue,fbs,fbs
-401874404,2026,1,postseason,2026-12-15,False,"Tue Dec 15, 9:00 PM",Buffalo,North Texas,,,,,True,False,Mid-American,American Athletic,False,2026-12-15T21:00:00-05:00,Tue,fbs,fbs
+401874404,2026,1,postseason,2026-12-15,False,"Tue Dec 15, 9:00 PM",North Texas,Buffalo,,,,,True,False,American Athletic,Mid-American,False,2026-12-15T21:00:00-05:00,Tue,fbs,fbs
 401932016,2026,1,postseason,2026-12-16,False,"Wed Dec 16, 7:30 PM",Fresno State,South Alabama,,,,,True,False,Pac-12,Sun Belt,False,2026-12-16T19:30:00-05:00,Wed,fbs,fbs
 401874295,2026,1,postseason,2026-12-18,False,"Fri Dec 18, 8:00 PM",BYU,Indiana,,,,,False,False,Big 12,Big Ten,False,2026-12-18T20:00:00-05:00,Fri,fbs,fbs
 401874405,2026,1,postseason,2026-12-18,False,"Fri Dec 18, 11:00 AM",Florida Atlantic,UConn,,,,,False,False,American Athletic,FBS Independents,False,2026-12-18T11:00:00-05:00,Fri,fbs,fbs
