@@ -114,7 +114,7 @@
           "mae_baseline": 4.969
         }
       ],
-      "n_train": 261988
+      "n_train": 262523
     },
     "rebounds": {
       "market": "rebounds",
@@ -224,7 +224,7 @@
           "mae_baseline": 1.982
         }
       ],
-      "n_train": 261988
+      "n_train": 262523
     },
     "assists": {
       "market": "assists",
@@ -340,7 +340,7 @@
           "mae_baseline": 1.469
         }
       ],
-      "n_train": 261988
+      "n_train": 262523
     },
     "threes": {
       "market": "threes",
@@ -450,11 +450,11 @@
           "mae_baseline": 1.079
         }
       ],
-      "n_train": 218936
+      "n_train": 219403
     }
   },
-  "trained_at": "2026-12-02T14:00:48+00:00",
-  "sklearn": "1.9.1",
+  "trained_at": "2026-12-10T06:20:53+00:00",
+  "sklearn": "1.10.0",
   "features": [
     "pos_g",
     "pos_f",
