@@ -1,6 +1,6 @@
 {
-  "trained_at": "2026-12-07T03:04:22+00:00",
-  "sklearn": "1.9.1",
+  "trained_at": "2026-12-11T07:02:15+00:00",
+  "sklearn": "1.10.0",
   "features": [
     "pos_qb",
     "pos_rb",
@@ -149,15 +149,15 @@
           },
           {
             "bucket": "40%-50%",
-            "n": 580,
-            "predicted": 45.3,
-            "actual": 47.8
+            "n": 581,
+            "predicted": 45.4,
+            "actual": 47.7
           },
           {
             "bucket": "50%-60%",
-            "n": 565,
+            "n": 564,
             "predicted": 54.5,
-            "actual": 55.8
+            "actual": 55.9
           },
           {
             "bucket": "60%-70%",
@@ -186,14 +186,14 @@
         ],
         "always_under_hit_rate": 44.8,
         "trailing_avg_side_hit_rate": 60.2,
-        "side_hit_rate_all": 62.5,
+        "side_hit_rate_all": 62.6,
         "side_hit_rate_confident": 72.7,
         "n_confident": 961,
         "stderr_confident": 1.61
       },
       "platt": {
         "a": -0.0989,
-        "b": 0.8012
+        "b": 0.8013
       },
       "per_season": [
         {
@@ -239,7 +239,7 @@
           "mae_baseline": 64.52
         }
       ],
-      "n_train": 6506
+      "n_train": 6512
     },
     "rush_yds": {
       "market": "rush_yds",
@@ -270,7 +270,7 @@
           },
           {
             "bucket": "20%-30%",
-            "n": 1282,
+            "n": 1281,
             "predicted": 26.1,
             "actual": 27.3
           },
@@ -282,7 +282,7 @@
           },
           {
             "bucket": "40%-50%",
-            "n": 3056,
+            "n": 3058,
             "predicted": 44.6,
             "actual": 42.2
           },
@@ -290,19 +290,19 @@
             "bucket": "50%-60%",
             "n": 1421,
             "predicted": 54.4,
-            "actual": 49.1
+            "actual": 49.0
           },
           {
             "bucket": "60%-70%",
             "n": 449,
             "predicted": 63.9,
-            "actual": 59.5
+            "actual": 59.7
           },
           {
             "bucket": "70%-80%",
-            "n": 103,
-            "predicted": 73.4,
-            "actual": 58.3
+            "n": 102,
+            "predicted": 73.5,
+            "actual": 57.8
           }
         ],
         "seasons": [
@@ -313,7 +313,7 @@
         ],
         "n": 7857,
         "over_rate": 39.6,
-        "brier_model": 0.2323,
+        "brier_model": 0.2322,
         "brier_trailing_avg": 0.2386,
         "calibration": [
           {
@@ -324,15 +324,15 @@
           },
           {
             "bucket": "30%-40%",
-            "n": 3599,
+            "n": 3601,
             "predicted": 35.9,
             "actual": 34.5
           },
           {
             "bucket": "40%-50%",
-            "n": 3035,
+            "n": 3033,
             "predicted": 44.1,
-            "actual": 44.9
+            "actual": 45.0
           },
           {
             "bucket": "50%-60%",
@@ -350,13 +350,13 @@
         "always_under_hit_rate": 60.4,
         "trailing_avg_side_hit_rate": 60.3,
         "side_hit_rate_all": 61.5,
-        "side_hit_rate_confident": 66.7,
-        "n_confident": 4225,
+        "side_hit_rate_confident": 66.8,
+        "n_confident": 4227,
         "stderr_confident": 0.77
       },
       "platt": {
         "a": -0.1589,
-        "b": 0.7087
+        "b": 0.7086
       },
       "per_season": [
         {
@@ -402,7 +402,7 @@
           "mae_baseline": 18.32
         }
       ],
-      "n_train": 24282
+      "n_train": 24304
     },
     "rec_yds": {
       "market": "rec_yds",
@@ -433,13 +433,13 @@
           },
           {
             "bucket": "20%-30%",
-            "n": 2285,
+            "n": 2288,
             "predicted": 26.0,
-            "actual": 28.1
+            "actual": 28.2
           },
           {
             "bucket": "30%-40%",
-            "n": 4577,
+            "n": 4575,
             "predicted": 35.3,
             "actual": 36.2
           },
@@ -451,7 +451,7 @@
           },
           {
             "bucket": "50%-60%",
-            "n": 1280,
+            "n": 1279,
             "predicted": 53.8,
             "actual": 50.0
           },
@@ -475,27 +475,27 @@
         "calibration": [
           {
             "bucket": "10%-20%",
-            "n": 92,
-            "predicted": 17.7,
-            "actual": 10.9
+            "n": 94,
+            "predicted": 17.8,
+            "actual": 10.6
           },
           {
             "bucket": "20%-30%",
-            "n": 1537,
+            "n": 1532,
             "predicted": 26.6,
             "actual": 26.0
           },
           {
             "bucket": "30%-40%",
-            "n": 4763,
+            "n": 4770,
             "predicted": 35.3,
-            "actual": 36.9
+            "actual": 37.0
           },
           {
             "bucket": "40%-50%",
-            "n": 3137,
-            "predicted": 43.9,
-            "actual": 44.9
+            "n": 3133,
+            "predicted": 44.0,
+            "actual": 44.8
           },
           {
             "bucket": "50%-60%",
@@ -507,8 +507,8 @@
         "always_under_hit_rate": 61.8,
         "trailing_avg_side_hit_rate": 61.7,
         "side_hit_rate_all": 62.0,
-        "side_hit_rate_confident": 66.1,
-        "n_confident": 6404,
+        "side_hit_rate_confident": 66.0,
+        "n_confident": 6408,
         "stderr_confident": 0.62
       },
       "platt": {
@@ -555,11 +555,11 @@
         {
           "season": 2025,
           "n": 4398,
-          "mae_model": 17.67,
+          "mae_model": 17.66,
           "mae_baseline": 18.01
         }
       ],
-      "n_train": 55723
+      "n_train": 55787
     },
     "receptions": {
       "market": "receptions",
@@ -596,13 +596,13 @@
           },
           {
             "bucket": "30%-40%",
-            "n": 3175,
+            "n": 3176,
             "predicted": 35.4,
             "actual": 36.1
           },
           {
             "bucket": "40%-50%",
-            "n": 4058,
+            "n": 4057,
             "predicted": 44.9,
             "actual": 45.4
           },
@@ -681,8 +681,8 @@
         "stderr_confident": 0.78
       },
       "platt": {
-        "a": -0.0407,
-        "b": 0.8228
+        "a": -0.0406,
+        "b": 0.8229
       },
       "per_season": [
         {
@@ -728,7 +728,7 @@
           "mae_baseline": 1.37
         }
       ],
-      "n_train": 55723
+      "n_train": 55787
     },
     "anytime_td": {
       "market": "anytime_td",
@@ -751,13 +751,13 @@
       "calibration": [
         {
           "bucket": "0%-10%",
-          "n": 7032,
+          "n": 7030,
           "predicted": 7.5,
           "actual": 8.3
         },
         {
           "bucket": "10%-20%",
-          "n": 11664,
+          "n": 11666,
           "predicted": 14.5,
           "actual": 14.9
         },
@@ -796,7 +796,7 @@
         {
           "season": 2019,
           "n": 4433,
-          "log_loss_model": 0.4884,
+          "log_loss_model": 0.4885,
           "log_loss_baseline": 0.5351
         },
         {
@@ -839,37 +839,37 @@
       "recalibration": [
         {
           "bucket": "0%-5%",
-          "n": 614,
+          "n": 613,
           "predicted": 4.2,
           "actual": 6.7
         },
         {
           "bucket": "5%-10%",
-          "n": 6418,
+          "n": 6417,
           "predicted": 7.8,
           "actual": 8.5
         },
         {
           "bucket": "10%-15%",
-          "n": 6735,
+          "n": 6736,
           "predicted": 12.4,
           "actual": 12.0
         },
         {
           "bucket": "15%-20%",
-          "n": 4929,
+          "n": 4930,
           "predicted": 17.4,
           "actual": 18.7
         },
         {
           "bucket": "20%-25%",
-          "n": 4025,
+          "n": 4026,
           "predicted": 22.4,
-          "actual": 23.5
+          "actual": 23.4
         },
         {
           "bucket": "25%-30%",
-          "n": 3144,
+          "n": 3143,
           "predicted": 27.4,
           "actual": 28.0
         },
@@ -899,15 +899,15 @@
         },
         {
           "bucket": "50%-55%",
-          "n": 500,
+          "n": 501,
           "predicted": 52.3,
-          "actual": 53.6
+          "actual": 53.5
         },
         {
           "bucket": "55%-60%",
-          "n": 336,
+          "n": 335,
           "predicted": 57.2,
-          "actual": 55.1
+          "actual": 55.2
         },
         {
           "bucket": "60%-65%",
@@ -922,7 +922,7 @@
           "actual": 42.1
         }
       ],
-      "n_train": 59011
+      "n_train": 59074
     }
   }
 }
