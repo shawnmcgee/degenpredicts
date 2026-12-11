@@ -21,6 +21,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,MIN,P,6.0,CUT,Johnny Hekker,John,Hekker,Johnny,00-0028872
 2026,CHI,QB,11.0,ACT,Case Keenum,Casey,Keenum,Case,00-0028986
 2026,DET,LB,52.0,DEV,Bobby Wagner,Bobby,Wagner,Bobby,00-0029255
+2026,DET,OL,68.0,DEV,Kelvin Beachum,Kelvin,Beachum,Kelvin,00-0029316
 2026,GB,OL,70.0,ACT,Kevin Zeitler,Kevin,Zeitler,Kevin,00-0029592
 2026,KC,K,25.0,DEV,Justin Tucker,Justin,Tucker,Justin,00-0029597
 2026,MIN,QB,8.0,ACT,Kirk Cousins,Kirk,Cousins,Kirk,00-0029604
@@ -31,6 +32,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,MIN,LS,42.0,ACT,Andrew DePaola,Andrew,DePaola,Andrew,00-0029714
 2026,LA,K,19.0,ACT,Brandon McManus,Brandon,McManus,Brandon,00-0029822
 2026,SF,RB,44.0,ACT,Kyle Juszczyk,Kyle,Juszczyk,Kyle,00-0029892
+2026,DET,OL,75.0,DEV,Chris Hubbard,Christopher,Hubbard,Christopher,00-0029963
 2026,MIN,WR,16.0,RET,Adam Thielen,Adam,Thielen,Adam,00-0030035
 2026,PHI,TE,86.0,ACT,Zach Ertz,Zachary,Ertz,Zach,00-0030061
 2026,BAL,DL,94.0,ACT,John Jenkins,Johnathan,Jenkins,John,00-0030070
@@ -50,7 +52,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,WAS,LS,69.0,ACT,Tyler Ott,Tyler,Ott,Tyler,00-0031156
 2026,CHI,K,8.0,ACT,Cairo Santos,Cairo,Santos,Cairo,00-0031203
 2026,MIN,WR,9.0,DEV,Odell Beckham Jr.,Odell,Beckham,Odell,00-0031235
-2026,SF,WR,84.0,DEV,Brandin Cooks,Brandin,Cooks,Brandin,00-0031236
+2026,SF,WR,84.0,ACT,Brandin Cooks,Brandin,Cooks,Brandin,00-0031236
 2026,DET,QB,5.0,RET,Teddy Bridgewater,Theodore,Bridgewater,Teddy,00-0031237
 2026,NYG,DL,93.0,ACT,Shelby Harris,Shelby,Harris,Shelby,00-0031270
 2026,ATL,OL,70.0,ACT,Jake Matthews,Jacob,Matthews,Jake,00-0031279
@@ -123,12 +125,12 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,TB,DL,91.0,ACT,A'Shawn Robinson,A'Shawn,Robinson,A'Shawn,00-0032889
 2026,MIN,RB,30.0,RET,C.J. Ham,Cortez,Ham,C.J.,00-0032918
 2026,TB,P,9.0,ACT,Riley Dixon,Riley,Dixon,Riley,00-0032943
-2026,MIN,QB,11.0,ACT,Carson Wentz,Carson,Wentz,Carson,00-0032950
+2026,MIN,QB,11.0,INA,Carson Wentz,Carson,Wentz,Carson,00-0032950
 2026,IND,WR,13.0,ACT,Laquon Treadwell,Laquon,Treadwell,Laquon,00-0032951
 2026,ARI,OL,73.0,ACT,Isaac Seumalo,Isaac,Seumalo,Isaac,00-0032954
 2026,BAL,OL,79.0,ACT,Ronnie Stanley,Ronnie,Stanley,Ronnie,00-0032965
 2026,JAX,DB,29.0,RES,Eric Murray,Eric,Murray,Eric,00-0033038
-2026,MIN,LB,53.0,DEV,Jihad Ward,Jihad,Ward,Jihad,00-0033046
+2026,MIN,LB,52.0,ACT,Jihad Ward,Jihad,Ward,Jihad,00-0033046
 2026,NYJ,DL,93.0,ACT,David Onyemata,David,Onyemata,David,00-0033051
 2026,PIT,DB,5.0,ACT,Jalen Ramsey,Jalen,Ramsey,Jalen,00-0033055
 2026,NO,LS,49.0,ACT,Zach Wood,Zach,Wood,Zach,00-0033063
@@ -208,6 +210,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,PIT,LB,90.0,ACT,T.J. Watt,Trent,Watt,T.J.,00-0033886
 2026,ARI,DB,3.0,ACT,Budda Baker,Budda,Baker,Budda,00-0033890
 2026,ARI,WR,7.0,DEV,Zay Jones,Isaiah,Jones,Zay,00-0033891
+2026,SEA,RB,28.0,DEV,Joe Mixon,Joe,Mixon,Joe,00-0033897
 2026,BAL,OL,77.0,RES,Ethan Pocic,Ethan,Pocic,Ethan,00-0033901
 2026,TEN,DL,58.0,CUT,Tanoh Kpassagnon,Tanoh,Kpassagnon,Tanoh,00-0033902
 2026,BUF,OL,73.0,ACT,Dion Dawkins,Dion,Dawkins,Dion,00-0033904
@@ -409,7 +412,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,BAL,OL,67.0,DEV,Mike Jordan,Michael,Jordan,Michael,00-0035266
 2026,LV,K,14.0,ACT,Matt Gay,Matt,Gay,Matt,00-0035269
 2026,BAL,DB,25.0,DEV,Amani Oruwariye,Amani,Oruwariye,Amani,00-0035270
-2026,MIN,LB,43.0,ACT,Andrew Van Ginkel,Andrew,Van Ginkel,Andrew,00-0035272
+2026,MIN,LB,43.0,INA,Andrew Van Ginkel,Andrew,Van Ginkel,Andrew,00-0035272
 2026,MIN,LB,51.0,ACT,Blake Cashman,Blake,Cashman,Blake,00-0035276
 2026,CAR,DB,2.0,ACT,Mike Jackson,Michael,Jackson,Michael,00-0035277
 2026,WAS,DL,55.0,DEV,Byron Cowart,Byron,Cowart,Byron,00-0035278
@@ -441,7 +444,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,IND,WR,11.0,CUT,Darius Slayton,Darius,Slayton,Darius,00-0035535
 2026,BUF,RB,26.0,ACT,Ty Johnson,Ty,Johnson,Ty,00-0035537
 2026,DET,WR,85.0,RES,Tom Kennedy,Thomas,Kennedy,Tom,00-0035544
-2026,TB,RB,32.0,DEV,Craig Reynolds,Craig,Reynolds,Craig,00-0035567
+2026,TB,RB,30.0,DEV,Craig Reynolds,Craig,Reynolds,Craig,00-0035567
 2026,CHI,OL,67.0,ACT,Garrett Bradbury,Garrett,Bradbury,Garrett,00-0035588
 2026,LAC,WR,87.0,CUT,Gary Jennings,Gary,Jennings,Gary,00-0035589
 2026,PIT,RB,21.0,ACT,Travis Homer,Travis,Homer,Travis,00-0035594
@@ -474,7 +477,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,BUF,OL,66.0,ACT,Connor McGovern,Connor,McGovern,Connor,00-0035679
 2026,CLE,LB,5.0,ACT,Quincy Williams,Quincy,Williams,Quincy,00-0035680
 2026,CIN,DL,97.0,ACT,Dexter Lawrence,Dexter,Lawrence,Dexter,00-0035683
-2026,HOU,RB,32.0,ACT,David Montgomery,David,Montgomery,David,00-0035685
+2026,HOU,RB,32.0,RES,David Montgomery,David,Montgomery,David,00-0035685
 2026,DEN,OL,67.0,RES,Michael Deiter,Michael,Deiter,Michael,00-0035686
 2026,CAR,LB,58.0,ACT,Bobby Okereke,Robert,Okereke,Bobby,00-0035687
 2026,LAC,OL,79.0,ACT,Trey Pipkins,Trey,Pipkins,Trey,00-0035688
@@ -494,7 +497,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,DAL,DL,92.0,ACT,Quinnen Williams,Quinnen,Williams,Quinnen,00-0035718
 2026,SF,WR,19.0,ACT,Deebo Samuel Sr.,Tyshun,Samuel,Deebo,00-0035719
 2026,SF,OL,78.0,RES,Brett Toth,Brett,Toth,Brett,00-0035743
-2026,SEA,LS,46.0,DEV,Jacob Bobenmoyer,Jacob,Bobenmoyer,Jacob,00-0035757
+2026,SEA,LS,46.0,ACT,Jacob Bobenmoyer,Jacob,Bobenmoyer,Jacob,00-0035757
 2026,DEN,DL,97.0,ACT,Malcolm Roach,Malcolm,Roach,Malcolm,00-0035763
 2026,DEN,OL,76.0,DEV,Calvin Throckmorton,Calvin,Throckmorton,Calvin,00-0035764
 2026,MIN,DB,23.0,ACT,James Pierre,James,Pierre,James,00-0035795
@@ -554,7 +557,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,BAL,OL,63.0,RES,Danny Pinter,Daniel,Pinter,Danny,00-0036215
 2026,CAR,DL,95.0,ACT,Derrick Brown,Derrick,Brown,Derrick,00-0036220
 2026,DEN,DB,22.0,ACT,Brandon Jones,Brandon,Jones,Brandon,00-0036221
-2026,MIN,DB,2.0,ACT,Isaiah Rodgers,Isaiah,Rodgers,Isaiah,00-0036222
+2026,MIN,DB,2.0,INA,Isaiah Rodgers,Isaiah,Rodgers,Isaiah,00-0036222
 2026,IND,RB,28.0,ACT,Jonathan Taylor,Jonathan,Taylor,Jonathan,00-0036223
 2026,PHI,LB,52.0,ACT,Jonathan Greenard,Jonathan,Greenard,Jonathan,00-0036224
 2026,CIN,DB,29.0,ACT,Kyle Dugger,Kyle,Dugger,Kyle,00-0036231
@@ -676,7 +679,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,GB,DB,25.0,DEV,Jason Pinnock,Jason,Pinnock,Jason,00-0036502
 2026,PIT,DB,26.0,ACT,Brandin Echols,Brandin,Echols,Brandin,00-0036504
 2026,ARI,TE,45.0,CUT,Kenny Yeboah,Kenny,Yeboah,Kenny,00-0036510
-2026,TEN,LB,45.0,CUT,Milo Eifler,Camilo,Eifler,Milo,00-0036511
+2026,SF,LB,45.0,DEV,Milo Eifler,Camilo,Eifler,Milo,00-0036511
 2026,NE,TE,80.0,CUT,Shane Zylstra,Shane,Zylstra,Shane,00-0036534
 2026,NO,OL,66.0,ACT,Will Sherman,William,Sherman,William,00-0036535
 2026,BAL,WR,7.0,ACT,Rashod Bateman,Rashod,Bateman,Rashod,00-0036550
@@ -735,9 +738,9 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,MIA,DL,90.0,ACT,Malik Herring,Malik,Herring,Malik,00-0036682
 2026,DEN,DB,26.0,ACT,Devon Key,Devon,Key,Devon,00-0036683
 2026,HOU,DL,91.0,ACT,Naquan Jones,Naquan,Jones,Naquan,00-0036695
-2026,HOU,LB,47.0,DEV,Caleb Johnson,Caleb,Johnson,Caleb,00-0036704
+2026,HOU,LB,47.0,ACT,Caleb Johnson,Caleb,Johnson,Caleb,00-0036704
 2026,CLE,DL,92.0,ACT,Sam Kamara,Sam,Kamara,Sam,00-0036705
-2026,ATL,LB,47.0,CUT,Charles Snowden,Charles,Snowden,Charles,00-0036711
+2026,ATL,LB,47.0,TRD,Charles Snowden,Charles,Snowden,Charles,00-0036711
 2026,DET,LB,57.0,ACT,Amen Ogbongbemiga,Amen,Ogbongbemiga,Amen,00-0036716
 2026,DEN,RB,46.0,ACT,Adam Prentice,Adam,Prentice,Adam,00-0036727
 2026,DAL,LB,42.0,DEV,Curtis Robinson,Curtis,Robinson,Curtis,00-0036728
@@ -901,7 +904,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,SEA,WR,85.0,ACT,Irvin Charles,Irvin,Charles,Irvin,00-0037156
 2026,ARI,RB,20.0,INA,Bam Knight,Zonovan,Knight,Bam,00-0037157
 2026,CAR,LB,56.0,DEV,Jeremiah Moon,Jeremiah,Moon,Jeremiah,00-0037179
-2026,MIN,LB,56.0,TRD,Josh Ross,Josh,Ross,Josh,00-0037184
+2026,SEA,LB,56.0,DEV,Josh Ross,Josh,Ross,Josh,00-0037184
 2026,IND,DB,1.0,ACT,Sauce Gardner,Ahmad,Gardner,Ahmad,00-0037190
 2026,LA,DB,22.0,ACT,Trent McDuffie,Trent,McDuffie,Trent,00-0037191
 2026,KC,DL,56.0,ACT,George Karlaftis,George,Karlaftis,George,00-0037192
@@ -974,7 +977,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,ARI,OL,63.0,DEV,Jamaree Salyer,Jamaree,Salyer,Jamaree,00-0037295
 2026,DET,OL,64.0,RES,Cade Mays,Cade,Mays,Cade,00-0037297
 2026,MIN,DB,26.0,ACT,Theo Jackson,Theo,Jackson,Theo,00-0037301
-2026,ARI,OL,75.0,CUT,Austin Deculus,Austin,Deculus,Austin,00-0037302
+2026,HOU,OL,75.0,DEV,Austin Deculus,Austin,Deculus,Austin,00-0037302
 2026,DEN,DL,91.0,RES,Matt Henningsen,Matt,Henningsen,Matt,00-0037303
 2026,LV,RB,34.0,ACT,Connor Heyward,Connor,Heyward,Connor,00-0037304
 2026,IND,OL,67.0,ACT,Luke Tenuta,Luke,Tenuta,Luke,00-0037305
@@ -1009,7 +1012,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,DAL,RB,36.0,DEV,Jashaun Corbin,Jashaun,Corbin,Jashaun,00-0037410
 2026,NO,LS,46.0,CUT,Cal Adomitis,Cal,Adomitis,Cal,00-0037412
 2026,NE,OL,77.0,ACT,Ben Brown,Ben,Brown,Ben,00-0037413
-2026,DET,OL,77.0,DEV,Devin Cochran,Devin,Cochran,Devin,00-0037414
+2026,DET,OL,77.0,ACT,Devin Cochran,Devin,Cochran,Devin,00-0037414
 2026,CIN,WR,19.0,CUT,Kendric Pryor,Kendric,Pryor,Kendric,00-0037422
 2026,BUF,OL,70.0,ACT,Alec Anderson,Alec,Anderson,Alec,00-0037428
 2026,NYJ,DL,57.0,RES,Kingsley Jonathan,Kingsley,Jonathan,Kingsley,00-0037431
@@ -1039,7 +1042,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,DAL,RB,20.0,RES,Malik Davis,Malik,Davis,Malik,00-0037563
 2026,TB,WR,89.0,CUT,Dennis Houston,Dennis,Houston,Dennis,00-0037570
 2026,DAL,DB,43.0,DEV,Juanyeh Thomas,Juanyeh,Thomas,Juanyeh,00-0037578
-2026,TEN,DL,94.0,CUT,Timmy Horne,Timmy,Horne,Timmy,00-0037585
+2026,SF,DL,94.0,DEV,Timmy Horne,Timmy,Horne,Timmy,00-0037585
 2026,LA,LB,53.0,ACT,Nate Landman,Nate,Landman,Nate,00-0037587
 2026,TEN,RB,36.0,ACT,Julius Chestnut,Julius,Chestnut,Julius,00-0037594
 2026,ARI,LB,50.0,ACT,Jack Gibbens,Jack,Gibbens,Jack,00-0037596
@@ -1097,7 +1100,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,CLE,OL,77.0,ACT,Zion Johnson,Zion,Johnson,Zion,00-0037818
 2026,WAS,LB,54.0,RES,Leo Chenal,Leo,Chenal,Leo,00-0037819
 2026,SEA,OL,67.0,ACT,Charles Cross,Charles,Cross,Charles,00-0037821
-2026,ATL,LB,41.0,DEV,Brian Asamoah II,Brian,Asamoah,Brian,00-0037822
+2026,ATL,LB,41.0,ACT,Brian Asamoah II,Brian,Asamoah,Brian,00-0037822
 2026,ATL,LB,45.0,CUT,Christian Harris,Christian,Harris,Christian,00-0037823
 2026,LV,OL,65.0,ACT,Tyler Linderbaum,Tyler,Linderbaum,Tyler,00-0037825
 2026,ATL,LB,91.0,CUT,Drake Jackson,Drake,Jackson,Drake,00-0037826
@@ -1106,6 +1109,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,NYJ,DB,22.0,DEV,Samuel Womack,Samuel,Womack,Samuel,00-0037830
 2026,SF,OL,63.0,RES,Nick Zakelj,Nick,Zakelj,Nick,00-0037831
 2026,CLE,DL,93.0,RES,Kalia Davis,Kalia,Davis,Kalia,00-0037832
+2026,PHI,DB,41.0,DEV,Tariq Castro-Fields,Tariq,Castro-Fields,Tariq,00-0037833
 2026,SF,QB,13.0,ACT,Brock Purdy,Brock,Purdy,Brock,00-0037834
 2026,TB,OL,67.0,ACT,Luke Goedeke,Luke,Goedeke,Luke,00-0037835
 2026,NYG,WR,82.0,RES,Calvin Austin III,Calvin,Austin,Calvin,00-0037837
@@ -1280,7 +1284,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,GB,TE,81.0,RES,Josh Whyle,Josh,Whyle,Josh,00-0038589
 2026,PHI,WR,88.0,CUT,Justin Shorter,Justin,Shorter,Justin,00-0038590
 2026,SEA,DL,94.0,ACT,Mike Morris,Michael,Morris,Mike,00-0038591
-2026,NO,OL,64.0,CUT,Colby Sorsdal,Colby,Sorsdal,Colby,00-0038592
+2026,NO,OL,64.0,TRT,Colby Sorsdal,Colby,Sorsdal,Colby,00-0038592
 2026,SEA,OL,55.0,ACT,Olu Oluwatimi,Olusegun,Oluwatimi,Olusegun,00-0038593
 2026,LV,DB,25.0,ACT,Darrell Luter Jr.,Darrell,Luter,Darrell,00-0038594
 2026,CHI,OL,74.0,ACT,Jordan McFadden,Jordan,McFadden,Jordan,00-0038595
@@ -1445,7 +1449,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,CLE,OL,79.0,ACT,Dawand Jones,Dawand,Jones,Dawand,00-0039014
 2026,DET,LB,46.0,RES,Jack Campbell,Jack,Campbell,Jack,00-0039018
 2026,NYG,OL,61.0,ACT,John Michael Schmitz,John Michael,Schmitz,John Michael,00-0039019
-2026,SEA,OL,75.0,ACT,Anthony Bradford,Anthony,Bradford,Anthony,00-0039020
+2026,SEA,OL,75.0,RES,Anthony Bradford,Anthony,Bradford,Anthony,00-0039020
 2026,CHI,RB,23.0,ACT,Roschon Johnson,Roschon,Johnson,Roschon,00-0039021
 2026,TEN,TE,83.0,DEV,Joel Wilson,Joel,Wilson,Joel,00-0039023
 2026,HOU,OL,60.0,ACT,Jake Andrews,Jake,Andrews,Jake,00-0039030
@@ -1503,7 +1507,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,CAR,QB,9.0,ACT,Bryce Young,Bryce,Young,Bryce,00-0039150
 2026,LA,DB,1.0,ACT,Emmanuel Forbes,Emmanuel,Forbes,Emmanuel,00-0039151
 2026,NYJ,QB,4.0,DEV,Will Levis,Will,Levis,Will,00-0039152
-2026,MIA,LB,56.0,DEV,BJ Ojulari,Jamiu,Ojulari,B.J.,00-0039155
+2026,MIA,LB,51.0,DEV,BJ Ojulari,Jamiu,Ojulari,B.J.,00-0039155
 2026,MIA,DB,8.0,ACT,Julius Brents,Julius,Brents,Julius,00-0039156
 2026,TB,OL,69.0,ACT,Cody Mauch,Cody,Mauch,Cody,00-0039157
 2026,NYJ,OL,76.0,ACT,Blake Freeland,Blake,Freeland,Blake,00-0039158
@@ -1562,7 +1566,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,PHI,RB,34.0,DEV,Carson Steele,Carson,Steele,Carson,00-0039325
 2026,SEA,WR,82.0,CUT,Julian Hicks,Julian,Hicks,Julian,00-0039329
 2026,CAR,DL,60.0,DEV,C.J. Ravenell,Cameron,Ravenell,C.J.,00-0039332
-2026,SF,DB,40.0,DEV,Brandon Codrington,Brandon,Codrington,Brandon,00-0039333
+2026,SF,DB,40.0,CUT,Brandon Codrington,Brandon,Codrington,Brandon,00-0039333
 2026,NYG,WR,1.0,ACT,Malik Nabers,Malik,Nabers,Malik,00-0039337
 2026,LV,TE,89.0,ACT,Brock Bowers,Brock,Bowers,Brock,00-0039338
 2026,NO,OL,75.0,ACT,Taliese Fuaga,Taliese,Fuaga,Taliese,00-0039339
@@ -1618,7 +1622,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,LAC,RB,28.0,ACT,Kimani Vidal,Kimani,Vidal,Kimani,00-0039391
 2026,TB,WR,39.0,CUT,Jha'Quan Jackson,Jha'quan,Jackson,Jha'Quan,00-0039392
 2026,CAR,WR,85.0,DEV,Casey Washington,Casey,Washington,Casey,00-0039394
-2026,JAX,LB,54.0,DEV,Jamal Hill,Jamal,Hill,Jamal,00-0039395
+2026,ATL,LB,45.0,ACT,Jamal Hill,Jamal,Hill,Jamal,00-0039395
 2026,DET,DL,94.0,ACT,Mekhi Wingo,Mekhi,Wingo,Mekhi,00-0039396
 2026,LAC,WR,31.0,DEV,Tejhaun Palmer,Tejhaun,Palmer,Tejhaun,00-0039397
 2026,PHI,QB,14.0,ACT,Joe Milton III,Joe,Milton,Joe,00-0039398
@@ -1721,7 +1725,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,CIN,TE,85.0,ACT,Cam Grandy,Cam,Grandy,Cam,00-0039631
 2026,CIN,DB,37.0,ACT,PJ Jules,P.J.,Jules,P.J.,00-0039632
 2026,NYJ,P,14.0,ACT,Austin McNamara,Austin,McNamara,Austin,00-0039634
-2026,CAR,LB,45.0,DEV,Maema Njongmeta,Maema,Njongmeta,Maema,00-0039637
+2026,JAX,LB,45.0,DEV,Maema Njongmeta,Maema,Njongmeta,Maema,00-0039637
 2026,NE,DL,62.0,CUT,Isaiah Iton,Isaiah,Iton,Isaiah,00-0039644
 2026,TEN,TE,88.0,ACT,David Martin-Robinson,David,Martin-Robinson,David,00-0039648
 2026,HOU,WR,84.0,DEV,Bryce Oliver,Bryce,Oliver,Bryce,00-0039650
@@ -1831,7 +1835,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,NYG,TE,84.0,ACT,Theo Johnson,Theodore,Johnson,Theo,00-0039847
 2026,HOU,WR,18.0,ACT,Marvin Harrison Jr.,Marvin,Harrison,Marvin,00-0039849
 2026,GB,LB,56.0,RES,Edgerrin Cooper,Edgerrin,Cooper,Edgerrin,00-0039850
-2026,NE,QB,10.0,ACT,Drake Maye,Drake,Maye,Drake,00-0039851
+2026,NE,QB,10.0,INA,Drake Maye,Drake,Maye,Drake,00-0039851
 2026,CLE,DL,8.0,ACT,Jared Verse,Jared,Verse,Jared,00-0039852
 2026,ARI,DL,56.0,ACT,Darius Robinson,Darius,Robinson,Darius,00-0039854
 2026,TB,WR,11.0,ACT,Jalen McMillan,Jalen,McMillan,Jalen,00-0039855
@@ -1884,7 +1888,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,WAS,OL,74.0,ACT,Brandon Coleman,Brandon,Coleman,Brandon,00-0039913
 2026,LAC,WR,15.0,ACT,Ladd McConkey,Andrew,McConkey,Ladd,00-0039915
 2026,SF,WR,1.0,RES,Ricky Pearsall,Ricky,Pearsall,Ricky,00-0039916
-2026,ATL,QB,9.0,ACT,Michael Penix Jr.,Michael,Penix,Michael,00-0039917
+2026,ATL,QB,9.0,RES,Michael Penix Jr.,Michael,Penix,Michael,00-0039917
 2026,CHI,QB,18.0,ACT,Caleb Williams,Caleb,Williams,Caleb,00-0039918
 2026,CHI,WR,15.0,ACT,Rome Odunze,Rome,Odunze,Rome,00-0039919
 2026,CLE,WR,11.0,ACT,Malachi Corley,Malachi,Corley,Malachi,00-0039920
@@ -1926,7 +1930,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,TB,DB,28.0,DEV,Brandon Johnson,Brandon,Johnson,Brandon,00-0040027
 2026,GB,DB,37.0,RES,Johnathan Baldwin,Johnathan,Baldwin,Johnathan,00-0040033
 2026,NYJ,OL,75.0,DEV,Brant Banks,Brant,Banks,Brant,00-0040034
-2026,MIA,LB,47.0,DEV,Jamon Johnson,Jamon,Johnson,Jamon,00-0040037
+2026,MIA,LB,58.0,DEV,Jamon Johnson,Jamon,Johnson,Jamon,00-0040037
 2026,LAC,RB,35.0,DEV,Amar Johnson,Amar,Johnson,Amar,00-0040039
 2026,TEN,DL,93.0,ACT,Nazir Stackhouse,Nazir,Stackhouse,Nazir,00-0040041
 2026,DAL,LB,45.0,ACT,Justin Barron,Justin,Barron,Justin,00-0040043
@@ -1934,6 +1938,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,DAL,DB,11.0,ACT,Alijah Clark,Alijah,Clark,Alijah,00-0040045
 2026,ARI,TE,45.0,CUT,Rivaldo Fairweather,Rivaldo,Fairweather,Rivaldo,00-0040046
 2026,HOU,WR,85.0,DEV,Josh Kelly,Joshua,Kelly,Josh,00-0040049
+2026,SEA,WR,85.0,DEV,Tyrone Broden,Tyrone,Broden,Tyrone,00-0040053
 2026,MIA,DL,90.0,CUT,Seth Coleman-Lyles,Seth,Coleman,Seth,00-0040054
 2026,SEA,DL,47.0,CUT,Jalan Gaines,Jalan,Gaines,Jalan,00-0040055
 2026,ATL,LB,51.0,DEV,Jared Ivey,Jared,Ivey,Jared,00-0040056
@@ -1987,7 +1992,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,IND,TE,84.0,ACT,Tyler Warren,Tyler,Warren,Tyler,00-0040128
 2026,TB,WR,2.0,ACT,Emeka Egbuka,Emeka,Egbuka,Emeka,00-0040129
 2026,HOU,WR,81.0,RES,Jayden Higgins,Jayden,Higgins,Jayden,00-0040130
-2026,NE,WR,18.0,ACT,Kyle Williams,Kyle,Williams,Kyle,00-0040131
+2026,NE,WR,18.0,INA,Kyle Williams,Kyle,Williams,Kyle,00-0040131
 2026,BUF,DL,94.0,ACT,Landon Jackson,Landon,Jackson,Landon,00-0040132
 2026,NYJ,DB,1.0,ACT,Azareye'h Thomas,Azareye'h,Thomas,Azareye'h,00-0040133
 2026,DEN,WR,13.0,ACT,Pat Bryant,Patrick,Bryant,Pat,00-0040134
@@ -2080,7 +2085,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,DEN,P,16.0,ACT,Jeremy Crawshaw,Jeremy,Crawshaw,Jeremy,00-0040223
 2026,MIN,OL,79.0,DEV,Jack Nelson,Jack,Nelson,Jack,00-0040224
 2026,NYG,TE,86.0,ACT,Thomas Fidone II,Thomas,Fidone,Thomas,00-0040225
-2026,NE,OL,52.0,ACT,Marcus Bryant,Marcus,Bryant,Marcus,00-0040226
+2026,NE,OL,52.0,INA,Marcus Bryant,Marcus,Bryant,Marcus,00-0040226
 2026,JAX,OL,60.0,ACT,Jonah Monheim,Jonah,Monheim,Jonah,00-0040227
 2026,LV,LB,55.0,ACT,Cody Lindenberg,Cody,Lindenberg,Cody,00-0040228
 2026,PIT,DL,58.0,DEV,Kyonte Hamilton,Kyonte,Hamilton,Kyonte,00-0040229
@@ -2162,7 +2167,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,BUF,DB,38.0,CUT,Wande Owens,Wande,Owens,Wande,00-0040364
 2026,PIT,DB,27.0,CUT,Daryl Porter,Daryl,Porter,Daryl,00-0040365
 2026,CIN,DL,95.0,DEV,Howard Cross III,Howard,Cross,Howard,00-0040369
-2026,NE,DL,95.0,DEV,Eric Gregory,Eric,Gregory,Eric,00-0040371
+2026,NE,DL,95.0,INA,Eric Gregory,Eric,Gregory,Eric,00-0040371
 2026,CIN,DB,21.0,DEV,Bralyn Lux,Bralyn,Lux,Bralyn,00-0040372
 2026,DET,OL,65.0,ACT,Seth McLaughlin,Seth,McLaughlin,Seth,00-0040374
 2026,CIN,WR,14.0,DEV,Jordan Moore,Jordan,Moore,Jordan,00-0040375
@@ -2192,7 +2197,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,JAX,OL,66.0,DEV,Eli Cox,Eli,Cox,Eli,00-0040410
 2026,JAX,DB,21.0,DEV,Alijah Huzzie,Alijah,Huzzie,Alijah,00-0040411
 2026,HOU,LB,52.0,RES,K.C. Ossai,Favour,Ossai,K.C.,00-0040413
-2026,HOU,DL,95.0,DEV,Junior Tafuna,Timote,Tafuna,Junior,00-0040414
+2026,HOU,DL,95.0,CUT,Junior Tafuna,Timote,Tafuna,Junior,00-0040414
 2026,TB,QB,16.0,CUT,Connor Bazelak,Connor,Bazelak,Connor,00-0040415
 2026,TB,LB,30.0,CUT,John Bullock,John,Bullock,John,00-0040416
 2026,TB,OL,70.0,ACT,Benjamin Chukwuma,Benjamin,Chukwuma,Ben,00-0040417
@@ -2200,9 +2205,9 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,TB,OL,64.0,CUT,Nash Hutmacher,Nash,Hutmacher,Nash,00-0040420
 2026,PHI,OL,75.0,DEV,Jake Majors,Jake,Majors,Jake,00-0040422
 2026,TB,DB,37.0,CUT,Roman Parodie,Roman,Parodie,Roman,00-0040423
-2026,TB,DB,36.0,CUT,JJ Roberts,Josiah,Roberts,J.J.,00-0040425
+2026,TB,DB,36.0,DEV,JJ Roberts,Josiah,Roberts,J.J.,00-0040425
 2026,TB,OL,66.0,DEV,Ben Scott,Ben,Scott,Ben,00-0040427
-2026,TB,RB,18.0,DEV,Josh Williams,Joshua,Williams,Josh,00-0040429
+2026,TB,RB,18.0,ACT,Josh Williams,Joshua,Williams,Josh,00-0040429
 2026,NYG,WR,83.0,DEV,Dalen Cambre,Dalen,Cambre,Dalen,00-0040431
 2026,ATL,WR,88.0,ACT,Beaux Collins,Beaux,Collins,Beaux,00-0040432
 2026,NYG,LB,48.0,ACT,Trace Ford,Trace,Ford,Trace,00-0040434
@@ -2218,7 +2223,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,CLE,TE,85.0,CUT,Jermaine Terry,Jermaine,Terry,Jermaine,00-0040457
 2026,CAR,DL,93.0,ACT,TeRah Edwards,TeRah,Edwards,TeRah,00-0040458
 2026,LAC,LB,58.0,ACT,Marlowe Wax,Marlowe,Wax,Marlowe,00-0040460
-2026,LAC,WR,39.0,DEV,Luke Grimm,Luke,Grimm,Luke,00-0040461
+2026,LAC,WR,87.0,DEV,Luke Grimm,Luke,Grimm,Luke,00-0040461
 2026,LAC,QB,7.0,ACT,DJ Uiagalelei,David,Uiagalelei,D.J.,00-0040464
 2026,CLE,RB,23.0,ACT,Raheim Sanders,Raheim,Sanders,Raheim,00-0040466
 2026,LAC,OL,68.0,DEV,Josh Kaltenberger,Josh,Kaltenberger,Josh,00-0040467
@@ -2233,7 +2238,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,LV,TE,84.0,ACT,Carter Runyon,Carter,Runyon,Carter,00-0040488
 2026,LV,DB,22.0,CUT,Greedy Vance,Greedy,Vance,Greedy,00-0040489
 2026,MIN,LB,92.0,RES,Tyler Batty,Tyler,Batty,Tyler,00-0040492
-2026,MIN,QB,12.0,ACT,Max Brosmer,Max,Brosmer,Max,00-0040494
+2026,MIN,QB,12.0,INA,Max Brosmer,Max,Brosmer,Max,00-0040494
 2026,SEA,OL,73.0,DEV,Logan Brown,Logan,Brown,Logan,00-0040495
 2026,MIN,LB,32.0,ACT,Chaz Chambliss,Charles,Chambliss,Chaz,00-0040496
 2026,PHI,OL,63.0,CUT,Zeke Correll,Ezekiel,Correll,Zeke,00-0040497
@@ -2243,11 +2248,11 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,WAS,LB,57.0,DEV,Austin Keys,Austin,Keys,Austin,00-0040501
 2026,TEN,LB,54.0,ACT,Dorian Mausi,Dorian,Mausi,Dorian,00-0040503
 2026,MIN,TE,83.0,DEV,Bryson Nesbit,Bryson,Nesbit,Bryson,00-0040504
-2026,MIN,WR,4.0,ACT,Myles Price,Myles,Price,Myles,00-0040506
+2026,MIN,WR,4.0,INA,Myles Price,Myles,Price,Myles,00-0040506
 2026,MIN,DB,5.0,ACT,Zemaiah Vaughn,Zemaiah,Vaughn,Zemaiah,00-0040507
 2026,MIN,TE,85.0,ACT,Ben Yurosek,Benjamin,Yurosek,Ben,00-0040509
 2026,TEN,OL,78.0,ACT,Brandon Crenshaw-Dickson,Brandon,Crenshaw-Dickson,Brandon,00-0040512
-2026,CAR,DL,96.0,CUT,Cam Horsley,Cameron,Horsley,Cam,00-0040517
+2026,TEN,DL,96.0,DEV,Cam Horsley,Cameron,Horsley,Cam,00-0040517
 2026,CIN,DB,40.0,CUT,Jalen Kimber,Jalen,Kimber,Jalen,00-0040518
 2026,TEN,WR,87.0,ACT,Xavier Restrepo,Xavier,Restrepo,Xavier,00-0040522
 2026,ARI,RB,26.0,CUT,Tre Stewart,Tre,Stewart,Tre,00-0040526
@@ -2377,7 +2382,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,PHI,LB,11.0,ACT,Jihaad Campbell,Jihaad,Campbell,Jihaad,00-0040708
 2026,BUF,DB,1.0,ACT,Maxwell Hairston,Maxwell,Hairston,Maxwell,00-0040709
 2026,BUF,DL,96.0,ACT,Deone Walker,Deone,Walker,Deone,00-0040710
-2026,SF,DL,90.0,ACT,C.J. West,Chaddrian,West,C.J.,00-0040711
+2026,SF,DL,90.0,RES,C.J. West,Chaddrian,West,C.J.,00-0040711
 2026,LV,OL,65.0,DEV,Vershon Lee,Vershon,Lee,Vershon,00-0040712
 2026,NYG,RB,44.0,ACT,Cam Skattebo,Cameron,Skattebo,Cam,00-0040715
 2026,NE,DB,4.0,ACT,Craig Woodson,Craig,Woodson,Craig,00-0040716
@@ -2473,12 +2478,12 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,TEN,TE,81.0,RES,Jaren Kanak,Jaren,Kanak,Jaren,00-0040901
 2026,LV,DL,90.0,DEV,Brandon Cleveland,Brandon,Cleveland,Brandon,00-0040902
 2026,SEA,DB,35.0,DEV,Andre Fuller,Andre,Fuller,Andre,00-0040903
-2026,SEA,DL,97.0,DEV,Deven Eastern,Deven,Eastern,Deven,00-0040904
+2026,SEA,DL,97.0,ACT,Deven Eastern,Deven,Eastern,Deven,00-0040904
 2026,PHI,DB,38.0,ACT,Cole Wisniewski,Cole,Wisniewski,Cole,00-0040905
 2026,KC,QB,19.0,ACT,Garrett Nussmeier,Garrett,Nussmeier,Garrett,00-0040906
 2026,BAL,DL,99.0,DEV,Rayshaun Benny,Rayshaun,Benny,Rayshaun,00-0040907
 2026,PHI,LB,50.0,DEV,Keyshawn James-Newby,Keyshawn,James-Newby,Keyshawn,00-0040908
-2026,PHI,OL,64.0,TRD,Evan Beerntsen,Evan,Beerntsen,Evan,00-0040909
+2026,HOU,OL,64.0,DEV,Evan Beerntsen,Evan,Beerntsen,Evan,00-0040909
 2026,SEA,DB,37.0,DEV,Michael Dansby,Michael,Dansby,Michael,00-0040910
 2026,TEN,WR,13.0,CUT,Hank Beatty,Hank,Beatty,Hank,00-0040912
 2026,PIT,DB,34.0,DEV,Bishop Fitzgerald,Bishop,Fitzgerald,Bishop,00-0040914
@@ -2517,7 +2522,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,KC,WR,8.0,RES,Jeff Caldwell,Jeff,Caldwell,Jeff,00-0040953
 2026,KC,WR,80.0,DEV,Omari Evans,Omari,Evans,Omari,00-0040954
 2026,KC,TE,84.0,RES,John Michael Gyllenborg,John Michael,Gyllenborg,John Michael,00-0040955
-2026,NYJ,DL,93.0,DEV,Amari McNeill,Amari,McNeill,Amari,00-0040956
+2026,NYJ,DL,78.0,DEV,Amari McNeill,Amari,McNeill,Amari,00-0040956
 2026,KC,DB,29.0,ACT,Xavier Nwankpa,Xavier,Nwankpa,Xavier,00-0040957
 2026,KC,OL,50.0,DEV,Pete Nygra,Pete,Nygra,Pete,00-0040958
 2026,KC,RB,34.0,ACT,Jaydn Ott,Jaydn,Ott,Jaydn,00-0040959
@@ -2606,7 +2611,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,CHI,WR,13.0,ACT,Zavion Thomas,Zavion,Thomas,Zavion,00-0041051
 2026,SF,RB,26.0,ACT,Kaelon Black,Kaelon,Black,Kaelon,00-0041052
 2026,MIN,OL,78.0,ACT,Caleb Tiernan,Caleb,Tiernan,Caleb,00-0041053
-2026,MIN,DB,6.0,ACT,Jakobe Thomas,Jakobe,Thomas,Jakobe,00-0041054
+2026,MIN,DB,6.0,INA,Jakobe Thomas,Jakobe,Thomas,Jakobe,00-0041054
 2026,JAX,DB,22.0,ACT,Jalen Huskey,Jalen,Huskey,Jalen,00-0041055
 2026,NYJ,QB,10.0,ACT,Cade Klubnik,Cade,Klubnik,Cade,00-0041056
 2026,TB,DB,22.0,ACT,Keionte Scott,Keionte,Scott,Keionte,00-0041057
@@ -2655,7 +2660,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,JAX,WR,19.0,ACT,Josh Cameron,Josh,Cameron,Josh,00-0041100
 2026,NYG,OL,74.0,ACT,J.C. Davis,J.C.,Davis,J.C.,00-0041101
 2026,NYG,LB,51.0,ACT,Jack Kelly,Jack,Kelly,Jack,00-0041102
-2026,NE,OL,68.0,ACT,Dametrious Crownover,Dametrious,Crownover,Dametrious,00-0041103
+2026,NE,OL,68.0,INA,Dametrious Crownover,Dametrious,Crownover,Dametrious,00-0041103
 2026,MIN,RB,21.0,RES,Demond Claiborne,Demond,Claiborne,Demond,00-0041104
 2026,LAC,OL,65.0,ACT,Logan Taylor,Logan,Taylor,Logan,00-0041105
 2026,JAX,WR,18.0,ACT,C.J. Williams,Christian,Williams,C.J.,00-0041106
@@ -2839,7 +2844,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,HOU,DB,37.0,DEV,Collin Wright,Collin,Wright,Collin,00-0041313
 2026,NE,TE,84.0,DEV,Tanner Arkin,Tanner,Arkin,Tanner,00-0041314
 2026,LV,DL,64.0,DEV,David Blay Jr.,David,Blay,David,00-0041315
-2026,NE,DB,29.0,ACT,Channing Canada,Channing,Canada,Channing,00-0041316
+2026,NE,DB,29.0,INA,Channing Canada,Channing,Canada,Channing,00-0041316
 2026,WAS,WR,88.0,DEV,Nick DeGennaro,Nick,DeGennaro,Nick,00-0041317
 2026,NE,WR,83.0,DEV,Kyle Dixon,Kyle,Dixon,Kyle,00-0041318
 2026,NE,WR,88.0,DEV,Cameron Dorner,Cameron,Dorner,Cameron,00-0041319
@@ -2878,7 +2883,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,SF,DL,96.0,ACT,James Thompson Jr.,James,Thompson,James,00-0041363
 2026,GB,DB,40.0,DEV,Elijah Culp,Elijah,Culp,Elijah,00-0041364
 2026,HOU,OL,62.0,DEV,Ka'ena Decambra,Ka'ena,De Cambra,Ka'ena,00-0041365
-2026,MIA,TE,46.0,DEV,Jameson Geers,Jameson,Geers,Jameson,00-0041366
+2026,MIA,TE,45.0,DEV,Jameson Geers,Jameson,Geers,Jameson,00-0041366
 2026,ARI,LB,49.0,DEV,Cam Robertson,Cameron,Robertson,Cameron,00-0041367
 2026,ARI,WR,83.0,ACT,Harrison Wallace III,Harrison,Wallace,Harrison,00-0041368
 2026,ARI,DL,96.0,DEV,Damonic Williams,Damonic,Williams,Damonic,00-0041369
@@ -3009,7 +3014,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,NYG,LB,52.0,ACT,Arvell Reese,Arvell,Reese,Arvell,00-0041509
 2026,LA,TE,86.0,ACT,Max Klare,Maxwell,Klare,Max,00-0041510
 2026,NYJ,WR,11.0,ACT,Omar Cooper Jr.,Omar,Cooper,Omar,00-0041511
-2026,SEA,RB,8.0,ACT,Jadarian Price,Jadarian,Price,Jadarian,00-0041512
+2026,SEA,RB,8.0,RES,Jadarian Price,Jadarian,Price,Jadarian,00-0041512
 2026,IND,OL,61.0,CUT,Josh Kreutz,Josh,Kreutz,Josh,00-0041513
 2026,MIA,DB,45.0,CUT,Jai'Onte' McMillan,Jai'Onte',McMillan,Jai'Onte',00-0041514
 2026,TEN,LB,53.0,CUT,Chase Wilson,Chase,Wilson,Chase,00-0041515
@@ -3036,7 +3041,7 @@ season,team,position,jersey_number,status,full_name,first_name,last_name,footbal
 2026,CHI,OL,54.0,ACT,Logan Jones,Logan,Jones,Logan,00-0041539
 2026,PHI,DL,78.0,DEV,Zion Wilson,Zion,Wilson,Zion,00-0041540
 2026,NE,OL,74.0,ACT,Caleb Lomu,Caleb,Lomu,Caleb,00-0041541
-2026,MIA,WR,83.0,DEV,Malick Meiga,Malick,Meiga,Malick,00-0041542
+2026,MIA,WR,35.0,DEV,Malick Meiga,Malick,Meiga,Malick,00-0041542
 2026,KC,DB,5.0,ACT,Mansoor Delane,Mansoor,Delane,Mansoor,00-0041543
 2026,LAC,LB,90.0,ACT,Akheem Mesidor,Akheem,Mesidor,Akheem,00-0041544
 2026,KC,DL,99.0,ACT,Peter Woods,Larryn,Woods,Peter,00-0041545
