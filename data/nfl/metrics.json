@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "sport": "nfl",
   "break_even": 51.75,
   "venue": "kalshi_taker",
@@ -15,11 +15,11 @@
       "clv": null
     },
     "all_games": {
-      "n": 193,
-      "wins": 93,
+      "n": 194,
+      "wins": 94,
       "losses": 100,
       "pushes": 0,
-      "win_pct": 48.2,
+      "win_pct": 48.5,
       "units": 0.0,
       "roi": 0.0,
       "clv": -0.33
@@ -34,7 +34,7 @@
       "roi": 0.0,
       "clv": null
     },
-    "mae": 10.62,
+    "mae": 10.67,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -60,14 +60,14 @@
       },
       {
         "bucket": "2-3",
-        "n": 39,
-        "wins": 21,
+        "n": 40,
+        "wins": 22,
         "losses": 18,
         "pushes": 0,
-        "win_pct": 53.8,
+        "win_pct": 55.0,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.56
+        "clv": -0.55
       },
       {
         "bucket": "3-5",
@@ -105,14 +105,14 @@
       "clv": -0.75
     },
     "all_games": {
-      "n": 193,
-      "wins": 89,
+      "n": 194,
+      "wins": 90,
       "losses": 98,
       "pushes": 6,
-      "win_pct": 47.6,
+      "win_pct": 47.9,
       "units": -0.36,
       "roi": -100.0,
-      "clv": -0.17
+      "clv": -0.15
     },
     "last2weeks": {
       "n": 2,
@@ -124,7 +124,7 @@
       "roi": -100.0,
       "clv": -0.75
     },
-    "mae": 9.32,
+    "mae": 9.29,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -150,14 +150,14 @@
       },
       {
         "bucket": "2-3",
-        "n": 50,
-        "wins": 21,
+        "n": 51,
+        "wins": 22,
         "losses": 26,
         "pushes": 3,
-        "win_pct": 44.7,
+        "win_pct": 45.8,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.01
+        "clv": 0.03
       },
       {
         "bucket": "3-5",
@@ -295,6 +295,15 @@
     {
       "week": 13,
       "games": 14,
+      "total_units": 0.0,
+      "spread_units": 0.0,
+      "played": 0,
+      "cum_total": 0.0,
+      "cum_spread": -0.36
+    },
+    {
+      "week": 14,
+      "games": 1,
       "total_units": 0.0,
       "spread_units": 0.0,
       "played": 0,
