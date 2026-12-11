@@ -13373,7 +13373,7 @@ game_id,season,week,date,home_team,away_team,spread_home,spread_open,total_line,
 401934111,2026,15,2026-12-11,Montana State,Mercer,-16.5,-14.5,53.5,54.5,DraftKings,1
 401934112,2026,15,2026-12-12,South Dakota State,Youngstown State,-13.5,-14.5,61.5,63.5,DraftKings,1
 401934113,2026,15,2026-12-12,Tarleton State,South Dakota,-7.0,-7.5,60.5,61.5,DraftKings,1
-401934114,2026,15,2026-12-12,Stephen F. Austin,Austin Peay,-10.0,-11.5,60.5,59.5,DraftKings,1
+401934114,2026,15,2026-12-12,Stephen F. Austin,Austin Peay,-10.0,-11.5,59.5,59.5,DraftKings,1
 401874295,2026,1,2026-12-18,BYU,Indiana,-1.0,1.0,44.0,44.0,Bovada,2
 401874296,2026,1,2026-12-19,Tennessee,Iowa,-4.0,-5.0,37.0,37.5,Bovada,2
 401874297,2026,1,2026-12-19,Texas,Boise State,-20.5,-20.0,51.5,50.5,Bovada/DraftKings,2
@@ -13402,7 +13402,7 @@ game_id,season,week,date,home_team,away_team,spread_home,spread_open,total_line,
 401874422,2026,1,2026-12-26,UCF,Minnesota,-3.5,-3.5,41.5,41.5,Bovada,2
 401874423,2026,1,2026-12-28,Virginia Tech,Army,-3.5,-3.5,50.5,50.5,Bovada,2
 401874424,2026,1,2026-12-29,South Carolina,East Carolina,-11.5,-12.5,45.5,45.5,Bovada,2
-401874425,2026,1,2026-12-29,Clemson,Oklahoma State,2.0,-1.0,52.0,51.0,Bovada,2
+401874425,2026,1,2026-12-29,Clemson,Oklahoma State,-1.5,-1.0,51.5,51.0,Bovada,2
 401874426,2026,1,2026-12-29,Oregon,Houston,-4.0,-4.0,56.0,56.0,Bovada,2
 401874427,2026,1,2026-12-30,Auburn,Louisville,-7.0,-1.5,50.0,55.0,Bovada,2
 401874428,2026,1,2026-12-30,Kentucky,Penn State,-3.0,-3.0,46.5,46.5,Bovada,2
