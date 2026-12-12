@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "sport": "ncaab",
   "break_even": 52.38,
   "spreads": {
@@ -14,37 +14,37 @@
       "clv": null
     },
     "all_games": {
-      "n": 1651,
-      "wins": 851,
-      "losses": 800,
+      "n": 1665,
+      "wins": 858,
+      "losses": 807,
       "pushes": 0,
       "win_pct": 51.5,
       "clv": 0.05
     },
     "last7": {
-      "n": 274,
+      "n": 270,
       "wins": 144,
-      "losses": 130,
+      "losses": 126,
       "pushes": 0,
-      "win_pct": 52.6
+      "win_pct": 53.3
     },
-    "mae": 9.39,
+    "mae": 9.38,
     "by_gap": [
       {
         "gap": "0-1",
-        "n": 1111,
-        "wins": 570,
-        "losses": 541,
+        "n": 1119,
+        "wins": 573,
+        "losses": 546,
         "pushes": 0,
-        "win_pct": 51.3
+        "win_pct": 51.2
       },
       {
         "gap": "1-2",
-        "n": 463,
-        "wins": 238,
-        "losses": 225,
+        "n": 469,
+        "wins": 242,
+        "losses": 227,
         "pushes": 0,
-        "win_pct": 51.4
+        "win_pct": 51.6
       },
       {
         "gap": "2-3",
@@ -76,45 +76,45 @@
       "clv": null
     },
     "all_games": {
-      "n": 1652,
-      "wins": 813,
-      "losses": 839,
+      "n": 1666,
+      "wins": 818,
+      "losses": 848,
       "pushes": 0,
-      "win_pct": 49.2,
+      "win_pct": 49.1,
       "clv": -0.14
     },
     "last7": {
-      "n": 274,
-      "wins": 124,
-      "losses": 150,
+      "n": 270,
+      "wins": 121,
+      "losses": 149,
       "pushes": 0,
-      "win_pct": 45.3
+      "win_pct": 44.8
     },
-    "mae": 13.2,
+    "mae": 13.24,
     "by_gap": [
       {
         "gap": "0-0.5",
-        "n": 856,
-        "wins": 436,
-        "losses": 420,
+        "n": 863,
+        "wins": 438,
+        "losses": 425,
         "pushes": 0,
-        "win_pct": 50.9
+        "win_pct": 50.8
       },
       {
         "gap": "0.5-1",
-        "n": 558,
-        "wins": 262,
-        "losses": 296,
+        "n": 562,
+        "wins": 264,
+        "losses": 298,
         "pushes": 0,
         "win_pct": 47.0
       },
       {
         "gap": "1-2",
-        "n": 226,
-        "wins": 105,
-        "losses": 121,
+        "n": 229,
+        "wins": 106,
+        "losses": 123,
         "pushes": 0,
-        "win_pct": 46.5
+        "win_pct": 46.3
       },
       {
         "gap": "2+",
@@ -131,18 +131,18 @@
       "week": "2026-12-07",
       "label": "Dec 7 \u2013 Dec 13",
       "spread": {
-        "n": 110,
-        "wins": 60,
-        "losses": 50,
+        "n": 124,
+        "wins": 67,
+        "losses": 57,
         "pushes": 0,
-        "win_pct": 54.5
+        "win_pct": 54.0
       },
       "total": {
-        "n": 110,
-        "wins": 58,
-        "losses": 52,
+        "n": 124,
+        "wins": 63,
+        "losses": 61,
         "pushes": 0,
-        "win_pct": 52.7
+        "win_pct": 50.8
       }
     },
     {
