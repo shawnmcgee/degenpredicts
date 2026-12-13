@@ -16,27 +16,27 @@
       "expected_pct": 49.7
     },
     "all_games": {
-      "n": 349,
-      "wins": 181,
+      "n": 350,
+      "wins": 182,
       "losses": 168,
       "pushes": 0,
-      "win_pct": 51.9,
+      "win_pct": 52.0,
       "units": -2.52,
       "roi": -72.6,
       "clv": -0.05,
       "expected_pct": 49.9
     },
-    "mae": 10.86,
+    "mae": 10.87,
     "by_edge": [
       {
         "bucket": "0-0.5",
         "lo": 0,
         "hi": 0.5,
-        "n": 120,
-        "wins": 58,
+        "n": 121,
+        "wins": 59,
         "losses": 62,
         "pushes": 0,
-        "win_pct": 48.3,
+        "win_pct": 48.8,
         "units": 0.0,
         "roi": 0.0,
         "clv": -0.1,
@@ -113,17 +113,17 @@
       "expected_pct": null
     },
     "all_games": {
-      "n": 349,
+      "n": 350,
       "wins": 193,
-      "losses": 156,
+      "losses": 157,
       "pushes": 0,
-      "win_pct": 55.3,
+      "win_pct": 55.1,
       "units": 0.0,
       "roi": 0.0,
-      "clv": -0.1,
+      "clv": -0.09,
       "expected_pct": 50.0
     },
-    "mae": 14.31,
+    "mae": 14.37,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -157,14 +157,14 @@
         "bucket": "2-3",
         "lo": 2,
         "hi": 3,
-        "n": 45,
+        "n": 46,
         "wins": 23,
-        "losses": 22,
+        "losses": 23,
         "pushes": 0,
-        "win_pct": 51.1,
+        "win_pct": 50.0,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.2,
+        "clv": -0.15,
         "expected_pct": 50.0
       },
       {
@@ -210,14 +210,14 @@
       "expected_pct": null
     },
     "all_games": {
-      "n": 349,
+      "n": 350,
       "wins": 206,
-      "losses": 143,
+      "losses": 144,
       "pushes": 0,
-      "win_pct": 59.0,
+      "win_pct": 58.9,
       "units": 0.0,
       "roi": 0.0,
-      "clv": 0.48,
+      "clv": 0.47,
       "expected_pct": 60.4
     },
     "mae": null,
@@ -240,14 +240,14 @@
         "bucket": "+0.00-+0.02",
         "lo": 0.0,
         "hi": 0.02,
-        "n": 79,
+        "n": 80,
         "wins": 48,
-        "losses": 31,
+        "losses": 32,
         "pushes": 0,
-        "win_pct": 60.8,
+        "win_pct": 60.0,
         "units": 0.0,
         "roi": 0.0,
-        "clv": 0.47,
+        "clv": 0.44,
         "expected_pct": 58.4
       },
       {
@@ -353,7 +353,7 @@
     },
     {
       "week": "2026-W50",
-      "games": 19,
+      "games": 20,
       "spread_units": 0.0,
       "cum_spread": -2.52,
       "total_units": 0.0,
