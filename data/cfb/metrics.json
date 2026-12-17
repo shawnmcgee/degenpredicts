@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "break_even": 51.75,
   "venue": "kalshi_taker",
   "totals": {
@@ -14,19 +14,19 @@
       "clv": -1.04
     },
     "all_games": {
-      "n": 907,
-      "wins": 458,
+      "n": 908,
+      "wins": 459,
       "losses": 449,
       "pushes": 0,
-      "win_pct": 50.5,
+      "win_pct": 50.6,
       "units": -8.86,
       "roi": -46.4,
       "clv": -0.09
     },
     "by_class": {
       "fbs": {
-        "n": 762,
-        "wins": 373,
+        "n": 763,
+        "wins": 374,
         "losses": 389,
         "pushes": 0,
         "win_pct": 49.0,
@@ -81,14 +81,14 @@
       },
       {
         "bucket": "2-3",
-        "n": 180,
-        "wins": 93,
+        "n": 181,
+        "wins": 94,
         "losses": 87,
         "pushes": 0,
-        "win_pct": 51.7,
+        "win_pct": 51.9,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.24
+        "clv": -0.23
       },
       {
         "bucket": "3-5",
@@ -137,9 +137,9 @@
       "clv": -0.55
     },
     "all_games": {
-      "n": 907,
+      "n": 908,
       "wins": 449,
-      "losses": 441,
+      "losses": 442,
       "pushes": 17,
       "win_pct": 50.4,
       "units": 1.62,
@@ -148,9 +148,9 @@
     },
     "by_class": {
       "fbs": {
-        "n": 762,
+        "n": 763,
         "wins": 378,
-        "losses": 367,
+        "losses": 368,
         "pushes": 17,
         "win_pct": 50.7,
         "units": 2.79,
@@ -178,7 +178,7 @@
       "roi": 99.7,
       "clv": 0.33
     },
-    "mae": 11.66,
+    "mae": 11.68,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -204,14 +204,14 @@
       },
       {
         "bucket": "2-3",
-        "n": 187,
+        "n": 188,
         "wins": 101,
-        "losses": 84,
+        "losses": 85,
         "pushes": 2,
-        "win_pct": 54.6,
+        "win_pct": 54.3,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.17
+        "clv": -0.15
       },
       {
         "bucket": "3-5",
@@ -251,7 +251,7 @@
   "by_week": [
     {
       "week": 1,
-      "games": 107,
+      "games": 108,
       "total_units": 0.0,
       "spread_units": 0.0,
       "played": 0,
@@ -385,6 +385,6 @@
       "cum_spread": 1.61
     }
   ],
-  "graded_games": 907,
+  "graded_games": 908,
   "fcs_games": 145
 }
