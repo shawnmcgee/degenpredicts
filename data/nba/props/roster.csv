@@ -55,7 +55,7 @@ LAC,6580,Bradley Beal,3,G
 LAC,4845363,Cam Christie,24,G
 LAC,5106258,Gradey Dick,9,G
 LAC,4396907,Darius Garland,10,G
-LAC,3064290,Aaron Gordon,32,F
+LAC,3064290,Aaron Gordon,,F
 LAC,3913176,Brandon Ingram,7,F
 LAC,4432170,Isaiah Jackson,23,F
 LAC,3448,Brook Lopez,11,C
@@ -63,7 +63,7 @@ LAC,5105832,Nick Martinelli,12,F
 LAC,5075626,Baba Miller,18,F
 LAC,4396818,Jordan Miller,22,G
 LAC,5108024,Yanic Konan Niederhauser,14,C
-LAC,4431690,Zeke Nnaji,22,F
+LAC,4431690,Zeke Nnaji,,F
 LAC,4398390,Jalen Pickett,21,G
 LAC,4702352,Kobe Sanders,4,G
 LAC,4065778,Max Strus,31,G
@@ -238,7 +238,7 @@ PHX,4278402,Jordan Goodwin,23,G
 PHX,4601023,Oso Ighodaro,11,F
 PHX,3913174,Luke Kennard,8,G
 PHX,5203685,Khaman Maluach,10,C
-PHX,3907497,Dejounte Murray,5,G
+PHX,3907497,Dejounte Murray,,G
 PHX,5041953,Koa Peat,18,F
 PHX,4066268,Duop Reath,26,C
 PHX,4592714,Pat Spencer,61,G
