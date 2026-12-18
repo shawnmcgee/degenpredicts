@@ -4853,22 +4853,22 @@ game_id,season,week,season_type,playoff_round,date,tip_et,kickoff_utc,start_time
 2026_15_NO_TB,2026,15,REG,0,2026-12-20,"Sun Dec 20, 1:00 PM",2026-12-20T13:00:00-05:00,False,Sunday,TB,NO,,,,,False,True,NFC South,NFC South,7.0,7.0,outdoors,grass,,,TAM00,Baker Mayfield,Spencer Rattler,False
 2026_15_NYJ_ARI,2026,15,REG,0,2026-12-20,"Sun Dec 20, 4:05 PM",2026-12-20T16:05:00-05:00,False,Sunday,ARI,NYJ,,,,,False,False,NFC West,AFC East,14.0,7.0,,grass,,,PHO00,Kedon Slovis,Geno Smith,False
 2026_15_NE_KC,2026,15,REG,0,2026-12-21,"Mon Dec 21, 8:15 PM",2026-12-21T20:15:00-05:00,False,Monday,KC,NE,,,,,False,False,AFC West,AFC East,8.0,11.0,outdoors,grass,,,KAN00,Patrick Mahomes,Tommy DeVito,False
-2026_16_HOU_PHI,2026,16,REG,0,2026-12-24,"Thu Dec 24, 8:15 PM",2026-12-24T20:15:00-05:00,False,Thursday,PHI,HOU,,,,,False,False,NFC East,AFC South,5.0,4.0,outdoors,grass,,,PHI00,,,False
-2026_16_BUF_DEN,2026,16,REG,0,2026-12-25,"Fri Dec 25, 4:30 PM",2026-12-25T16:30:00-05:00,False,Friday,DEN,BUF,,,,,False,False,AFC West,AFC East,5.0,6.0,outdoors,grass,,,DEN00,,,False
-2026_16_GB_CHI,2026,16,REG,0,2026-12-25,"Fri Dec 25, 1:00 PM",2026-12-25T13:00:00-05:00,False,Friday,CHI,GB,,,,,False,True,NFC North,NFC North,6.0,5.0,outdoors,grass,,,CHI98,,,False
-2026_16_LA_SEA,2026,16,REG,0,2026-12-25,"Fri Dec 25, 8:15 PM",2026-12-25T20:15:00-05:00,False,Friday,SEA,LA,,,,,False,True,NFC West,NFC West,6.0,5.0,outdoors,fieldturf,,,SEA00,,,False
-2026_16_CIN_IND,2026,16,REG,0,2026-12-26,"Sat Dec 26, 4:30 PM",2026-12-26T16:30:00-05:00,False,Saturday,IND,CIN,,,,,False,False,AFC South,AFC North,7.0,7.0,,fieldturf,,,IND00,,,False
-2026_16_WAS_MIN,2026,16,REG,0,2026-12-26,"Sat Dec 26, 8:00 PM",2026-12-26T20:00:00-05:00,False,Saturday,MIN,WAS,,,,,False,False,NFC North,NFC East,7.0,7.0,dome,sportturf,,,MIN01,,,False
-2026_16_ARI_NO,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,NO,ARI,,,,,False,False,NFC South,NFC West,7.0,7.0,dome,sportturf,,,NOR00,,,False
-2026_16_CAR_PIT,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,PIT,CAR,,,,,False,False,AFC North,NFC South,7.0,7.0,outdoors,grass,,,PIT00,,,False
-2026_16_CLE_BAL,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,BAL,CLE,,,,,False,True,AFC North,AFC North,7.0,7.0,outdoors,grass,,,BAL00,,,False
-2026_16_JAX_DAL,2026,16,REG,0,2026-12-27,"Sun Dec 27, 8:20 PM",2026-12-27T20:20:00-05:00,False,Sunday,DAL,JAX,,,,,False,False,NFC East,AFC South,7.0,7.0,,matrixturf,,,DAL00,,,False
-2026_16_LAC_MIA,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,MIA,LAC,,,,,False,False,AFC East,AFC West,7.0,10.0,outdoors,grass,,,MIA00,,,False
-2026_16_NE_NYJ,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,NYJ,NE,,,,,False,True,AFC East,AFC East,7.0,6.0,outdoors,fieldturf,,,NYC01,,,False
-2026_16_SF_KC,2026,16,REG,0,2026-12-27,"Sun Dec 27, 4:25 PM",2026-12-27T16:25:00-05:00,False,Sunday,KC,SF,,,,,False,False,AFC West,NFC West,6.0,10.0,outdoors,grass,,,KAN00,,,False
-2026_16_TB_ATL,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,ATL,TB,,,,,False,True,NFC South,NFC South,7.0,7.0,,fieldturf,,,ATL97,,,False
-2026_16_TEN_LV,2026,16,REG,0,2026-12-27,"Sun Dec 27, 4:05 PM",2026-12-27T16:05:00-05:00,False,Sunday,LV,TEN,,,,,False,False,AFC West,AFC South,7.0,7.0,dome,grass,,,VEG00,,,False
-2026_16_NYG_DET,2026,16,REG,0,2026-12-28,"Mon Dec 28, 8:15 PM",2026-12-28T20:15:00-05:00,False,Monday,DET,NYG,,,,,False,False,NFC North,NFC East,8.0,8.0,dome,fieldturf,,,DET00,,,False
+2026_16_HOU_PHI,2026,16,REG,0,2026-12-24,"Thu Dec 24, 8:15 PM",2026-12-24T20:15:00-05:00,False,Thursday,PHI,HOU,,,,,False,False,NFC East,AFC South,5.0,4.0,outdoors,grass,,,PHI00,Joe Milton III,C.J. Stroud,False
+2026_16_BUF_DEN,2026,16,REG,0,2026-12-25,"Fri Dec 25, 4:30 PM",2026-12-25T16:30:00-05:00,False,Friday,DEN,BUF,,,,,False,False,AFC West,AFC East,5.0,6.0,outdoors,grass,,,DEN00,Bo Nix,Josh Allen,False
+2026_16_GB_CHI,2026,16,REG,0,2026-12-25,"Fri Dec 25, 1:00 PM",2026-12-25T13:00:00-05:00,False,Friday,CHI,GB,,,,,False,True,NFC North,NFC North,6.0,5.0,outdoors,grass,,,CHI98,Caleb Williams,Jordan Love,False
+2026_16_LA_SEA,2026,16,REG,0,2026-12-25,"Fri Dec 25, 8:15 PM",2026-12-25T20:15:00-05:00,False,Friday,SEA,LA,,,,,False,True,NFC West,NFC West,6.0,5.0,outdoors,fieldturf,,,SEA00,Sam Darnold,Matthew Stafford,False
+2026_16_CIN_IND,2026,16,REG,0,2026-12-26,"Sat Dec 26, 4:30 PM",2026-12-26T16:30:00-05:00,False,Saturday,IND,CIN,,,,,False,False,AFC South,AFC North,7.0,7.0,,fieldturf,,,IND00,Anthony Richardson,Joe Burrow,False
+2026_16_WAS_MIN,2026,16,REG,0,2026-12-26,"Sat Dec 26, 8:00 PM",2026-12-26T20:00:00-05:00,False,Saturday,MIN,WAS,,,,,False,False,NFC North,NFC East,7.0,7.0,dome,sportturf,,,MIN01,Kirk Cousins,Jayden Daniels,False
+2026_16_ARI_NO,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,NO,ARI,,,,,False,False,NFC South,NFC West,7.0,7.0,dome,sportturf,,,NOR00,Spencer Rattler,Kedon Slovis,False
+2026_16_CAR_PIT,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,PIT,CAR,,,,,False,False,AFC North,NFC South,7.0,7.0,outdoors,grass,,,PIT00,Mason Rudolph,Bryce Young,False
+2026_16_CLE_BAL,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,BAL,CLE,,,,,False,True,AFC North,AFC North,7.0,7.0,outdoors,grass,,,BAL00,Jacoby Brissett,Shedeur Sanders,False
+2026_16_JAX_DAL,2026,16,REG,0,2026-12-27,"Sun Dec 27, 8:20 PM",2026-12-27T20:20:00-05:00,False,Sunday,DAL,JAX,,,,,False,False,NFC East,AFC South,7.0,7.0,,matrixturf,,,DAL00,Dak Prescott,Trevor Lawrence,False
+2026_16_LAC_MIA,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,MIA,LAC,,,,,False,False,AFC East,AFC West,7.0,10.0,outdoors,grass,,,MIA00,Kyle McCord,Justin Herbert,False
+2026_16_NE_NYJ,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,NYJ,NE,,,,,False,True,AFC East,AFC East,7.0,6.0,outdoors,fieldturf,,,NYC01,Geno Smith,Tommy DeVito,False
+2026_16_SF_KC,2026,16,REG,0,2026-12-27,"Sun Dec 27, 4:25 PM",2026-12-27T16:25:00-05:00,False,Sunday,KC,SF,,,,,False,False,AFC West,NFC West,6.0,10.0,outdoors,grass,,,KAN00,Patrick Mahomes,Brock Purdy,False
+2026_16_TB_ATL,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,ATL,TB,,,,,False,True,NFC South,NFC South,7.0,7.0,,fieldturf,,,ATL97,Andy Dalton,Baker Mayfield,False
+2026_16_TEN_LV,2026,16,REG,0,2026-12-27,"Sun Dec 27, 4:05 PM",2026-12-27T16:05:00-05:00,False,Sunday,LV,TEN,,,,,False,False,AFC West,AFC South,7.0,7.0,dome,grass,,,VEG00,Fernando Mendoza,Cam Ward,False
+2026_16_NYG_DET,2026,16,REG,0,2026-12-28,"Mon Dec 28, 8:15 PM",2026-12-28T20:15:00-05:00,False,Monday,DET,NYG,,,,,False,False,NFC North,NFC East,8.0,8.0,dome,fieldturf,,,DET00,Jared Goff,J.J. McCarthy,False
 2026_17_BAL_CIN,2026,17,REG,0,2026-12-31,"Thu Dec 31, 8:15 PM",2026-12-31T20:15:00-05:00,False,Thursday,CIN,BAL,,,,,False,True,AFC North,AFC North,4.0,4.0,outdoors,fieldturf,,,CIN00,,,False
 2026_17_BUF_MIA,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,MIA,BUF,,,,,False,True,AFC East,AFC East,7.0,9.0,outdoors,grass,,,MIA00,,,False
 2026_17_DEN_NE,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,NE,DEN,,,,,False,False,AFC East,AFC West,7.0,9.0,outdoors,fieldturf,,,BOS00,,,False
