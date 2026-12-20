@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-11T07:02:15+00:00",
+  "trained_at": "2026-12-20T18:12:59+00:00",
   "sklearn": "1.10.0",
   "features": [
     "pos_qb",
@@ -239,7 +239,7 @@
           "mae_baseline": 64.52
         }
       ],
-      "n_train": 6512
+      "n_train": 6546
     },
     "rush_yds": {
       "market": "rush_yds",
@@ -402,7 +402,7 @@
           "mae_baseline": 18.32
         }
       ],
-      "n_train": 24304
+      "n_train": 24430
     },
     "rec_yds": {
       "market": "rec_yds",
@@ -559,7 +559,7 @@
           "mae_baseline": 18.01
         }
       ],
-      "n_train": 55787
+      "n_train": 56082
     },
     "receptions": {
       "market": "receptions",
@@ -728,7 +728,7 @@
           "mae_baseline": 1.37
         }
       ],
-      "n_train": 55787
+      "n_train": 56082
     },
     "anytime_td": {
       "market": "anytime_td",
@@ -922,7 +922,7 @@
           "actual": 42.1
         }
       ],
-      "n_train": 59074
+      "n_train": 59376
     }
   }
 }
