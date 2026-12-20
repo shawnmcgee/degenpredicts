@@ -111,7 +111,7 @@
   <div class="topbar">
     <div>
       <h1>DegenPredicts — NHL</h1>
-      <div class="sub">NHL puck lines and totals &middot; 9 games
+      <div class="sub">NHL puck lines and totals &middot; 14 games
         on the board &middot; updated 2026-12-20</div>
     </div>
     
@@ -206,7 +206,7 @@
   </div>
   <div class="controls" role="group" aria-label="Day">
     <button class="chip" aria-pressed="true" data-day="all">All days</button>
-    <button class="chip" aria-pressed="false" data-day="2026-12-20">Sun Dec 20</button>
+    <button class="chip" aria-pressed="false" data-day="2026-12-20">Sun Dec 20</button><button class="chip" aria-pressed="false" data-day="2026-12-21">Mon Dec 21</button>
   </div>
   <div class="controls" role="group" aria-label="Filters">
     <button class="chip" aria-pressed="false" data-f="plays">Plays only</button>
@@ -220,43 +220,85 @@
   <div id="list">
   
   <div class="game "
-       data-day="2026-12-20" data-play="0" data-b2b="1"
+       data-day="2026-12-20" data-play="0" data-b2b="0"
+       data-backup="1"
+       data-search="col sea ilya nabokov philipp grubauer" data-kick="2026-12-21T01:10:00+00:00">
+    <div class="ghead">
+      <span>Sun Dec 20, 8:10 PM</span>
+      <span>best EV +2.8%</span>
+    </div>
+    <div class="matchup">SEA<span class="at">at</span>COL</div>
+    
+    <div class="goalies">In net:
+      SEA <b title="Philipp Grubauer">Grubauer</b>
+      <span class="gs projected">projected</span> &middot; COL <b title="Ilya Nabokov">Nabokov</b>
+      <span class="gs confirmed">confirmed</span> <span class="gs backup">backup</span>
+    </div>
+    
+    <div class="probs" title="Our probability of each outcome after 60 minutes">
+      <div class="ph" style="flex:61.8">COL 62%</div>
+      <div class="pot" style="flex:18.6">OT 19%</div>
+      <div class="pa" style="flex:19.6">SEA 20%</div>
+    </div>
+    <div class="scoreline">
+      <span>Win incl. OT <b>COL 73.6%</b> &middot; market 74.0%</span>
+      <span>Goals <b>6.87</b> &middot; market 6.83 &middot; margin <b>+1.56</b></span>
+    </div>
+    
+    <div class="bets">
+      <div class="bet">
+        <div class="l">Puck line <span class="tag pass">no play</span></div>
+        <div class="p">SEA +1.5<span class="px">+114</span></div>
+        <div class="d">ours <b>47.9%</b> &middot; market 45.1% &middot; EV +2.8%</div>
+        <div class="hit">Hit <b class="">66.7%</b> (2-1) this season at EV 2–4%</div>
+      </div>
+      <div class="bet">
+        <div class="l">Total <span class="tag pass">no play</span></div>
+        <div class="p">Over 6.5<span class="px">-135</span></div>
+        <div class="d">ours <b>55.7%</b> &middot; market 55.0% &middot; EV -3.1%</div>
+        <div class="hit">Hit <b class="down">47.0%</b> (70-79) this season when we're 0.03–0.06 goals off the market</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="game "
+       data-day="2026-12-20" data-play="0" data-b2b="0"
        data-backup="1"
        data-search="edm ana devon levi ville husso" data-kick="2026-12-21T00:10:00+00:00">
     <div class="ghead">
       <span>Sun Dec 20, 7:10 PM</span>
-      <span>best EV +0.1%</span>
+      <span>best EV -0.6%</span>
     </div>
     <div class="matchup">ANA<span class="at">at</span>EDM</div>
-    <div class="ctx">EDM on a back-to-back · ANA +6 days rest</div>
+    
     <div class="goalies">In net:
       ANA <b title="Ville Husso">Husso</b>
       <span class="gs projected">projected</span> <span class="gs backup">backup</span> &middot; EDM <b title="Devon Levi">Levi</b>
-      <span class="gs projected">projected</span>
+      <span class="gs confirmed">confirmed</span>
     </div>
     
     <div class="probs" title="Our probability of each outcome after 60 minutes">
-      <div class="ph" style="flex:42.7">EDM 43%</div>
+      <div class="ph" style="flex:43.2">EDM 43%</div>
       <div class="pot" style="flex:22.1">OT 22%</div>
-      <div class="pa" style="flex:35.2">ANA 35%</div>
+      <div class="pa" style="flex:34.7">ANA 35%</div>
     </div>
     <div class="scoreline">
-      <span>Win incl. OT <b>EDM 54.4%</b> &middot; market 56.7%</span>
-      <span>Goals <b>6.51</b> &middot; market 6.50 &middot; margin <b>+0.26</b></span>
+      <span>Win incl. OT <b>EDM 55.0%</b> &middot; market 56.4%</span>
+      <span>Goals <b>6.49</b> &middot; market 6.44 &middot; margin <b>+0.30</b></span>
     </div>
     
     <div class="bets">
       <div class="bet">
         <div class="l">Puck line <span class="tag pass">no play</span></div>
         <div class="p">ANA +1.5<span class="px">-200</span></div>
-        <div class="d">ours <b>66.7%</b> &middot; market 64.0% &middot; EV +0.1%</div>
-        <div class="hit">Hit <b class="down">39.3%</b> (11-17) this season at EV 0–2%</div>
+        <div class="d">ours <b>66.2%</b> &middot; market 64.5% &middot; EV -0.6%</div>
+        <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
       </div>
       <div class="bet">
         <div class="l">Total <span class="tag pass">no play</span></div>
-        <div class="p">Over 6.5<span class="px">-110</span></div>
-        <div class="d">ours <b>50.2%</b> &middot; market 50.1% &middot; EV -4.0%</div>
-        <div class="hit">Hit <b class="up">50.5%</b> (112-110) this season when we're under 0.03 goals off the market</div>
+        <div class="p">Over 6.5<span class="px">-105</span></div>
+        <div class="d">ours <b>50.0%</b> &middot; market 49.2% &middot; EV -2.6%</div>
+        <div class="hit">Hit <b class="down">47.0%</b> (70-79) this season when we're 0.03–0.06 goals off the market</div>
       </div>
     </div>
   </div>
@@ -304,42 +346,294 @@
   </div>
   
   <div class="game "
-       data-day="2026-12-20" data-play="0" data-b2b="0"
-       data-backup="1"
-       data-search="col sea ilya nabokov joey daccord" data-kick="2026-12-21T01:10:00+00:00">
+       data-day="2026-12-21" data-play="0" data-b2b="0"
+       data-backup="0"
+       data-search="vgk car carter hart pyotr kochetkov" data-kick="2026-12-22T03:10:00+00:00">
     <div class="ghead">
-      <span>Sun Dec 20, 8:10 PM</span>
-      <span>best EV -2.1%</span>
+      <span>Mon Dec 21, 10:10 PM</span>
+      <span>best EV -1.1%</span>
     </div>
-    <div class="matchup">SEA<span class="at">at</span>COL</div>
-    
+    <div class="matchup">CAR<span class="at">at</span>VGK</div>
+    <div class="ctx">CAR 3,591 km trip · CAR 3 time zones</div>
     <div class="goalies">In net:
-      SEA <b title="Joey Daccord">Daccord</b>
-      <span class="gs projected">projected</span> &middot; COL <b title="Ilya Nabokov">Nabokov</b>
-      <span class="gs confirmed">confirmed</span> <span class="gs backup">backup</span>
+      CAR <b title="Pyotr Kochetkov">Kochetkov</b>
+      <span class="gs projected">projected</span> &middot; VGK <b title="Carter Hart">Hart</b>
+      <span class="gs projected">projected</span>
     </div>
     
     <div class="probs" title="Our probability of each outcome after 60 minutes">
-      <div class="ph" style="flex:61.4">COL 61%</div>
-      <div class="pot" style="flex:18.8">OT 19%</div>
-      <div class="pa" style="flex:19.8">SEA 20%</div>
+      <div class="ph" style="flex:30.0">VGK 30%</div>
+      <div class="pot" style="flex:21.7">OT 22%</div>
+      <div class="pa" style="flex:48.3">CAR 48%</div>
     </div>
     <div class="scoreline">
-      <span>Win incl. OT <b>COL 73.3%</b> &middot; market 73.7%</span>
-      <span>Goals <b>6.71</b> &middot; market 6.66 &middot; margin <b>+1.52</b></span>
+      <span>Win incl. OT <b>VGK 39.8%</b> &middot; market 40.0%</span>
+      <span>Goals <b>6.44</b> &middot; market 6.37 &middot; margin <b>-0.64</b></span>
     </div>
     
     <div class="bets">
       <div class="bet">
         <div class="l">Puck line <span class="tag pass">no play</span></div>
-        <div class="p">SEA +1.5<span class="px">+102</span></div>
-        <div class="d">ours <b>48.4%</b> &middot; market 47.3% &middot; EV -2.1%</div>
+        <div class="p">CAR -1.5<span class="px">+157</span></div>
+        <div class="d">ours <b>38.5%</b> &middot; market 37.2% &middot; EV -1.1%</div>
         <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
       </div>
       <div class="bet">
         <div class="l">Total <span class="tag pass">no play</span></div>
-        <div class="p">Over 6.5<span class="px">-120</span></div>
-        <div class="d">ours <b>53.3%</b> &middot; market 52.3% &middot; EV -2.5%</div>
+        <div class="p">Over 6.5<span class="px">+101</span></div>
+        <div class="d">ours <b>49.1%</b> &middot; market 47.9% &middot; EV -1.3%</div>
+        <div class="hit">Hit <b class="down">46.3%</b> (25-29) this season when we're 0.06–0.10 goals off the market</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="game "
+       data-day="2026-12-21" data-play="0" data-b2b="0"
+       data-backup="0"
+       data-search="fla stl jacob markstrom joel hofer" data-kick="2026-12-22T00:10:00+00:00">
+    <div class="ghead">
+      <span>Mon Dec 21, 7:10 PM</span>
+      <span>best EV -1.2%</span>
+    </div>
+    <div class="matchup">STL<span class="at">at</span>FLA</div>
+    
+    <div class="goalies">In net:
+      STL <b title="Joel Hofer">Hofer</b>
+      <span class="gs projected">projected</span> &middot; FLA <b title="Jacob Markstrom">Markstrom</b>
+      <span class="gs projected">projected</span>
+    </div>
+    
+    <div class="probs" title="Our probability of each outcome after 60 minutes">
+      <div class="ph" style="flex:50.7">FLA 51%</div>
+      <div class="pot" style="flex:21.3">OT 21%</div>
+      <div class="pa" style="flex:27.9">STL 28%</div>
+    </div>
+    <div class="scoreline">
+      <span>Win incl. OT <b>FLA 63.0%</b> &middot; market 63.3%</span>
+      <span>Goals <b>6.44</b> &middot; market 6.37 &middot; margin <b>+0.80</b></span>
+    </div>
+    
+    <div class="bets">
+      <div class="bet">
+        <div class="l">Puck line <span class="tag pass">no play</span></div>
+        <div class="p">FLA -1.5<span class="px">+142</span></div>
+        <div class="d">ours <b>40.8%</b> &middot; market 39.6% &middot; EV -1.5%</div>
+        <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
+      </div>
+      <div class="bet">
+        <div class="l">Total <span class="tag pass">no play</span></div>
+        <div class="p">Over 6<span class="px">-125</span></div>
+        <div class="d">ours <b>54.8%</b> &middot; market 53.6% &middot; EV -1.2%</div>
+        <div class="hit">Hit <b class="down">46.3%</b> (25-29) this season when we're 0.06–0.10 goals off the market</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="game "
+       data-day="2026-12-20" data-play="0" data-b2b="0"
+       data-backup="1"
+       data-search="njd nsh connor hellebuyck justus annunen" data-kick="2026-12-21T00:10:00+00:00">
+    <div class="ghead">
+      <span>Sun Dec 20, 7:10 PM</span>
+      <span>best EV -1.5%</span>
+    </div>
+    <div class="matchup">NSH<span class="at">at</span>NJD</div>
+    
+    <div class="goalies">In net:
+      NSH <b title="Justus Annunen">Annunen</b>
+      <span class="gs confirmed">confirmed</span> <span class="gs backup">backup</span> &middot; NJD <b title="Connor Hellebuyck">Hellebuyck</b>
+      <span class="gs confirmed">confirmed</span>
+    </div>
+    
+    <div class="probs" title="Our probability of each outcome after 60 minutes">
+      <div class="ph" style="flex:48.5">NJD 48%</div>
+      <div class="pot" style="flex:21.7">OT 22%</div>
+      <div class="pa" style="flex:29.8">NSH 30%</div>
+    </div>
+    <div class="scoreline">
+      <span>Win incl. OT <b>NJD 60.7%</b> &middot; market 59.4%</span>
+      <span>Goals <b>6.42</b> &middot; market 6.35 &middot; margin <b>+0.66</b></span>
+    </div>
+    
+    <div class="bets">
+      <div class="bet">
+        <div class="l">Puck line <span class="tag pass">no play</span></div>
+        <div class="p">NJD -1.5<span class="px">+155</span></div>
+        <div class="d">ours <b>38.6%</b> &middot; market 37.9% &middot; EV -1.5%</div>
+        <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
+      </div>
+      <div class="bet">
+        <div class="l">Total <span class="tag pass">no play</span></div>
+        <div class="p">Over 6.5<span class="px">+100</span></div>
+        <div class="d">ours <b>48.7%</b> &middot; market 47.6% &middot; EV -2.5%</div>
+        <div class="hit">Hit <b class="down">46.3%</b> (25-29) this season when we're 0.06–0.10 goals off the market</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="game "
+       data-day="2026-12-20" data-play="0" data-b2b="0"
+       data-backup="1"
+       data-search="wpg dal nico daws casey desmith" data-kick="2026-12-20T22:10:00+00:00">
+    <div class="ghead">
+      <span>Sun Dec 20, 5:10 PM</span>
+      <span>best EV -1.7%</span>
+    </div>
+    <div class="matchup">DAL<span class="at">at</span>WPG</div>
+    <div class="ctx">DAL 2 time zones</div>
+    <div class="goalies">In net:
+      DAL <b title="Casey DeSmith">DeSmith</b>
+      <span class="gs confirmed">confirmed</span> <span class="gs backup">backup</span> &middot; WPG <b title="Nico Daws">Daws</b>
+      <span class="gs projected">projected</span>
+    </div>
+    
+    <div class="probs" title="Our probability of each outcome after 60 minutes">
+      <div class="ph" style="flex:36.5">WPG 36%</div>
+      <div class="pot" style="flex:22.8">OT 23%</div>
+      <div class="pa" style="flex:40.7">DAL 41%</div>
+    </div>
+    <div class="scoreline">
+      <span>Win incl. OT <b>WPG 47.8%</b> &middot; market 47.7%</span>
+      <span>Goals <b>6.02</b> &middot; market 6.00 &middot; margin <b>-0.14</b></span>
+    </div>
+    
+    <div class="bets">
+      <div class="bet">
+        <div class="l">Puck line <span class="tag pass">no play</span></div>
+        <div class="p">DAL -1.5<span class="px">+215</span></div>
+        <div class="d">ours <b>31.2%</b> &middot; market 30.5% &middot; EV -1.7%</div>
+        <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
+      </div>
+      <div class="bet">
+        <div class="l">Total <span class="tag pass">no play</span></div>
+        <div class="p">Over 5.5<span class="px">-120</span></div>
+        <div class="d">ours <b>52.5%</b> &middot; market 52.2% &middot; EV -3.9%</div>
+        <div class="hit">Hit <b class="up">50.5%</b> (112-110) this season when we're under 0.03 goals off the market</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="game "
+       data-day="2026-12-21" data-play="0" data-b2b="0"
+       data-backup="0"
+       data-search="tor wsh anthony stolarz logan thompson" data-kick="2026-12-21T19:10:00+00:00">
+    <div class="ghead">
+      <span>Mon Dec 21, 2:10 PM</span>
+      <span>best EV -2.0%</span>
+    </div>
+    <div class="matchup">WSH<span class="at">at</span>TOR</div>
+    
+    <div class="goalies">In net:
+      WSH <b title="Logan Thompson">Thompson</b>
+      <span class="gs projected">projected</span> &middot; TOR <b title="Anthony Stolarz">Stolarz</b>
+      <span class="gs projected">projected</span>
+    </div>
+    
+    <div class="probs" title="Our probability of each outcome after 60 minutes">
+      <div class="ph" style="flex:33.3">TOR 33%</div>
+      <div class="pot" style="flex:22.1">OT 22%</div>
+      <div class="pa" style="flex:44.6">WSH 45%</div>
+    </div>
+    <div class="scoreline">
+      <span>Win incl. OT <b>TOR 43.8%</b> &middot; market 43.9%</span>
+      <span>Goals <b>6.43</b> &middot; market 6.37 &middot; margin <b>-0.39</b></span>
+    </div>
+    
+    <div class="bets">
+      <div class="bet">
+        <div class="l">Puck line <span class="tag pass">no play</span></div>
+        <div class="p">WSH -1.5<span class="px">+180</span></div>
+        <div class="d">ours <b>35.0%</b> &middot; market 34.1% &middot; EV -2.0%</div>
+        <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
+      </div>
+      <div class="bet">
+        <div class="l">Total <span class="tag pass">no play</span></div>
+        <div class="p">Over 6.5<span class="px">+100</span></div>
+        <div class="d">ours <b>48.9%</b> &middot; market 48.0% &middot; EV -2.1%</div>
+        <div class="hit">Hit <b class="down">47.0%</b> (70-79) this season when we're 0.03–0.06 goals off the market</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="game "
+       data-day="2026-12-21" data-play="0" data-b2b="0"
+       data-backup="0"
+       data-search="van uta leevi merilainen karel vejmelka" data-kick="2026-12-22T02:10:00+00:00">
+    <div class="ghead">
+      <span>Mon Dec 21, 9:10 PM</span>
+      <span>best EV -2.1%</span>
+    </div>
+    <div class="matchup">UTA<span class="at">at</span>VAN</div>
+    
+    <div class="goalies">In net:
+      UTA <b title="Karel Vejmelka">Vejmelka</b>
+      <span class="gs projected">projected</span> &middot; VAN <b title="Leevi Merilainen">Merilainen</b>
+      <span class="gs projected">projected</span>
+    </div>
+    
+    <div class="probs" title="Our probability of each outcome after 60 minutes">
+      <div class="ph" style="flex:22.4">VAN 22%</div>
+      <div class="pot" style="flex:20.0">OT 20%</div>
+      <div class="pa" style="flex:57.6">UTA 58%</div>
+    </div>
+    <div class="scoreline">
+      <span>Win incl. OT <b>VAN 30.4%</b> &middot; market 29.6%</span>
+      <span>Goals <b>6.50</b> &middot; market 6.43 &middot; margin <b>-1.25</b></span>
+    </div>
+    
+    <div class="bets">
+      <div class="bet">
+        <div class="l">Puck line <span class="tag pass">no play</span></div>
+        <div class="p">VAN +1.5<span class="px">-118</span></div>
+        <div class="d">ours <b>52.4%</b> &middot; market 51.1% &middot; EV -3.1%</div>
+        <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
+      </div>
+      <div class="bet">
+        <div class="l">Total <span class="tag pass">no play</span></div>
+        <div class="p">Over 6.5<span class="px">-104</span></div>
+        <div class="d">ours <b>50.0%</b> &middot; market 48.6% &middot; EV -2.1%</div>
+        <div class="hit">Hit <b class="down">46.3%</b> (25-29) this season when we're 0.06–0.10 goals off the market</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="game "
+       data-day="2026-12-21" data-play="0" data-b2b="1"
+       data-backup="1"
+       data-search="phi cbj joseph woll jet greaves" data-kick="2026-12-22T00:10:00+00:00">
+    <div class="ghead">
+      <span>Mon Dec 21, 7:10 PM</span>
+      <span>best EV -2.2%</span>
+    </div>
+    <div class="matchup">CBJ<span class="at">at</span>PHI</div>
+    <div class="ctx">PHI on a back-to-back · CBJ +6 days rest</div>
+    <div class="goalies">In net:
+      CBJ <b title="Jet Greaves">Greaves</b>
+      <span class="gs projected">projected</span> &middot; PHI <b title="Joseph Woll">Woll</b>
+      <span class="gs projected">projected</span> <span class="gs backup">backup</span>
+    </div>
+    
+    <div class="probs" title="Our probability of each outcome after 60 minutes">
+      <div class="ph" style="flex:36.7">PHI 37%</div>
+      <div class="pot" style="flex:22.8">OT 23%</div>
+      <div class="pa" style="flex:40.6">CBJ 41%</div>
+    </div>
+    <div class="scoreline">
+      <span>Win incl. OT <b>PHI 47.9%</b> &middot; market 48.6%</span>
+      <span>Goals <b>6.07</b> &middot; market 6.11 &middot; margin <b>-0.13</b></span>
+    </div>
+    
+    <div class="bets">
+      <div class="bet">
+        <div class="l">Puck line <span class="tag pass">no play</span></div>
+        <div class="p">PHI +1.5<span class="px">-238</span></div>
+        <div class="d">ours <b>68.9%</b> &middot; market 68.2% &middot; EV -2.2%</div>
+        <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
+      </div>
+      <div class="bet">
+        <div class="l">Total <span class="tag pass">no play</span></div>
+        <div class="p">Under 5.5<span class="px">+109</span></div>
+        <div class="d">ours <b>46.6%</b> &middot; market 45.9% &middot; EV -2.7%</div>
         <div class="hit">Hit <b class="down">47.0%</b> (70-79) this season when we're 0.03–0.06 goals off the market</div>
       </div>
     </div>
@@ -388,168 +682,84 @@
   </div>
   
   <div class="game "
-       data-day="2026-12-20" data-play="0" data-b2b="1"
+       data-day="2026-12-20" data-play="0" data-b2b="0"
        data-backup="1"
-       data-search="njd nsh connor hellebuyck justus annunen" data-kick="2026-12-21T00:10:00+00:00">
+       data-search="det tbl michal postava mads sogaard" data-kick="2026-12-20T22:10:00+00:00">
     <div class="ghead">
-      <span>Sun Dec 20, 7:10 PM</span>
-      <span>best EV -3.0%</span>
+      <span>Sun Dec 20, 5:10 PM</span>
+      <span>best EV -2.4%</span>
     </div>
-    <div class="matchup">NSH<span class="at">at</span>NJD</div>
-    <div class="ctx">NJD on a back-to-back · NSH +6 days rest</div>
+    <div class="matchup">TBL<span class="at">at</span>DET</div>
+    
     <div class="goalies">In net:
-      NSH <b title="Justus Annunen">Annunen</b>
-      <span class="gs projected">projected</span> <span class="gs backup">backup</span> &middot; NJD <b title="Connor Hellebuyck">Hellebuyck</b>
-      <span class="gs projected">projected</span>
+      TBL <b title="Mads Sogaard">Sogaard</b>
+      <span class="gs projected">projected</span> <span class="gs backup">backup</span> &middot; DET <b title="Michal Postava">Postava</b>
+      <span class="gs projected">projected</span> <span class="gs backup">backup</span>
     </div>
     
     <div class="probs" title="Our probability of each outcome after 60 minutes">
-      <div class="ph" style="flex:46.4">NJD 46%</div>
-      <div class="pot" style="flex:22.0">OT 22%</div>
-      <div class="pa" style="flex:31.6">NSH 32%</div>
+      <div class="ph" style="flex:36.6">DET 37%</div>
+      <div class="pot" style="flex:22.5">OT 22%</div>
+      <div class="pa" style="flex:40.9">TBL 41%</div>
     </div>
     <div class="scoreline">
-      <span>Win incl. OT <b>NJD 58.5%</b> &middot; market 58.1%</span>
-      <span>Goals <b>6.38</b> &middot; market 6.34 &middot; margin <b>+0.52</b></span>
+      <span>Win incl. OT <b>DET 47.7%</b> &middot; market 49.0%</span>
+      <span>Goals <b>6.23</b> &middot; market 6.22 &middot; margin <b>-0.14</b></span>
     </div>
     
     <div class="bets">
       <div class="bet">
         <div class="l">Puck line <span class="tag pass">no play</span></div>
-        <div class="p">NSH +1.5<span class="px">-192</span></div>
-        <div class="d">ours <b>63.4%</b> &middot; market 63.0% &middot; EV -3.7%</div>
+        <div class="p">TBL -1.5<span class="px">+210</span></div>
+        <div class="d">ours <b>31.5%</b> &middot; market 31.0% &middot; EV -2.4%</div>
         <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
       </div>
       <div class="bet">
         <div class="l">Total <span class="tag pass">no play</span></div>
-        <div class="p">Over 6.5<span class="px">+102</span></div>
-        <div class="d">ours <b>48.0%</b> &middot; market 47.5% &middot; EV -3.0%</div>
-        <div class="hit">Hit <b class="down">47.0%</b> (70-79) this season when we're 0.03–0.06 goals off the market</div>
-      </div>
-    </div>
-  </div>
-  
-  <div class="game "
-       data-day="2026-12-20" data-play="0" data-b2b="1"
-       data-backup="1"
-       data-search="buf lak colten ellis anton forsberg" data-kick="2026-12-20T23:10:00+00:00">
-    <div class="ghead">
-      <span>Sun Dec 20, 6:10 PM</span>
-      <span>best EV -3.2%</span>
-    </div>
-    <div class="matchup">LAK<span class="at">at</span>BUF</div>
-    <div class="ctx">LAK on a back-to-back · BUF +6 days rest</div>
-    <div class="goalies">In net:
-      LAK <b title="Anton Forsberg">Forsberg</b>
-      <span class="gs projected">projected</span> <span class="gs backup">backup</span> &middot; BUF <b title="Colten Ellis">Ellis</b>
-      <span class="gs projected">projected</span>
-    </div>
-    
-    <div class="probs" title="Our probability of each outcome after 60 minutes">
-      <div class="ph" style="flex:47.3">BUF 47%</div>
-      <div class="pot" style="flex:21.9">OT 22%</div>
-      <div class="pa" style="flex:30.7">LAK 31%</div>
-    </div>
-    <div class="scoreline">
-      <span>Win incl. OT <b>BUF 59.6%</b> &middot; market 59.0%</span>
-      <span>Goals <b>6.33</b> &middot; market 6.31 &middot; margin <b>+0.58</b></span>
-    </div>
-    
-    <div class="bets">
-      <div class="bet">
-        <div class="l">Puck line <span class="tag pass">no play</span></div>
-        <div class="p">LAK +1.5<span class="px">-185</span></div>
-        <div class="d">ours <b>62.5%</b> &middot; market 62.2% &middot; EV -3.7%</div>
-        <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
-      </div>
-      <div class="bet">
-        <div class="l">Total <span class="tag pass">no play</span></div>
-        <div class="p">Over 6.5<span class="px">+104</span></div>
-        <div class="d">ours <b>47.3%</b> &middot; market 47.0% &middot; EV -3.2%</div>
+        <div class="p">Over 6<span class="px">-112</span></div>
+        <div class="d">ours <b>51.0%</b> &middot; market 50.8% &middot; EV -3.0%</div>
         <div class="hit">Hit <b class="up">50.5%</b> (112-110) this season when we're under 0.03 goals off the market</div>
       </div>
     </div>
   </div>
   
   <div class="game "
-       data-day="2026-12-20" data-play="0" data-b2b="1"
+       data-day="2026-12-20" data-play="0" data-b2b="0"
        data-backup="1"
-       data-search="det tbl john gibson dennis hildeby" data-kick="2026-12-20T22:10:00+00:00">
+       data-search="buf lak ukko-pekka luukkonen carter george" data-kick="2026-12-20T23:10:00+00:00">
     <div class="ghead">
-      <span>Sun Dec 20, 5:10 PM</span>
-      <span>best EV -3.4%</span>
+      <span>Sun Dec 20, 6:10 PM</span>
+      <span>best EV -2.4%</span>
     </div>
-    <div class="matchup">TBL<span class="at">at</span>DET</div>
-    <div class="ctx">TBL on a back-to-back · DET +6 days rest</div>
+    <div class="matchup">LAK<span class="at">at</span>BUF</div>
+    <div class="ctx">LAK 3,532 km trip · LAK 3 time zones</div>
     <div class="goalies">In net:
-      TBL <b title="Dennis Hildeby">Hildeby</b>
-      <span class="gs projected">projected</span> <span class="gs backup">backup</span> &middot; DET <b title="John Gibson">Gibson</b>
-      <span class="gs projected">projected</span>
+      LAK <b title="Carter George">George</b>
+      <span class="gs projected">projected</span> <span class="gs backup">backup</span> &middot; BUF <b title="Ukko-Pekka Luukkonen">Luukkonen</b>
+      <span class="gs likely">likely</span>
     </div>
     
     <div class="probs" title="Our probability of each outcome after 60 minutes">
-      <div class="ph" style="flex:35.5">DET 36%</div>
-      <div class="pot" style="flex:22.6">OT 23%</div>
-      <div class="pa" style="flex:41.9">TBL 42%</div>
+      <div class="ph" style="flex:46.6">BUF 47%</div>
+      <div class="pot" style="flex:21.9">OT 22%</div>
+      <div class="pa" style="flex:31.5">LAK 32%</div>
     </div>
     <div class="scoreline">
-      <span>Win incl. OT <b>DET 46.6%</b> &middot; market 45.8%</span>
-      <span>Goals <b>6.17</b> &middot; market 6.20 &middot; margin <b>-0.21</b></span>
+      <span>Win incl. OT <b>BUF 58.7%</b> &middot; market 59.1%</span>
+      <span>Goals <b>6.42</b> &middot; market 6.36 &middot; margin <b>+0.53</b></span>
     </div>
     
     <div class="bets">
       <div class="bet">
         <div class="l">Puck line <span class="tag pass">no play</span></div>
-        <div class="p">DET +1.5<span class="px">-238</span></div>
-        <div class="d">ours <b>67.6%</b> &middot; market 67.5% &middot; EV -4.0%</div>
+        <div class="p">LAK +1.5<span class="px">-185</span></div>
+        <div class="d">ours <b>63.1%</b> &middot; market 62.2% &middot; EV -2.8%</div>
         <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
       </div>
       <div class="bet">
         <div class="l">Total <span class="tag pass">no play</span></div>
-        <div class="p">Under 6.5<span class="px">-134</span></div>
-        <div class="d">ours <b>55.4%</b> &middot; market 54.9% &middot; EV -3.4%</div>
-        <div class="hit">Hit <b class="down">47.0%</b> (70-79) this season when we're 0.03–0.06 goals off the market</div>
-      </div>
-    </div>
-  </div>
-  
-  <div class="game "
-       data-day="2026-12-20" data-play="0" data-b2b="1"
-       data-backup="0"
-       data-search="wpg dal stuart skinner jake oettinger" data-kick="2026-12-20T22:10:00+00:00">
-    <div class="ghead">
-      <span>Sun Dec 20, 5:10 PM</span>
-      <span>best EV -3.5%</span>
-    </div>
-    <div class="matchup">DAL<span class="at">at</span>WPG</div>
-    <div class="ctx">WPG on a back-to-back · DAL on a back-to-back</div>
-    <div class="goalies">In net:
-      DAL <b title="Jake Oettinger">Oettinger</b>
-      <span class="gs projected">projected</span> &middot; WPG <b title="Stuart Skinner">Skinner</b>
-      <span class="gs projected">projected</span>
-    </div>
-    
-    <div class="probs" title="Our probability of each outcome after 60 minutes">
-      <div class="ph" style="flex:34.3">WPG 34%</div>
-      <div class="pot" style="flex:22.8">OT 23%</div>
-      <div class="pa" style="flex:42.9">DAL 43%</div>
-    </div>
-    <div class="scoreline">
-      <span>Win incl. OT <b>WPG 45.2%</b> &middot; market 44.7%</span>
-      <span>Goals <b>5.94</b> &middot; market 5.98 &middot; margin <b>-0.29</b></span>
-    </div>
-    
-    <div class="bets">
-      <div class="bet">
-        <div class="l">Puck line <span class="tag pass">no play</span></div>
-        <div class="p">DAL -1.5<span class="px">+190</span></div>
-        <div class="d">ours <b>33.2%</b> &middot; market 33.1% &middot; EV -3.8%</div>
-        <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
-      </div>
-      <div class="bet">
-        <div class="l">Total <span class="tag pass">no play</span></div>
-        <div class="p">Under 5.5<span class="px">-102</span></div>
-        <div class="d">ours <b>48.7%</b> &middot; market 48.0% &middot; EV -3.5%</div>
+        <div class="p">Over 6.5<span class="px">+100</span></div>
+        <div class="d">ours <b>48.8%</b> &middot; market 47.8% &middot; EV -2.4%</div>
         <div class="hit">Hit <b class="down">47.0%</b> (70-79) this season when we're 0.03–0.06 goals off the market</div>
       </div>
     </div>
@@ -561,37 +771,37 @@
        data-search="nyi nyr ilya sorokin dylan garand" data-kick="2026-12-21T00:10:00+00:00">
     <div class="ghead">
       <span>Sun Dec 20, 7:10 PM</span>
-      <span>best EV -3.9%</span>
+      <span>best EV -3.5%</span>
     </div>
     <div class="matchup">NYR<span class="at">at</span>NYI</div>
     
     <div class="goalies">In net:
       NYR <b title="Dylan Garand">Garand</b>
-      <span class="gs projected">projected</span> &middot; NYI <b title="Ilya Sorokin">Sorokin</b>
+      <span class="gs confirmed">confirmed</span> &middot; NYI <b title="Ilya Sorokin">Sorokin</b>
       <span class="gs projected">projected</span>
     </div>
     
     <div class="probs" title="Our probability of each outcome after 60 minutes">
-      <div class="ph" style="flex:41.4">NYI 41%</div>
-      <div class="pot" style="flex:22.7">OT 23%</div>
-      <div class="pa" style="flex:35.9">NYR 36%</div>
+      <div class="ph" style="flex:40.8">NYI 41%</div>
+      <div class="pot" style="flex:22.6">OT 23%</div>
+      <div class="pa" style="flex:36.6">NYR 37%</div>
     </div>
     <div class="scoreline">
-      <span>Win incl. OT <b>NYI 53.3%</b> &middot; market 53.3%</span>
-      <span>Goals <b>6.07</b> &middot; market 6.06 &middot; margin <b>+0.19</b></span>
+      <span>Win incl. OT <b>NYI 52.6%</b> &middot; market 52.5%</span>
+      <span>Goals <b>6.15</b> &middot; market 6.16 &middot; margin <b>+0.15</b></span>
     </div>
     
     <div class="bets">
       <div class="bet">
         <div class="l">Puck line <span class="tag pass">no play</span></div>
         <div class="p">NYR +1.5<span class="px">-250</span></div>
-        <div class="d">ours <b>68.2%</b> &middot; market 68.0% &middot; EV -4.5%</div>
+        <div class="d">ours <b>68.6%</b> &middot; market 68.3% &middot; EV -3.9%</div>
         <div class="hit">Hit <b class="up">56.9%</b> (232-176) this season at EV below 0%</div>
       </div>
       <div class="bet">
         <div class="l">Total <span class="tag pass">no play</span></div>
-        <div class="p">Over 5.5<span class="px">-125</span></div>
-        <div class="d">ours <b>53.4%</b> &middot; market 53.3% &middot; EV -3.9%</div>
+        <div class="p">Under 6<span class="px">-111</span></div>
+        <div class="d">ours <b>50.6%</b> &middot; market 50.4% &middot; EV -3.5%</div>
         <div class="hit">Hit <b class="up">50.5%</b> (112-110) this season when we're under 0.03 goals off the market</div>
       </div>
     </div>
