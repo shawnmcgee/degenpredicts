@@ -29637,7 +29637,7 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401874296,2026,1,postseason,2026-12-19,False,"Sat Dec 19, 12:00 PM",Tennessee,Iowa,24.0,25.0,49.0,-1.0,False,False,SEC,Big Ten,True,2026-12-19T12:00:00-05:00,Sat,fbs,fbs
 401874297,2026,1,postseason,2026-12-19,False,"Sat Dec 19, 3:30 PM",Texas,Boise State,44.0,18.0,62.0,26.0,False,False,SEC,Pac-12,True,2026-12-19T15:30:00-05:00,Sat,fbs,fbs
 401874298,2026,1,postseason,2026-12-19,False,"Sat Dec 19, 7:30 PM",Miami,Texas Tech,35.0,33.0,68.0,2.0,False,False,ACC,Big 12,True,2026-12-19T19:30:00-05:00,Sat,fbs,fbs
-401874407,2026,1,postseason,2026-12-21,False,"Mon Dec 21, 11:00 AM",Middle Tennessee,App State,,,,,True,False,Conference USA,Sun Belt,False,2026-12-21T11:00:00-05:00,Mon,fbs,fbs
+401874407,2026,1,postseason,2026-12-21,False,"Mon Dec 21, 11:00 AM",Middle Tennessee,App State,10.0,45.0,55.0,-35.0,True,False,Conference USA,Sun Belt,True,2026-12-21T11:00:00-05:00,Mon,fbs,fbs
 401874408,2026,1,postseason,2026-12-21,False,"Mon Dec 21, 2:30 PM",Texas State,Western Michigan,,,,,True,False,Pac-12,Mid-American,False,2026-12-21T14:30:00-05:00,Mon,fbs,fbs
 401874409,2026,1,postseason,2026-12-22,False,"Tue Dec 22, 1:30 PM",Miami (OH),Delaware,,,,,True,False,Mid-American,Conference USA,False,2026-12-22T13:30:00-05:00,Tue,fbs,fbs
 401874410,2026,1,postseason,2026-12-22,False,"Tue Dec 22, 5:00 PM",Georgia Southern,Toledo,,,,,True,False,Sun Belt,Mid-American,False,2026-12-22T17:00:00-05:00,Tue,fbs,fbs
