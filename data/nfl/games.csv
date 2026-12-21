@@ -4860,7 +4860,7 @@ game_id,season,week,season_type,playoff_round,date,tip_et,kickoff_utc,start_time
 2026_16_CIN_IND,2026,16,REG,0,2026-12-26,"Sat Dec 26, 4:30 PM",2026-12-26T16:30:00-05:00,False,Saturday,IND,CIN,,,,,False,False,AFC South,AFC North,7.0,7.0,,fieldturf,,,IND00,Anthony Richardson,Joe Burrow,False
 2026_16_WAS_MIN,2026,16,REG,0,2026-12-26,"Sat Dec 26, 8:00 PM",2026-12-26T20:00:00-05:00,False,Saturday,MIN,WAS,,,,,False,False,NFC North,NFC East,7.0,7.0,dome,sportturf,,,MIN01,Kirk Cousins,Jayden Daniels,False
 2026_16_ARI_NO,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,NO,ARI,,,,,False,False,NFC South,NFC West,7.0,7.0,dome,sportturf,,,NOR00,Spencer Rattler,Kedon Slovis,False
-2026_16_CAR_PIT,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,PIT,CAR,,,,,False,False,AFC North,NFC South,7.0,7.0,outdoors,grass,,,PIT00,Mason Rudolph,Bryce Young,False
+2026_16_CAR_PIT,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,PIT,CAR,,,,,False,False,AFC North,NFC South,7.0,7.0,outdoors,grass,,,PIT00,Will Howard,Bryce Young,False
 2026_16_CLE_BAL,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,BAL,CLE,,,,,False,True,AFC North,AFC North,7.0,7.0,outdoors,grass,,,BAL00,Jacoby Brissett,Shedeur Sanders,False
 2026_16_JAX_DAL,2026,16,REG,0,2026-12-27,"Sun Dec 27, 8:20 PM",2026-12-27T20:20:00-05:00,False,Sunday,DAL,JAX,,,,,False,False,NFC East,AFC South,7.0,7.0,,matrixturf,,,DAL00,Dak Prescott,Trevor Lawrence,False
 2026_16_LAC_MIA,2026,16,REG,0,2026-12-27,"Sun Dec 27, 1:00 PM",2026-12-27T13:00:00-05:00,False,Sunday,MIA,LAC,,,,,False,False,AFC East,AFC West,7.0,10.0,outdoors,grass,,,MIA00,Kyle McCord,Justin Herbert,False
