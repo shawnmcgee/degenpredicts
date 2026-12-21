@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-21",
-  "n_rungs": 76952,
-  "brier_model": 0.1584,
+  "n_rungs": 78820,
+  "brier_model": 0.1585,
   "brier_published": 0.1563,
   "brier_kalshi": 0.1574,
-  "clv_cents": 2.14,
+  "clv_cents": 2.1,
   "shrink": {
     "best": 0.3,
-    "n": 76952,
+    "n": 78820,
     "ready": true,
     "in_use": 0.25
   },
@@ -20,24 +20,24 @@
   },
   "by_market": {
     "assists": {
-      "n": 15980,
-      "brier_model": 0.148,
-      "brier_kalshi": 0.1459
+      "n": 16376,
+      "brier_model": 0.1478,
+      "brier_kalshi": 0.1456
     },
     "points": {
-      "n": 18729,
-      "brier_model": 0.173,
-      "brier_kalshi": 0.1707
+      "n": 19184,
+      "brier_model": 0.1731,
+      "brier_kalshi": 0.1706
     },
     "rebounds": {
-      "n": 20563,
+      "n": 21069,
       "brier_model": 0.1609,
-      "brier_kalshi": 0.1605
+      "brier_kalshi": 0.1604
     },
     "threes": {
-      "n": 21680,
-      "brier_model": 0.1512,
-      "brier_kalshi": 0.1514
+      "n": 22191,
+      "brier_model": 0.1516,
+      "brier_kalshi": 0.1517
     }
   }
 }
