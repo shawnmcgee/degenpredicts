@@ -4860,7 +4860,7 @@ game_id,season,week,date,home_team,away_team,provider,spread_home,spread_open,to
 2026_16_CIN_IND,2026,16,2026-12-26,IND,CIN,nflverse_close,7.0,,53.5,,300.0,-377.0,1
 2026_16_WAS_MIN,2026,16,2026-12-26,MIN,WAS,nflverse_close,-7.0,,41.5,,-322.0,261.0,1
 2026_16_ARI_NO,2026,16,2026-12-27,NO,ARI,nflverse_close,-6.0,,44.5,,-268.0,220.0,1
-2026_16_CAR_PIT,2026,16,2026-12-27,PIT,CAR,nflverse_close,3.0,,43.5,,129.0,-153.0,1
+2026_16_CAR_PIT,2026,16,2026-12-27,PIT,CAR,nflverse_close,3.0,,43.5,,140.0,-166.0,1
 2026_16_CLE_BAL,2026,16,2026-12-27,BAL,CLE,nflverse_close,-2.5,,40.5,,-139.0,117.0,1
 2026_16_JAX_DAL,2026,16,2026-12-27,DAL,JAX,nflverse_close,3.5,,53.5,,169.0,-203.0,1
 2026_16_LAC_MIA,2026,16,2026-12-27,MIA,LAC,nflverse_close,4.5,,41.5,,186.0,-223.0,1
