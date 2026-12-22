@@ -49,56 +49,31 @@ season,season_type,week,poll,rank,school,conference,points
 2026,regular,1,AP Top 25,23,Houston,Big 12,252.0
 2026,regular,1,AP Top 25,24,Louisville,ACC,194.0
 2026,regular,1,AP Top 25,25,Missouri,SEC,117.0
-2026,regular,4,Coaches Poll,1,Texas,SEC,1807.0
-2026,regular,4,Coaches Poll,2,Georgia,SEC,1742.0
-2026,regular,4,Coaches Poll,3,Notre Dame,FBS Independents,1636.0
-2026,regular,4,Coaches Poll,4,Indiana,Big Ten,1613.0
-2026,regular,4,Coaches Poll,5,Miami,ACC,1552.0
-2026,regular,4,Coaches Poll,6,Ole Miss,SEC,1501.0
-2026,regular,4,Coaches Poll,7,Ohio State,Big Ten,1473.0
-2026,regular,4,Coaches Poll,8,Alabama,SEC,1309.0
-2026,regular,4,Coaches Poll,9,BYU,Big 12,1089.0
-2026,regular,4,Coaches Poll,10,Texas Tech,Big 12,1079.0
-2026,regular,4,Coaches Poll,11,LSU,SEC,1067.0
-2026,regular,4,Coaches Poll,12,USC,Big Ten,1057.0
-2026,regular,4,Coaches Poll,13,Tennessee,SEC,833.0
-2026,regular,4,Coaches Poll,14,Penn State,Big Ten,814.0
-2026,regular,4,Coaches Poll,15,Utah,Big 12,743.0
-2026,regular,4,Coaches Poll,16,Oregon,Big Ten,594.0
-2026,regular,4,Coaches Poll,17,Iowa,Big Ten,580.0
-2026,regular,4,Coaches Poll,18,Michigan,Big Ten,545.0
-2026,regular,4,Coaches Poll,19,Louisville,ACC,519.0
-2026,regular,4,Coaches Poll,20,Texas A&M,SEC,447.0
-2026,regular,4,Coaches Poll,21,Missouri,SEC,382.0
-2026,regular,4,Coaches Poll,22,Florida,SEC,370.0
-2026,regular,4,Coaches Poll,23,Washington,Big Ten,251.0
-2026,regular,4,Coaches Poll,24,Oklahoma,SEC,213.0
-2026,regular,4,Coaches Poll,25,SMU,ACC,162.0
-2026,regular,4,AP Top 25,1,Texas,SEC,1706.0
-2026,regular,4,AP Top 25,2,Georgia,SEC,1580.0
-2026,regular,4,AP Top 25,3,Notre Dame,FBS Independents,1517.0
-2026,regular,4,AP Top 25,4,Ole Miss,SEC,1488.0
-2026,regular,4,AP Top 25,5,Indiana,Big Ten,1467.0
-2026,regular,4,AP Top 25,6,Miami,ACC,1445.0
-2026,regular,4,AP Top 25,7,Ohio State,Big Ten,1415.0
-2026,regular,4,AP Top 25,8,Alabama,SEC,1182.0
-2026,regular,4,AP Top 25,9,BYU,Big 12,1090.0
-2026,regular,4,AP Top 25,10,LSU,SEC,1078.0
-2026,regular,4,AP Top 25,11,Texas Tech,Big 12,1067.0
-2026,regular,4,AP Top 25,12,USC,Big Ten,907.0
-2026,regular,4,AP Top 25,13,Penn State,Big Ten,850.0
-2026,regular,4,AP Top 25,14,Tennessee,SEC,826.0
-2026,regular,4,AP Top 25,15,Utah,Big 12,752.0
-2026,regular,4,AP Top 25,16,Louisville,ACC,692.0
-2026,regular,4,AP Top 25,17,Iowa,Big Ten,561.0
-2026,regular,4,AP Top 25,18,Michigan,Big Ten,432.0
-2026,regular,4,AP Top 25,19,Missouri,SEC,369.0
-2026,regular,4,AP Top 25,20,Oregon,Big Ten,364.0
-2026,regular,4,AP Top 25,21,Florida,SEC,269.0
-2026,regular,4,AP Top 25,22,SMU,ACC,212.0
-2026,regular,4,AP Top 25,23,Texas A&M,SEC,202.0
-2026,regular,4,AP Top 25,24,Mississippi State,SEC,179.0
-2026,regular,4,AP Top 25,25,Houston,Big 12,127.0
+2026,regular,2,AP Top 25,1,Ohio State,Big Ten,1684.0
+2026,regular,2,AP Top 25,2,Georgia,SEC,1532.0
+2026,regular,2,AP Top 25,3,Notre Dame,FBS Independents,1512.0
+2026,regular,2,AP Top 25,4,Texas,SEC,1462.0
+2026,regular,2,AP Top 25,5,Indiana,Big Ten,1428.0
+2026,regular,2,AP Top 25,6,Oregon,Big Ten,1422.0
+2026,regular,2,AP Top 25,7,Miami,ACC,1405.0
+2026,regular,2,AP Top 25,8,LSU,SEC,1315.0
+2026,regular,2,AP Top 25,9,Ole Miss,SEC,1154.0
+2026,regular,2,AP Top 25,10,Texas A&M,SEC,1079.0
+2026,regular,2,AP Top 25,11,Oklahoma,SEC,1039.0
+2026,regular,2,AP Top 25,12,Alabama,SEC,910.0
+2026,regular,2,AP Top 25,13,Texas Tech,Big 12,900.0
+2026,regular,2,AP Top 25,14,USC,Big Ten,861.0
+2026,regular,2,AP Top 25,15,BYU,Big 12,840.0
+2026,regular,2,AP Top 25,16,Penn State,Big Ten,621.0
+2026,regular,2,AP Top 25,17,SMU,ACC,501.0
+2026,regular,2,AP Top 25,18,Tennessee,SEC,491.0
+2026,regular,2,AP Top 25,19,Washington,Big Ten,489.0
+2026,regular,2,AP Top 25,20,Utah,Big 12,381.0
+2026,regular,2,AP Top 25,21,Iowa,Big Ten,369.0
+2026,regular,2,AP Top 25,22,Houston,Big 12,214.0
+2026,regular,2,AP Top 25,23,Missouri,SEC,182.0
+2026,regular,2,AP Top 25,24,Louisville,ACC,163.0
+2026,regular,2,AP Top 25,25,Virginia,ACC,89.0
 2026,regular,2,Coaches Poll,1,Ohio State,Big Ten,1801.0
 2026,regular,2,Coaches Poll,2,Georgia,SEC,1672.0
 2026,regular,2,Coaches Poll,3,Texas,SEC,1600.0
@@ -125,31 +100,6 @@ season,season_type,week,poll,rank,school,conference,points
 2026,regular,2,Coaches Poll,24,Michigan,Big Ten,164.0
 2026,regular,2,Coaches Poll,25,Florida,SEC,157.0
 2026,regular,2,Coaches Poll,25,Virginia,ACC,157.0
-2026,regular,2,AP Top 25,1,Ohio State,Big Ten,1684.0
-2026,regular,2,AP Top 25,2,Georgia,SEC,1532.0
-2026,regular,2,AP Top 25,3,Notre Dame,FBS Independents,1512.0
-2026,regular,2,AP Top 25,4,Texas,SEC,1462.0
-2026,regular,2,AP Top 25,5,Indiana,Big Ten,1428.0
-2026,regular,2,AP Top 25,6,Oregon,Big Ten,1422.0
-2026,regular,2,AP Top 25,7,Miami,ACC,1405.0
-2026,regular,2,AP Top 25,8,LSU,SEC,1315.0
-2026,regular,2,AP Top 25,9,Ole Miss,SEC,1154.0
-2026,regular,2,AP Top 25,10,Texas A&M,SEC,1079.0
-2026,regular,2,AP Top 25,11,Oklahoma,SEC,1039.0
-2026,regular,2,AP Top 25,12,Alabama,SEC,910.0
-2026,regular,2,AP Top 25,13,Texas Tech,Big 12,900.0
-2026,regular,2,AP Top 25,14,USC,Big Ten,861.0
-2026,regular,2,AP Top 25,15,BYU,Big 12,840.0
-2026,regular,2,AP Top 25,16,Penn State,Big Ten,621.0
-2026,regular,2,AP Top 25,17,SMU,ACC,501.0
-2026,regular,2,AP Top 25,18,Tennessee,SEC,491.0
-2026,regular,2,AP Top 25,19,Washington,Big Ten,489.0
-2026,regular,2,AP Top 25,20,Utah,Big 12,381.0
-2026,regular,2,AP Top 25,21,Iowa,Big Ten,369.0
-2026,regular,2,AP Top 25,22,Houston,Big 12,214.0
-2026,regular,2,AP Top 25,23,Missouri,SEC,182.0
-2026,regular,2,AP Top 25,24,Louisville,ACC,163.0
-2026,regular,2,AP Top 25,25,Virginia,ACC,89.0
 2026,regular,3,Coaches Poll,1,Texas,SEC,1804.0
 2026,regular,3,Coaches Poll,2,Georgia,SEC,1732.0
 2026,regular,3,Coaches Poll,3,Notre Dame,FBS Independents,1639.0
@@ -200,81 +150,56 @@ season,season_type,week,poll,rank,school,conference,points
 2026,regular,3,AP Top 25,23,Louisville,ACC,244.0
 2026,regular,3,AP Top 25,24,Oklahoma,SEC,222.0
 2026,regular,3,AP Top 25,25,Virginia,ACC,182.0
-2026,regular,11,Coaches Poll,1,Georgia,SEC,1796.0
-2026,regular,11,Coaches Poll,2,Utah,Big 12,1724.0
-2026,regular,11,Coaches Poll,3,Notre Dame,FBS Independents,1613.0
-2026,regular,11,Coaches Poll,4,UCLA,Big Ten,1584.0
-2026,regular,11,Coaches Poll,5,Indiana,Big Ten,1557.0
-2026,regular,11,Coaches Poll,6,Miami,ACC,1482.0
-2026,regular,11,Coaches Poll,7,Alabama,SEC,1389.0
-2026,regular,11,Coaches Poll,8,Texas,SEC,1287.0
-2026,regular,11,Coaches Poll,9,Tennessee,SEC,1196.0
-2026,regular,11,Coaches Poll,10,Texas Tech,Big 12,1116.0
-2026,regular,11,Coaches Poll,11,Wake Forest,ACC,1093.0
-2026,regular,11,Coaches Poll,12,BYU,Big 12,1008.0
-2026,regular,11,Coaches Poll,13,Kentucky,SEC,913.0
-2026,regular,11,Coaches Poll,14,USC,Big Ten,765.0
-2026,regular,11,Coaches Poll,15,Iowa,Big Ten,738.0
-2026,regular,11,Coaches Poll,16,Houston,Big 12,732.0
-2026,regular,11,Coaches Poll,17,Ole Miss,SEC,529.0
-2026,regular,11,Coaches Poll,18,Boise State,Pac-12,474.0
-2026,regular,11,Coaches Poll,19,Oregon,Big Ten,438.0
-2026,regular,11,Coaches Poll,20,Ohio State,Big Ten,398.0
-2026,regular,11,Coaches Poll,21,Arizona,Big 12,377.0
-2026,regular,11,Coaches Poll,22,LSU,SEC,368.0
-2026,regular,11,Coaches Poll,23,SMU,ACC,285.0
-2026,regular,11,Coaches Poll,24,South Carolina,SEC,267.0
-2026,regular,11,Coaches Poll,25,New Mexico,Mountain West,191.0
-2026,regular,11,AP Top 25,1,Georgia,SEC,1729.0
-2026,regular,11,AP Top 25,2,Utah,Big 12,1675.0
-2026,regular,11,AP Top 25,3,Notre Dame,FBS Independents,1597.0
-2026,regular,11,AP Top 25,4,UCLA,Big Ten,1542.0
-2026,regular,11,AP Top 25,5,Miami,ACC,1430.0
-2026,regular,11,AP Top 25,6,Indiana,Big Ten,1376.0
-2026,regular,11,AP Top 25,7,Alabama,SEC,1334.0
-2026,regular,11,AP Top 25,8,Texas,SEC,1253.0
-2026,regular,11,AP Top 25,9,Tennessee,SEC,1177.0
-2026,regular,11,AP Top 25,10,Texas Tech,Big 12,1082.0
-2026,regular,11,AP Top 25,11,Wake Forest,ACC,1067.0
-2026,regular,11,AP Top 25,12,BYU,Big 12,1041.0
-2026,regular,11,AP Top 25,13,Kentucky,SEC,897.0
-2026,regular,11,AP Top 25,14,Houston,Big 12,803.0
-2026,regular,11,AP Top 25,15,USC,Big Ten,679.0
-2026,regular,11,AP Top 25,16,Iowa,Big Ten,659.0
-2026,regular,11,AP Top 25,17,Boise State,Pac-12,563.0
-2026,regular,11,AP Top 25,18,Oregon,Big Ten,517.0
-2026,regular,11,AP Top 25,19,Ole Miss,SEC,415.0
-2026,regular,11,AP Top 25,20,South Carolina,SEC,399.0
-2026,regular,11,AP Top 25,21,Ohio State,Big Ten,349.0
-2026,regular,11,AP Top 25,22,Arizona,Big 12,324.0
-2026,regular,11,AP Top 25,23,New Mexico,Mountain West,301.0
-2026,regular,11,AP Top 25,24,LSU,SEC,277.0
-2026,regular,11,AP Top 25,25,SMU,ACC,118.0
-2026,regular,11,Playoff Committee Rankings,1,Georgia,SEC,0.0
-2026,regular,11,Playoff Committee Rankings,2,Utah,Big 12,0.0
-2026,regular,11,Playoff Committee Rankings,3,Alabama,SEC,0.0
-2026,regular,11,Playoff Committee Rankings,4,UCLA,Big Ten,0.0
-2026,regular,11,Playoff Committee Rankings,5,Notre Dame,FBS Independents,0.0
-2026,regular,11,Playoff Committee Rankings,6,Texas,SEC,0.0
-2026,regular,11,Playoff Committee Rankings,7,Miami,ACC,0.0
-2026,regular,11,Playoff Committee Rankings,8,Tennessee,SEC,0.0
-2026,regular,11,Playoff Committee Rankings,9,Indiana,Big Ten,0.0
-2026,regular,11,Playoff Committee Rankings,10,BYU,Big 12,0.0
-2026,regular,11,Playoff Committee Rankings,11,Kentucky,SEC,0.0
-2026,regular,11,Playoff Committee Rankings,12,Texas Tech,Big 12,0.0
-2026,regular,11,Playoff Committee Rankings,13,Wake Forest,ACC,0.0
-2026,regular,11,Playoff Committee Rankings,14,Houston,Big 12,0.0
-2026,regular,11,Playoff Committee Rankings,15,Iowa,Big Ten,0.0
-2026,regular,11,Playoff Committee Rankings,16,Oregon,Big Ten,0.0
-2026,regular,11,Playoff Committee Rankings,17,South Carolina,SEC,0.0
-2026,regular,11,Playoff Committee Rankings,18,USC,Big Ten,0.0
-2026,regular,11,Playoff Committee Rankings,19,Ole Miss,SEC,0.0
-2026,regular,11,Playoff Committee Rankings,20,Ohio State,Big Ten,0.0
-2026,regular,11,Playoff Committee Rankings,21,LSU,SEC,0.0
-2026,regular,11,Playoff Committee Rankings,22,Missouri,SEC,0.0
-2026,regular,11,Playoff Committee Rankings,23,Arizona,Big 12,0.0
-2026,regular,11,Playoff Committee Rankings,24,Boise State,Pac-12,0.0
-2026,regular,11,Playoff Committee Rankings,25,Oklahoma State,Big 12,0.0
+2026,regular,4,Coaches Poll,1,Texas,SEC,1807.0
+2026,regular,4,Coaches Poll,2,Georgia,SEC,1742.0
+2026,regular,4,Coaches Poll,3,Notre Dame,FBS Independents,1636.0
+2026,regular,4,Coaches Poll,4,Indiana,Big Ten,1613.0
+2026,regular,4,Coaches Poll,5,Miami,ACC,1552.0
+2026,regular,4,Coaches Poll,6,Ole Miss,SEC,1501.0
+2026,regular,4,Coaches Poll,7,Ohio State,Big Ten,1473.0
+2026,regular,4,Coaches Poll,8,Alabama,SEC,1309.0
+2026,regular,4,Coaches Poll,9,BYU,Big 12,1089.0
+2026,regular,4,Coaches Poll,10,Texas Tech,Big 12,1079.0
+2026,regular,4,Coaches Poll,11,LSU,SEC,1067.0
+2026,regular,4,Coaches Poll,12,USC,Big Ten,1057.0
+2026,regular,4,Coaches Poll,13,Tennessee,SEC,833.0
+2026,regular,4,Coaches Poll,14,Penn State,Big Ten,814.0
+2026,regular,4,Coaches Poll,15,Utah,Big 12,743.0
+2026,regular,4,Coaches Poll,16,Oregon,Big Ten,594.0
+2026,regular,4,Coaches Poll,17,Iowa,Big Ten,580.0
+2026,regular,4,Coaches Poll,18,Michigan,Big Ten,545.0
+2026,regular,4,Coaches Poll,19,Louisville,ACC,519.0
+2026,regular,4,Coaches Poll,20,Texas A&M,SEC,447.0
+2026,regular,4,Coaches Poll,21,Missouri,SEC,382.0
+2026,regular,4,Coaches Poll,22,Florida,SEC,370.0
+2026,regular,4,Coaches Poll,23,Washington,Big Ten,251.0
+2026,regular,4,Coaches Poll,24,Oklahoma,SEC,213.0
+2026,regular,4,Coaches Poll,25,SMU,ACC,162.0
+2026,regular,4,AP Top 25,1,Texas,SEC,1706.0
+2026,regular,4,AP Top 25,2,Georgia,SEC,1580.0
+2026,regular,4,AP Top 25,3,Notre Dame,FBS Independents,1517.0
+2026,regular,4,AP Top 25,4,Ole Miss,SEC,1488.0
+2026,regular,4,AP Top 25,5,Indiana,Big Ten,1467.0
+2026,regular,4,AP Top 25,6,Miami,ACC,1445.0
+2026,regular,4,AP Top 25,7,Ohio State,Big Ten,1415.0
+2026,regular,4,AP Top 25,8,Alabama,SEC,1182.0
+2026,regular,4,AP Top 25,9,BYU,Big 12,1090.0
+2026,regular,4,AP Top 25,10,LSU,SEC,1078.0
+2026,regular,4,AP Top 25,11,Texas Tech,Big 12,1067.0
+2026,regular,4,AP Top 25,12,USC,Big Ten,907.0
+2026,regular,4,AP Top 25,13,Penn State,Big Ten,850.0
+2026,regular,4,AP Top 25,14,Tennessee,SEC,826.0
+2026,regular,4,AP Top 25,15,Utah,Big 12,752.0
+2026,regular,4,AP Top 25,16,Louisville,ACC,692.0
+2026,regular,4,AP Top 25,17,Iowa,Big Ten,561.0
+2026,regular,4,AP Top 25,18,Michigan,Big Ten,432.0
+2026,regular,4,AP Top 25,19,Missouri,SEC,369.0
+2026,regular,4,AP Top 25,20,Oregon,Big Ten,364.0
+2026,regular,4,AP Top 25,21,Florida,SEC,269.0
+2026,regular,4,AP Top 25,22,SMU,ACC,212.0
+2026,regular,4,AP Top 25,23,Texas A&M,SEC,202.0
+2026,regular,4,AP Top 25,24,Mississippi State,SEC,179.0
+2026,regular,4,AP Top 25,25,Houston,Big 12,127.0
 2026,regular,5,Coaches Poll,1,Texas,SEC,1779.0
 2026,regular,5,Coaches Poll,2,Georgia,SEC,1735.0
 2026,regular,5,Coaches Poll,3,Notre Dame,FBS Independents,1641.0
@@ -425,81 +350,6 @@ season,season_type,week,poll,rank,school,conference,points
 2026,regular,7,AP Top 25,23,Boise State,Pac-12,268.0
 2026,regular,7,AP Top 25,24,SMU,ACC,142.0
 2026,regular,7,AP Top 25,25,Northwestern,Big Ten,112.0
-2026,regular,12,Coaches Poll,1,Georgia,SEC,1802.0
-2026,regular,12,Coaches Poll,2,Utah,Big 12,1729.0
-2026,regular,12,Coaches Poll,3,Notre Dame,FBS Independents,1630.0
-2026,regular,12,Coaches Poll,4,UCLA,Big Ten,1594.0
-2026,regular,12,Coaches Poll,5,Indiana,Big Ten,1540.0
-2026,regular,12,Coaches Poll,6,Miami,ACC,1483.0
-2026,regular,12,Coaches Poll,7,Alabama,SEC,1364.0
-2026,regular,12,Coaches Poll,8,Texas,SEC,1303.0
-2026,regular,12,Coaches Poll,9,Tennessee,SEC,1209.0
-2026,regular,12,Coaches Poll,10,Wake Forest,ACC,1172.0
-2026,regular,12,Coaches Poll,11,Texas Tech,Big 12,1157.0
-2026,regular,12,Coaches Poll,12,BYU,Big 12,1057.0
-2026,regular,12,Coaches Poll,13,Iowa,Big Ten,927.0
-2026,regular,12,Coaches Poll,14,Oregon,Big Ten,783.0
-2026,regular,12,Coaches Poll,15,Boise State,Pac-12,714.0
-2026,regular,12,Coaches Poll,16,Ole Miss,SEC,705.0
-2026,regular,12,Coaches Poll,17,Ohio State,Big Ten,644.0
-2026,regular,12,Coaches Poll,18,Kentucky,SEC,592.0
-2026,regular,12,Coaches Poll,19,USC,Big Ten,534.0
-2026,regular,12,Coaches Poll,20,Arizona,Big 12,399.0
-2026,regular,12,Coaches Poll,21,Houston,Big 12,312.0
-2026,regular,12,Coaches Poll,22,Louisville,ACC,235.0
-2026,regular,12,Coaches Poll,23,LSU,SEC,160.0
-2026,regular,12,Coaches Poll,24,Duke,ACC,123.0
-2026,regular,12,Coaches Poll,25,Florida,SEC,95.0
-2026,regular,12,AP Top 25,1,Georgia,SEC,1734.0
-2026,regular,12,AP Top 25,2,Utah,Big 12,1677.0
-2026,regular,12,AP Top 25,3,Notre Dame,FBS Independents,1584.0
-2026,regular,12,AP Top 25,4,UCLA,Big Ten,1552.0
-2026,regular,12,AP Top 25,5,Miami,ACC,1426.0
-2026,regular,12,AP Top 25,6,Indiana,Big Ten,1384.0
-2026,regular,12,AP Top 25,7,Alabama,SEC,1297.0
-2026,regular,12,AP Top 25,8,Texas,SEC,1290.0
-2026,regular,12,AP Top 25,9,Tennessee,SEC,1179.0
-2026,regular,12,AP Top 25,10,Wake Forest,ACC,1134.0
-2026,regular,12,AP Top 25,11,Texas Tech,Big 12,1081.0
-2026,regular,12,AP Top 25,12,BYU,Big 12,1038.0
-2026,regular,12,AP Top 25,13,Iowa,Big Ten,861.0
-2026,regular,12,AP Top 25,14,Oregon,Big Ten,820.0
-2026,regular,12,AP Top 25,15,Boise State,Pac-12,767.0
-2026,regular,12,AP Top 25,16,Ohio State,Big Ten,661.0
-2026,regular,12,AP Top 25,17,Kentucky,SEC,599.0
-2026,regular,12,AP Top 25,18,USC,Big Ten,546.0
-2026,regular,12,AP Top 25,19,Arizona,Big 12,404.0
-2026,regular,12,AP Top 25,20,Houston,Big 12,365.0
-2026,regular,12,AP Top 25,21,Louisville,ACC,357.0
-2026,regular,12,AP Top 25,22,Liberty,Conference USA,183.0
-2026,regular,12,AP Top 25,23,Florida,SEC,173.0
-2026,regular,12,AP Top 25,24,Memphis,American Athletic,138.0
-2026,regular,12,AP Top 25,25,Ole Miss,SEC,103.0
-2026,regular,12,Playoff Committee Rankings,1,Georgia,SEC,0.0
-2026,regular,12,Playoff Committee Rankings,2,Utah,Big 12,0.0
-2026,regular,12,Playoff Committee Rankings,3,Alabama,SEC,0.0
-2026,regular,12,Playoff Committee Rankings,4,UCLA,Big Ten,0.0
-2026,regular,12,Playoff Committee Rankings,5,Texas,SEC,0.0
-2026,regular,12,Playoff Committee Rankings,6,Notre Dame,FBS Independents,0.0
-2026,regular,12,Playoff Committee Rankings,7,Miami,ACC,0.0
-2026,regular,12,Playoff Committee Rankings,8,Indiana,Big Ten,0.0
-2026,regular,12,Playoff Committee Rankings,9,Tennessee,SEC,0.0
-2026,regular,12,Playoff Committee Rankings,10,BYU,Big 12,0.0
-2026,regular,12,Playoff Committee Rankings,11,Wake Forest,ACC,0.0
-2026,regular,12,Playoff Committee Rankings,12,Texas Tech,Big 12,0.0
-2026,regular,12,Playoff Committee Rankings,13,Oregon,Big Ten,0.0
-2026,regular,12,Playoff Committee Rankings,14,Ohio State,Big Ten,0.0
-2026,regular,12,Playoff Committee Rankings,15,Iowa,Big Ten,0.0
-2026,regular,12,Playoff Committee Rankings,16,Kentucky,SEC,0.0
-2026,regular,12,Playoff Committee Rankings,17,Boise State,Pac-12,0.0
-2026,regular,12,Playoff Committee Rankings,18,USC,Big Ten,0.0
-2026,regular,12,Playoff Committee Rankings,19,Arizona,Big 12,0.0
-2026,regular,12,Playoff Committee Rankings,20,Houston,Big 12,0.0
-2026,regular,12,Playoff Committee Rankings,21,South Carolina,SEC,0.0
-2026,regular,12,Playoff Committee Rankings,22,Oklahoma,SEC,0.0
-2026,regular,12,Playoff Committee Rankings,23,Louisville,ACC,0.0
-2026,regular,12,Playoff Committee Rankings,24,Florida,SEC,0.0
-2026,regular,12,Playoff Committee Rankings,25,Ole Miss,SEC,0.0
 2026,regular,8,Coaches Poll,1,Miami,ACC,1791.0
 2026,regular,8,Coaches Poll,2,Ohio State,Big Ten,1725.0
 2026,regular,8,Coaches Poll,3,BYU,Big 12,1698.0
@@ -675,6 +525,156 @@ season,season_type,week,poll,rank,school,conference,points
 2026,regular,10,Playoff Committee Rankings,23,Oregon,Big Ten,0.0
 2026,regular,10,Playoff Committee Rankings,24,Florida,SEC,0.0
 2026,regular,10,Playoff Committee Rankings,25,Boise State,Pac-12,0.0
+2026,regular,11,Coaches Poll,1,Georgia,SEC,1796.0
+2026,regular,11,Coaches Poll,2,Utah,Big 12,1724.0
+2026,regular,11,Coaches Poll,3,Notre Dame,FBS Independents,1613.0
+2026,regular,11,Coaches Poll,4,UCLA,Big Ten,1584.0
+2026,regular,11,Coaches Poll,5,Indiana,Big Ten,1557.0
+2026,regular,11,Coaches Poll,6,Miami,ACC,1482.0
+2026,regular,11,Coaches Poll,7,Alabama,SEC,1389.0
+2026,regular,11,Coaches Poll,8,Texas,SEC,1287.0
+2026,regular,11,Coaches Poll,9,Tennessee,SEC,1196.0
+2026,regular,11,Coaches Poll,10,Texas Tech,Big 12,1116.0
+2026,regular,11,Coaches Poll,11,Wake Forest,ACC,1093.0
+2026,regular,11,Coaches Poll,12,BYU,Big 12,1008.0
+2026,regular,11,Coaches Poll,13,Kentucky,SEC,913.0
+2026,regular,11,Coaches Poll,14,USC,Big Ten,765.0
+2026,regular,11,Coaches Poll,15,Iowa,Big Ten,738.0
+2026,regular,11,Coaches Poll,16,Houston,Big 12,732.0
+2026,regular,11,Coaches Poll,17,Ole Miss,SEC,529.0
+2026,regular,11,Coaches Poll,18,Boise State,Pac-12,474.0
+2026,regular,11,Coaches Poll,19,Oregon,Big Ten,438.0
+2026,regular,11,Coaches Poll,20,Ohio State,Big Ten,398.0
+2026,regular,11,Coaches Poll,21,Arizona,Big 12,377.0
+2026,regular,11,Coaches Poll,22,LSU,SEC,368.0
+2026,regular,11,Coaches Poll,23,SMU,ACC,285.0
+2026,regular,11,Coaches Poll,24,South Carolina,SEC,267.0
+2026,regular,11,Coaches Poll,25,New Mexico,Mountain West,191.0
+2026,regular,11,AP Top 25,1,Georgia,SEC,1729.0
+2026,regular,11,AP Top 25,2,Utah,Big 12,1675.0
+2026,regular,11,AP Top 25,3,Notre Dame,FBS Independents,1597.0
+2026,regular,11,AP Top 25,4,UCLA,Big Ten,1542.0
+2026,regular,11,AP Top 25,5,Miami,ACC,1430.0
+2026,regular,11,AP Top 25,6,Indiana,Big Ten,1376.0
+2026,regular,11,AP Top 25,7,Alabama,SEC,1334.0
+2026,regular,11,AP Top 25,8,Texas,SEC,1253.0
+2026,regular,11,AP Top 25,9,Tennessee,SEC,1177.0
+2026,regular,11,AP Top 25,10,Texas Tech,Big 12,1082.0
+2026,regular,11,AP Top 25,11,Wake Forest,ACC,1067.0
+2026,regular,11,AP Top 25,12,BYU,Big 12,1041.0
+2026,regular,11,AP Top 25,13,Kentucky,SEC,897.0
+2026,regular,11,AP Top 25,14,Houston,Big 12,803.0
+2026,regular,11,AP Top 25,15,USC,Big Ten,679.0
+2026,regular,11,AP Top 25,16,Iowa,Big Ten,659.0
+2026,regular,11,AP Top 25,17,Boise State,Pac-12,563.0
+2026,regular,11,AP Top 25,18,Oregon,Big Ten,517.0
+2026,regular,11,AP Top 25,19,Ole Miss,SEC,415.0
+2026,regular,11,AP Top 25,20,South Carolina,SEC,399.0
+2026,regular,11,AP Top 25,21,Ohio State,Big Ten,349.0
+2026,regular,11,AP Top 25,22,Arizona,Big 12,324.0
+2026,regular,11,AP Top 25,23,New Mexico,Mountain West,301.0
+2026,regular,11,AP Top 25,24,LSU,SEC,277.0
+2026,regular,11,AP Top 25,25,SMU,ACC,118.0
+2026,regular,11,Playoff Committee Rankings,1,Georgia,SEC,0.0
+2026,regular,11,Playoff Committee Rankings,2,Utah,Big 12,0.0
+2026,regular,11,Playoff Committee Rankings,3,Alabama,SEC,0.0
+2026,regular,11,Playoff Committee Rankings,4,UCLA,Big Ten,0.0
+2026,regular,11,Playoff Committee Rankings,5,Notre Dame,FBS Independents,0.0
+2026,regular,11,Playoff Committee Rankings,6,Texas,SEC,0.0
+2026,regular,11,Playoff Committee Rankings,7,Miami,ACC,0.0
+2026,regular,11,Playoff Committee Rankings,8,Tennessee,SEC,0.0
+2026,regular,11,Playoff Committee Rankings,9,Indiana,Big Ten,0.0
+2026,regular,11,Playoff Committee Rankings,10,BYU,Big 12,0.0
+2026,regular,11,Playoff Committee Rankings,11,Kentucky,SEC,0.0
+2026,regular,11,Playoff Committee Rankings,12,Texas Tech,Big 12,0.0
+2026,regular,11,Playoff Committee Rankings,13,Wake Forest,ACC,0.0
+2026,regular,11,Playoff Committee Rankings,14,Houston,Big 12,0.0
+2026,regular,11,Playoff Committee Rankings,15,Iowa,Big Ten,0.0
+2026,regular,11,Playoff Committee Rankings,16,Oregon,Big Ten,0.0
+2026,regular,11,Playoff Committee Rankings,17,South Carolina,SEC,0.0
+2026,regular,11,Playoff Committee Rankings,18,USC,Big Ten,0.0
+2026,regular,11,Playoff Committee Rankings,19,Ole Miss,SEC,0.0
+2026,regular,11,Playoff Committee Rankings,20,Ohio State,Big Ten,0.0
+2026,regular,11,Playoff Committee Rankings,21,LSU,SEC,0.0
+2026,regular,11,Playoff Committee Rankings,22,Missouri,SEC,0.0
+2026,regular,11,Playoff Committee Rankings,23,Arizona,Big 12,0.0
+2026,regular,11,Playoff Committee Rankings,24,Boise State,Pac-12,0.0
+2026,regular,11,Playoff Committee Rankings,25,Oklahoma State,Big 12,0.0
+2026,regular,12,Coaches Poll,1,Georgia,SEC,1802.0
+2026,regular,12,Coaches Poll,2,Utah,Big 12,1729.0
+2026,regular,12,Coaches Poll,3,Notre Dame,FBS Independents,1630.0
+2026,regular,12,Coaches Poll,4,UCLA,Big Ten,1594.0
+2026,regular,12,Coaches Poll,5,Indiana,Big Ten,1540.0
+2026,regular,12,Coaches Poll,6,Miami,ACC,1483.0
+2026,regular,12,Coaches Poll,7,Alabama,SEC,1364.0
+2026,regular,12,Coaches Poll,8,Texas,SEC,1303.0
+2026,regular,12,Coaches Poll,9,Tennessee,SEC,1209.0
+2026,regular,12,Coaches Poll,10,Wake Forest,ACC,1172.0
+2026,regular,12,Coaches Poll,11,Texas Tech,Big 12,1157.0
+2026,regular,12,Coaches Poll,12,BYU,Big 12,1057.0
+2026,regular,12,Coaches Poll,13,Iowa,Big Ten,927.0
+2026,regular,12,Coaches Poll,14,Oregon,Big Ten,783.0
+2026,regular,12,Coaches Poll,15,Boise State,Pac-12,714.0
+2026,regular,12,Coaches Poll,16,Ole Miss,SEC,705.0
+2026,regular,12,Coaches Poll,17,Ohio State,Big Ten,644.0
+2026,regular,12,Coaches Poll,18,Kentucky,SEC,592.0
+2026,regular,12,Coaches Poll,19,USC,Big Ten,534.0
+2026,regular,12,Coaches Poll,20,Arizona,Big 12,399.0
+2026,regular,12,Coaches Poll,21,Houston,Big 12,312.0
+2026,regular,12,Coaches Poll,22,Louisville,ACC,235.0
+2026,regular,12,Coaches Poll,23,LSU,SEC,160.0
+2026,regular,12,Coaches Poll,24,Duke,ACC,123.0
+2026,regular,12,Coaches Poll,25,Florida,SEC,95.0
+2026,regular,12,AP Top 25,1,Georgia,SEC,1734.0
+2026,regular,12,AP Top 25,2,Utah,Big 12,1677.0
+2026,regular,12,AP Top 25,3,Notre Dame,FBS Independents,1584.0
+2026,regular,12,AP Top 25,4,UCLA,Big Ten,1552.0
+2026,regular,12,AP Top 25,5,Miami,ACC,1426.0
+2026,regular,12,AP Top 25,6,Indiana,Big Ten,1384.0
+2026,regular,12,AP Top 25,7,Alabama,SEC,1297.0
+2026,regular,12,AP Top 25,8,Texas,SEC,1290.0
+2026,regular,12,AP Top 25,9,Tennessee,SEC,1179.0
+2026,regular,12,AP Top 25,10,Wake Forest,ACC,1134.0
+2026,regular,12,AP Top 25,11,Texas Tech,Big 12,1081.0
+2026,regular,12,AP Top 25,12,BYU,Big 12,1038.0
+2026,regular,12,AP Top 25,13,Iowa,Big Ten,861.0
+2026,regular,12,AP Top 25,14,Oregon,Big Ten,820.0
+2026,regular,12,AP Top 25,15,Boise State,Pac-12,767.0
+2026,regular,12,AP Top 25,16,Ohio State,Big Ten,661.0
+2026,regular,12,AP Top 25,17,Kentucky,SEC,599.0
+2026,regular,12,AP Top 25,18,USC,Big Ten,546.0
+2026,regular,12,AP Top 25,19,Arizona,Big 12,404.0
+2026,regular,12,AP Top 25,20,Houston,Big 12,365.0
+2026,regular,12,AP Top 25,21,Louisville,ACC,357.0
+2026,regular,12,AP Top 25,22,Liberty,Conference USA,183.0
+2026,regular,12,AP Top 25,23,Florida,SEC,173.0
+2026,regular,12,AP Top 25,24,Memphis,American Athletic,138.0
+2026,regular,12,AP Top 25,25,Ole Miss,SEC,103.0
+2026,regular,12,Playoff Committee Rankings,1,Georgia,SEC,0.0
+2026,regular,12,Playoff Committee Rankings,2,Utah,Big 12,0.0
+2026,regular,12,Playoff Committee Rankings,3,Alabama,SEC,0.0
+2026,regular,12,Playoff Committee Rankings,4,UCLA,Big Ten,0.0
+2026,regular,12,Playoff Committee Rankings,5,Texas,SEC,0.0
+2026,regular,12,Playoff Committee Rankings,6,Notre Dame,FBS Independents,0.0
+2026,regular,12,Playoff Committee Rankings,7,Miami,ACC,0.0
+2026,regular,12,Playoff Committee Rankings,8,Indiana,Big Ten,0.0
+2026,regular,12,Playoff Committee Rankings,9,Tennessee,SEC,0.0
+2026,regular,12,Playoff Committee Rankings,10,BYU,Big 12,0.0
+2026,regular,12,Playoff Committee Rankings,11,Wake Forest,ACC,0.0
+2026,regular,12,Playoff Committee Rankings,12,Texas Tech,Big 12,0.0
+2026,regular,12,Playoff Committee Rankings,13,Oregon,Big Ten,0.0
+2026,regular,12,Playoff Committee Rankings,14,Ohio State,Big Ten,0.0
+2026,regular,12,Playoff Committee Rankings,15,Iowa,Big Ten,0.0
+2026,regular,12,Playoff Committee Rankings,16,Kentucky,SEC,0.0
+2026,regular,12,Playoff Committee Rankings,17,Boise State,Pac-12,0.0
+2026,regular,12,Playoff Committee Rankings,18,USC,Big Ten,0.0
+2026,regular,12,Playoff Committee Rankings,19,Arizona,Big 12,0.0
+2026,regular,12,Playoff Committee Rankings,20,Houston,Big 12,0.0
+2026,regular,12,Playoff Committee Rankings,21,South Carolina,SEC,0.0
+2026,regular,12,Playoff Committee Rankings,22,Oklahoma,SEC,0.0
+2026,regular,12,Playoff Committee Rankings,23,Louisville,ACC,0.0
+2026,regular,12,Playoff Committee Rankings,24,Florida,SEC,0.0
+2026,regular,12,Playoff Committee Rankings,25,Ole Miss,SEC,0.0
 2026,regular,13,Coaches Poll,1,Georgia,SEC,1811.0
 2026,regular,13,Coaches Poll,2,Utah,Big 12,1755.0
 2026,regular,13,Coaches Poll,3,Notre Dame,FBS Independents,1668.0
