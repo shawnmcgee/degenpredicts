@@ -3763,3 +3763,7 @@ pulled_at,date,game_id,side,team,goalie,goalie_id,status,matched_by
 2026-12-22T20:26:13+00:00,2026-12-22,2026020600,a,VGK,Carter Hart,8479394,projected,name
 2026-12-22T20:26:13+00:00,2026-12-22,2026020599,h,SEA,Philipp Grubauer,8475831,likely,name
 2026-12-22T20:26:13+00:00,2026-12-22,2026020599,a,SJS,Alex Nedeljkovic,8477968,confirmed,name
+2026-12-23T01:45:02+00:00,2026-12-22,2026020600,h,ANA,Ville Husso,8478024,confirmed,name
+2026-12-23T01:45:02+00:00,2026-12-22,2026020600,a,VGK,Carter Hart,8479394,projected,name
+2026-12-23T01:45:02+00:00,2026-12-22,2026020599,h,SEA,Philipp Grubauer,8475831,likely,name
+2026-12-23T01:45:02+00:00,2026-12-22,2026020599,a,SJS,Alex Nedeljkovic,8477968,confirmed,name
