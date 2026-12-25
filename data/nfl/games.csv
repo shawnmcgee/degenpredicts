@@ -4870,11 +4870,12 @@ game_id,season,week,season_type,playoff_round,date,tip_et,kickoff_utc,start_time
 2026_16_TEN_LV,2026,16,REG,0,2026-12-27,"Sun Dec 27, 4:05 PM",2026-12-27T16:05:00-05:00,False,Sunday,LV,TEN,,,,,False,False,AFC West,AFC South,7.0,7.0,dome,grass,,,VEG00,Fernando Mendoza,Cam Ward,False
 2026_16_NYG_DET,2026,16,REG,0,2026-12-28,"Mon Dec 28, 8:15 PM",2026-12-28T20:15:00-05:00,False,Monday,DET,NYG,,,,,False,False,NFC North,NFC East,8.0,8.0,dome,fieldturf,,,DET00,Jared Goff,J.J. McCarthy,False
 2026_17_BAL_CIN,2026,17,REG,0,2026-12-31,"Thu Dec 31, 8:15 PM",2026-12-31T20:15:00-05:00,False,Thursday,CIN,BAL,,,,,False,True,AFC North,AFC North,4.0,4.0,outdoors,fieldturf,,,CIN00,Joe Burrow,Jacoby Brissett,False
+2026_17_KC_LAC,2026,17,REG,0,2027-01-02,"Sat Jan 02, 8:00 PM",2027-01-02T20:00:00-05:00,False,Saturday,LAC,KC,,,,,False,True,AFC West,AFC West,7.0,7.0,dome,matrixturf,,,LAX01,Justin Herbert,Patrick Mahomes,False
+2026_17_WAS_JAX,2026,17,REG,0,2027-01-02,"Sat Jan 02, 4:30 PM",2027-01-02T16:30:00-05:00,False,Saturday,JAX,WAS,,,,,False,False,AFC South,NFC East,7.0,7.0,outdoors,grass,,,JAX00,Trevor Lawrence,Jayden Daniels,False
 2026_17_BUF_MIA,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,MIA,BUF,,,,,False,True,AFC East,AFC East,7.0,9.0,outdoors,grass,,,MIA00,Kyle McCord,Josh Allen,False
 2026_17_DEN_NE,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,NE,DEN,,,,,False,False,AFC East,AFC West,7.0,9.0,outdoors,fieldturf,,,BOS00,Tommy DeVito,Bo Nix,False
 2026_17_DET_CHI,2026,17,REG,0,2027-01-03,"Sun Jan 03, 4:25 PM",2027-01-03T16:25:00-05:00,False,Sunday,CHI,DET,,,,,False,True,NFC North,NFC North,9.0,6.0,outdoors,grass,,,CHI98,Caleb Williams,Jared Goff,False
 2026_17_IND_CLE,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,CLE,IND,,,,,False,False,AFC North,AFC South,7.0,7.0,outdoors,grass,,,CLE00,Shedeur Sanders,Anthony Richardson,False
-2026_17_KC_LAC,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,LAC,KC,,,,,False,True,AFC West,AFC West,7.0,7.0,dome,matrixturf,,,LAX01,Justin Herbert,Patrick Mahomes,False
 2026_17_LA_TB,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,TB,LA,,,,,False,False,NFC South,NFC West,7.0,9.0,outdoors,grass,,,TAM00,Baker Mayfield,Matthew Stafford,False
 2026_17_LV_ARI,2026,17,REG,0,2027-01-03,"Sun Jan 03, 4:05 PM",2027-01-03T16:05:00-05:00,False,Sunday,ARI,LV,,,,,False,False,NFC West,AFC West,7.0,7.0,,grass,,,PHO00,Kedon Slovis,Fernando Mendoza,False
 2026_17_MIN_NYJ,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,NYJ,MIN,,,,,False,False,AFC East,NFC North,7.0,7.0,outdoors,fieldturf,,,NYC01,Geno Smith,Kirk Cousins,False
@@ -4883,7 +4884,6 @@ game_id,season,week,season_type,playoff_round,date,tip_et,kickoff_utc,start_time
 2026_17_PHI_SF,2026,17,REG,0,2027-01-03,"Sun Jan 03, 8:20 PM",2027-01-03T20:20:00-05:00,False,Sunday,SF,PHI,,,,,False,False,NFC West,NFC East,7.0,10.0,outdoors,grass,,,SFO01,Brock Purdy,Joe Milton III,False
 2026_17_PIT_TEN,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,TEN,PIT,,,,,False,False,AFC South,AFC North,7.0,7.0,outdoors,grass,,,NAS00,Cam Ward,Will Howard,False
 2026_17_SEA_CAR,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,CAR,SEA,,,,,False,False,NFC South,NFC West,7.0,9.0,outdoors,grass,,,CAR00,Bryce Young,Sam Darnold,False
-2026_17_WAS_JAX,2026,17,REG,0,2027-01-03,"Sun Jan 03, 1:00 PM",2027-01-03T13:00:00-05:00,False,Sunday,JAX,WAS,,,,,False,False,AFC South,NFC East,7.0,7.0,outdoors,grass,,,JAX00,Trevor Lawrence,Jayden Daniels,False
 2026_17_HOU_GB,2026,17,REG,0,2027-01-04,"Mon Jan 04, 8:15 PM",2027-01-04T20:15:00-05:00,False,Monday,GB,HOU,,,,,False,False,NFC North,AFC South,10.0,11.0,outdoors,grass,,,GNB00,Jordan Love,C.J. Stroud,False
 2026_18_ATL_CAR,2026,18,REG,0,2027-01-10,"Sun Jan 10, 1:00 PM",2027-01-10T13:00:00-05:00,False,Sunday,CAR,ATL,,,,,False,True,NFC South,NFC South,7.0,7.0,outdoors,grass,,,CAR00,,,False
 2026_18_CHI_MIN,2026,18,REG,0,2027-01-10,"Sun Jan 10, 1:00 PM",2027-01-10T13:00:00-05:00,False,Sunday,MIN,CHI,,,,,False,True,NFC North,NFC North,7.0,7.0,dome,sportturf,,,MIN01,,,False
