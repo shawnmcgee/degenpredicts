@@ -29646,8 +29646,8 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401874413,2026,1,postseason,2026-12-23,False,"Wed Dec 23, 5:30 PM",Air Force,UTSA,31.0,7.0,38.0,24.0,True,False,Mountain West,American Athletic,True,2026-12-23T17:30:00-05:00,Wed,fbs,fbs
 401874414,2026,1,postseason,2026-12-23,False,"Wed Dec 23, 9:00 PM",New Mexico,Liberty,34.0,20.0,54.0,14.0,True,False,Mountain West,Conference USA,True,2026-12-23T21:00:00-05:00,Wed,fbs,fbs
 401915245,2026,1,postseason,2026-12-23,False,"Wed Dec 23, 7:30 PM",Oregon State,Stanford,35.0,50.0,85.0,-15.0,True,False,Pac-12,ACC,True,2026-12-23T19:30:00-05:00,Wed,fbs,fbs
-401874415,2026,1,postseason,2026-12-24,False,"Thu Dec 24, 2:30 PM",Tulane,Wyoming,,,,,True,False,American Athletic,Mountain West,False,2026-12-24T14:30:00-05:00,Thu,fbs,fbs
-401874416,2026,1,postseason,2026-12-24,False,"Thu Dec 24, 7:00 PM",UNLV,San Diego State,,,,,True,False,Mountain West,Pac-12,False,2026-12-24T19:00:00-05:00,Thu,fbs,fbs
+401874415,2026,1,postseason,2026-12-24,False,"Thu Dec 24, 2:30 PM",Tulane,Wyoming,26.0,34.0,60.0,-8.0,True,False,American Athletic,Mountain West,True,2026-12-24T14:30:00-05:00,Thu,fbs,fbs
+401874416,2026,1,postseason,2026-12-24,False,"Thu Dec 24, 7:00 PM",UNLV,San Diego State,47.0,25.0,72.0,22.0,True,False,Mountain West,Pac-12,True,2026-12-24T19:00:00-05:00,Thu,fbs,fbs
 401874417,2026,1,postseason,2026-12-26,False,"Sat Dec 26, 12:00 PM",Northwestern,Virginia,,,,,True,False,Big Ten,ACC,False,2026-12-26T12:00:00-05:00,Sat,fbs,fbs
 401874418,2026,1,postseason,2026-12-26,False,"Sat Dec 26, 2:00 PM",Pittsburgh,James Madison,,,,,True,False,ACC,Sun Belt,False,2026-12-26T14:00:00-05:00,Sat,fbs,fbs
 401874419,2026,1,postseason,2026-12-26,False,"Sat Dec 26, 3:30 PM",North Carolina,Illinois,,,,,True,False,ACC,Big Ten,False,2026-12-26T15:30:00-05:00,Sat,fbs,fbs
