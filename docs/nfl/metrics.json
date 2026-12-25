@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sport": "nfl",
   "break_even": 51.75,
   "venue": "kalshi_taker",
@@ -15,14 +15,14 @@
       "clv": null
     },
     "all_games": {
-      "n": 224,
+      "n": 225,
       "wins": 106,
-      "losses": 118,
+      "losses": 119,
       "pushes": 0,
-      "win_pct": 47.3,
+      "win_pct": 47.1,
       "units": 0.0,
       "roi": 0.0,
-      "clv": -0.43
+      "clv": -0.45
     },
     "last2weeks": {
       "n": 0,
@@ -34,18 +34,18 @@
       "roi": 0.0,
       "clv": null
     },
-    "mae": 10.52,
+    "mae": 10.5,
     "by_edge": [
       {
         "bucket": "0-1",
-        "n": 73,
+        "n": 74,
         "wins": 34,
-        "losses": 39,
+        "losses": 40,
         "pushes": 0,
-        "win_pct": 46.6,
+        "win_pct": 45.9,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.19
+        "clv": -0.27
       },
       {
         "bucket": "1-2",
@@ -105,11 +105,11 @@
       "clv": -0.38
     },
     "all_games": {
-      "n": 224,
+      "n": 225,
       "wins": 105,
-      "losses": 112,
+      "losses": 113,
       "pushes": 7,
-      "win_pct": 48.4,
+      "win_pct": 48.2,
       "units": 0.82,
       "roi": 52.8,
       "clv": -0.09
@@ -124,7 +124,7 @@
       "roi": 98.7,
       "clv": 0.0
     },
-    "mae": 9.33,
+    "mae": 9.3,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -161,11 +161,11 @@
       },
       {
         "bucket": "3-5",
-        "n": 33,
+        "n": 34,
         "wins": 16,
-        "losses": 16,
+        "losses": 17,
         "pushes": 1,
-        "win_pct": 50.0,
+        "win_pct": 48.5,
         "units": 0.0,
         "roi": 0.0,
         "clv": -0.24
@@ -324,6 +324,15 @@
     {
       "week": 15,
       "games": 16,
+      "total_units": 0.0,
+      "spread_units": 0.0,
+      "played": 0,
+      "cum_total": 0.0,
+      "cum_spread": 0.82
+    },
+    {
+      "week": 16,
+      "games": 1,
       "total_units": 0.0,
       "spread_units": 0.0,
       "played": 0,
