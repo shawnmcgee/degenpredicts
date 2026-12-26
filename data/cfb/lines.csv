@@ -13380,10 +13380,10 @@ game_id,season,week,date,home_team,away_team,spread_home,spread_open,total_line,
 401874298,2026,1,2026-12-19,Miami,Texas Tech,-8.5,-7.0,61.5,63.5,Bovada,2
 401874299,2026,1,2026-12-30,Utah,Miami,1.0,1.0,59.0,59.0,Bovada,1
 401874320,2026,1,2027-01-01,Notre Dame,Iowa,-10.0,-9.5,43.5,43.0,Bovada,2
-401874321,2026,1,2027-01-01,Wake Forest,Texas,3.0,3.0,50.5,51.0,Bovada,2
+401874321,2026,1,2027-01-01,Wake Forest,Texas,3.0,3.0,51.0,51.0,Bovada,2
 401874342,2026,1,2027-01-01,Georgia,BYU,-17.0,-17.0,50.0,48.5,Bovada,2
 401874395,2026,1,2027-01-02,LSU,Iowa State,-7.0,-6.5,52.5,52.0,Bovada,2
-401874396,2026,1,2026-12-31,UCLA,SMU,-4.5,-4.5,48.5,49.0,Bovada,2
+401874396,2026,1,2026-12-31,UCLA,SMU,-6.5,-4.5,48.5,49.0,Bovada,2
 401874403,2026,1,2026-12-15,Tulsa,Kennesaw State,-3.5,-8.0,56.5,55.0,Bovada,2
 401874404,2026,1,2026-12-15,North Texas,Buffalo,-13.5,-11.5,56.5,58.5,Bovada,2
 401874405,2026,1,2026-12-18,Florida Atlantic,UConn,1.0,4.0,68.5,65.5,Bovada,2
@@ -13398,20 +13398,20 @@ game_id,season,week,date,home_team,away_team,spread_home,spread_open,total_line,
 401874414,2026,1,2026-12-23,New Mexico,Liberty,2.0,2.5,45.5,42.0,Bovada,2
 401874415,2026,1,2026-12-24,Tulane,Wyoming,1.5,3.0,46.5,45.5,Bovada,2
 401874416,2026,1,2026-12-24,UNLV,San Diego State,-7.0,-3.0,50.5,52.0,Bovada,2
-401874417,2026,1,2026-12-26,Northwestern,Virginia,-1.5,1.0,44.0,42.5,Bovada,2
-401874418,2026,1,2026-12-26,Pittsburgh,James Madison,7.5,2.5,50.0,54.0,Bovada,2
-401874419,2026,1,2026-12-26,North Carolina,Illinois,-7.5,-3.5,46.5,48.5,Bovada,2
-401874420,2026,1,2026-12-26,Central Michigan,Marshall,4.5,2.0,44.0,50.0,Bovada,2
+401874417,2026,1,2026-12-26,Northwestern,Virginia,1.0,1.0,46.5,42.5,Bovada,2
+401874418,2026,1,2026-12-26,Pittsburgh,James Madison,10.0,2.5,49.0,54.0,Bovada,2
+401874419,2026,1,2026-12-26,North Carolina,Illinois,-7.5,-3.5,46.0,48.5,Bovada,2
+401874420,2026,1,2026-12-26,Central Michigan,Marshall,4.5,2.0,43.0,50.0,Bovada,2
 401874421,2026,1,2026-12-12,South Carolina State,Prairie View A&M,-7.0,-11.5,52.5,56.5,DraftKings,1
 401874422,2026,1,2026-12-26,UCF,Minnesota,-3.5,-3.5,41.5,41.5,Bovada,2
-401874423,2026,1,2026-12-28,Virginia Tech,Army,-1.5,-3.5,48.0,50.5,Bovada,2
+401874423,2026,1,2026-12-28,Virginia Tech,Army,-1.5,-3.5,46.5,50.5,Bovada,2
 401874424,2026,1,2026-12-29,South Carolina,East Carolina,-14.5,-12.5,47.0,45.5,Bovada,2
 401874425,2026,1,2026-12-29,Clemson,Oklahoma State,-2.5,-1.0,51.5,51.0,Bovada,2
 401874426,2026,1,2026-12-29,Oregon,Houston,-3.5,-4.0,57.0,56.0,Bovada,2
 401874427,2026,1,2026-12-30,Auburn,Louisville,-7.5,-1.5,50.0,55.0,Bovada,2
 401874428,2026,1,2026-12-30,Kentucky,Penn State,-3.5,-3.0,45.0,46.5,Bovada,2
 401874429,2026,1,2026-12-31,Nebraska,Florida,3.0,2.5,47.0,47.0,Bovada,2
-401874430,2026,1,2026-12-31,Ole Miss,USC,1.0,-1.0,62.0,58.5,Bovada,2
+401874430,2026,1,2026-12-31,Ole Miss,USC,1.0,-1.0,62.5,58.5,Bovada,2
 401874431,2026,1,2026-12-31,Missouri,Baylor,-3.0,-7.0,42.5,48.0,Bovada,2
 401874432,2026,1,2027-01-02,Wisconsin,Oklahoma,3.0,5.0,37.5,37.5,Bovada,2
 401874433,2026,1,2027-01-02,Louisiana Tech,Memphis,8.0,-2.5,56.0,59.5,Bovada,2
