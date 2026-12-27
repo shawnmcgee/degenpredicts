@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "sport": "nfl",
   "break_even": 51.75,
   "venue": "kalshi_taker",
@@ -15,14 +15,14 @@
       "clv": null
     },
     "all_games": {
-      "n": 228,
+      "n": 230,
       "wins": 107,
-      "losses": 121,
+      "losses": 123,
       "pushes": 0,
-      "win_pct": 46.9,
+      "win_pct": 46.5,
       "units": 0.0,
       "roi": 0.0,
-      "clv": -0.49
+      "clv": -0.5
     },
     "last2weeks": {
       "n": 0,
@@ -34,7 +34,7 @@
       "roi": 0.0,
       "clv": null
     },
-    "mae": 10.46,
+    "mae": 10.48,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -49,14 +49,14 @@
       },
       {
         "bucket": "1-2",
-        "n": 72,
+        "n": 73,
         "wins": 32,
-        "losses": 40,
+        "losses": 41,
         "pushes": 0,
-        "win_pct": 44.4,
+        "win_pct": 43.8,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.44
+        "clv": -0.47
       },
       {
         "bucket": "2-3",
@@ -71,14 +71,14 @@
       },
       {
         "bucket": "3-5",
-        "n": 30,
+        "n": 31,
         "wins": 15,
-        "losses": 15,
+        "losses": 16,
         "pushes": 0,
-        "win_pct": 50.0,
+        "win_pct": 48.4,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.47
+        "clv": -0.52
       },
       {
         "bucket": "5-7",
@@ -105,11 +105,11 @@
       "clv": -0.38
     },
     "all_games": {
-      "n": 228,
+      "n": 230,
       "wins": 106,
-      "losses": 115,
+      "losses": 117,
       "pushes": 7,
-      "win_pct": 48.0,
+      "win_pct": 47.5,
       "units": 0.82,
       "roi": 52.8,
       "clv": -0.1
@@ -124,7 +124,7 @@
       "roi": 98.7,
       "clv": 0.0
     },
-    "mae": 9.21,
+    "mae": 9.23,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -150,14 +150,14 @@
       },
       {
         "bucket": "2-3",
-        "n": 59,
+        "n": 61,
         "wins": 25,
-        "losses": 31,
+        "losses": 33,
         "pushes": 3,
-        "win_pct": 44.6,
+        "win_pct": 43.1,
         "units": 0.0,
         "roi": 0.0,
-        "clv": 0.06
+        "clv": 0.03
       },
       {
         "bucket": "3-5",
@@ -332,7 +332,7 @@
     },
     {
       "week": 16,
-      "games": 4,
+      "games": 6,
       "total_units": 0.0,
       "spread_units": 0.0,
       "played": 0,
