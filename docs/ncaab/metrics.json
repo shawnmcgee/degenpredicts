@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "sport": "ncaab",
   "break_even": 52.38,
   "spreads": {
@@ -22,11 +22,11 @@
       "clv": 0.11
     },
     "last7": {
-      "n": 228,
-      "wins": 106,
-      "losses": 122,
+      "n": 154,
+      "wins": 70,
+      "losses": 84,
       "pushes": 0,
-      "win_pct": 46.5
+      "win_pct": 45.5
     },
     "mae": 9.42,
     "by_gap": [
@@ -84,11 +84,11 @@
       "clv": -0.15
     },
     "last7": {
-      "n": 228,
-      "wins": 125,
-      "losses": 103,
+      "n": 154,
+      "wins": 85,
+      "losses": 69,
       "pushes": 0,
-      "win_pct": 54.8
+      "win_pct": 55.2
     },
     "mae": 13.29,
     "by_gap": [
