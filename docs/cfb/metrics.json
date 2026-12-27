@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "break_even": 51.75,
   "venue": "kalshi_taker",
   "totals": {
@@ -14,25 +14,25 @@
       "clv": -1.04
     },
     "all_games": {
-      "n": 925,
-      "wins": 469,
-      "losses": 456,
+      "n": 930,
+      "wins": 471,
+      "losses": 459,
       "pushes": 0,
-      "win_pct": 50.7,
+      "win_pct": 50.6,
       "units": -8.86,
       "roi": -46.4,
-      "clv": -0.09
+      "clv": -0.1
     },
     "by_class": {
       "fbs": {
-        "n": 780,
-        "wins": 384,
-        "losses": 396,
+        "n": 785,
+        "wins": 386,
+        "losses": 399,
         "pushes": 0,
         "win_pct": 49.2,
         "units": -6.72,
         "roi": -45.9,
-        "clv": -0.18
+        "clv": -0.19
       },
       "fcs": {
         "n": 145,
@@ -55,29 +55,29 @@
       "roi": -47.7,
       "clv": -1.0
     },
-    "mae": 12.24,
+    "mae": 12.23,
     "by_edge": [
       {
         "bucket": "0-1",
-        "n": 286,
-        "wins": 139,
-        "losses": 147,
+        "n": 289,
+        "wins": 140,
+        "losses": 149,
         "pushes": 0,
-        "win_pct": 48.6,
+        "win_pct": 48.4,
         "units": 0.0,
         "roi": 0.0,
         "clv": -0.09
       },
       {
         "bucket": "1-2",
-        "n": 245,
-        "wins": 126,
-        "losses": 119,
+        "n": 247,
+        "wins": 127,
+        "losses": 120,
         "pushes": 0,
         "win_pct": 51.4,
         "units": 0.0,
         "roi": 0.0,
-        "clv": 0.0
+        "clv": -0.03
       },
       {
         "bucket": "2-3",
@@ -137,25 +137,25 @@
       "clv": -0.55
     },
     "all_games": {
-      "n": 925,
-      "wins": 457,
-      "losses": 451,
+      "n": 930,
+      "wins": 459,
+      "losses": 454,
       "pushes": 17,
       "win_pct": 50.3,
       "units": 1.62,
       "roi": 17.0,
-      "clv": 0.13
+      "clv": 0.12
     },
     "by_class": {
       "fbs": {
-        "n": 780,
-        "wins": 386,
-        "losses": 377,
+        "n": 785,
+        "wins": 388,
+        "losses": 380,
         "pushes": 17,
-        "win_pct": 50.6,
+        "win_pct": 50.5,
         "units": 2.79,
         "roi": 33.4,
-        "clv": 0.12
+        "clv": 0.11
       },
       "fcs": {
         "n": 145,
@@ -178,40 +178,40 @@
       "roi": 99.7,
       "clv": 0.33
     },
-    "mae": 11.71,
+    "mae": 11.72,
     "by_edge": [
       {
         "bucket": "0-1",
-        "n": 293,
+        "n": 295,
         "wins": 139,
-        "losses": 149,
+        "losses": 151,
         "pushes": 5,
-        "win_pct": 48.3,
+        "win_pct": 47.9,
         "units": 0.0,
         "roi": 0.0,
-        "clv": 0.17
+        "clv": 0.13
       },
       {
         "bucket": "1-2",
-        "n": 247,
-        "wins": 126,
+        "n": 248,
+        "wins": 127,
         "losses": 114,
         "pushes": 7,
-        "win_pct": 52.5,
+        "win_pct": 52.7,
         "units": 0.0,
         "roi": 0.0,
         "clv": 0.54
       },
       {
         "bucket": "2-3",
-        "n": 190,
-        "wins": 101,
+        "n": 191,
+        "wins": 102,
         "losses": 87,
         "pushes": 2,
-        "win_pct": 53.7,
+        "win_pct": 54.0,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.15
+        "clv": -0.16
       },
       {
         "bucket": "3-5",
@@ -226,14 +226,14 @@
       },
       {
         "bucket": "5-7",
-        "n": 28,
+        "n": 29,
         "wins": 10,
-        "losses": 18,
+        "losses": 19,
         "pushes": 0,
-        "win_pct": 35.7,
+        "win_pct": 34.5,
         "units": -0.85,
         "roi": -25.6,
-        "clv": 0.46
+        "clv": 0.54
       },
       {
         "bucket": "7-+",
@@ -251,7 +251,7 @@
   "by_week": [
     {
       "week": 1,
-      "games": 125,
+      "games": 130,
       "total_units": 0.0,
       "spread_units": 0.0,
       "played": 0,
@@ -385,6 +385,6 @@
       "cum_spread": 1.61
     }
   ],
-  "graded_games": 925,
+  "graded_games": 930,
   "fcs_games": 145
 }
