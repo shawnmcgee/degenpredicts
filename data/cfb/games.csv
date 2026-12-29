@@ -29654,7 +29654,7 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401874420,2026,1,postseason,2026-12-26,False,"Sat Dec 26, 5:30 PM",Central Michigan,Marshall,24.0,41.0,65.0,-17.0,True,False,Mid-American,Sun Belt,True,2026-12-26T17:30:00-05:00,Sat,fbs,fbs
 401874422,2026,1,postseason,2026-12-26,False,"Sat Dec 26, 7:30 PM",UCF,Minnesota,24.0,3.0,27.0,21.0,True,False,Big 12,Big Ten,True,2026-12-26T19:30:00-05:00,Sat,fbs,fbs
 401874423,2026,1,postseason,2026-12-28,False,"Mon Dec 28, 2:00 PM",Virginia Tech,Army,18.0,34.0,52.0,-16.0,True,False,ACC,American Athletic,True,2026-12-28T14:00:00-05:00,Mon,fbs,fbs
-401915453,2026,1,postseason,2026-12-28,False,"Mon Dec 28, 5:00 PM",Arizona,Duke,,,,,True,False,Big 12,ACC,False,2026-12-28T17:00:00-05:00,Mon,fbs,fbs
+401915453,2026,1,postseason,2026-12-28,False,"Mon Dec 28, 5:00 PM",Arizona,Duke,24.0,14.0,38.0,10.0,True,False,Big 12,ACC,True,2026-12-28T17:00:00-05:00,Mon,fbs,fbs
 401874424,2026,1,postseason,2026-12-29,False,"Tue Dec 29, 2:00 PM",South Carolina,East Carolina,,,,,True,False,SEC,American Athletic,False,2026-12-29T14:00:00-05:00,Tue,fbs,fbs
 401874425,2026,1,postseason,2026-12-29,False,"Tue Dec 29, 5:30 PM",Clemson,Oklahoma State,,,,,True,False,ACC,Big 12,False,2026-12-29T17:30:00-05:00,Tue,fbs,fbs
 401874426,2026,1,postseason,2026-12-29,False,"Tue Dec 29, 9:00 PM",Oregon,Houston,,,,,True,False,Big Ten,Big 12,False,2026-12-29T21:00:00-05:00,Tue,fbs,fbs
