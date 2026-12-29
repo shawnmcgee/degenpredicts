@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "sport": "nfl",
   "break_even": 51.75,
   "venue": "kalshi_taker",
@@ -15,14 +15,14 @@
       "clv": null
     },
     "all_games": {
-      "n": 239,
+      "n": 240,
       "wins": 110,
-      "losses": 129,
+      "losses": 130,
       "pushes": 0,
-      "win_pct": 46.0,
+      "win_pct": 45.8,
       "units": 0.0,
       "roi": 0.0,
-      "clv": -0.48
+      "clv": -0.47
     },
     "last2weeks": {
       "n": 0,
@@ -34,7 +34,7 @@
       "roi": 0.0,
       "clv": null
     },
-    "mae": 10.49,
+    "mae": 10.55,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -60,14 +60,14 @@
       },
       {
         "bucket": "2-3",
-        "n": 46,
+        "n": 47,
         "wins": 24,
-        "losses": 22,
+        "losses": 23,
         "pushes": 0,
-        "win_pct": 52.2,
+        "win_pct": 51.1,
         "units": 0.0,
         "roi": 0.0,
-        "clv": -0.63
+        "clv": -0.6
       },
       {
         "bucket": "3-5",
@@ -105,14 +105,14 @@
       "clv": -0.38
     },
     "all_games": {
-      "n": 239,
+      "n": 240,
       "wins": 113,
       "losses": 118,
-      "pushes": 8,
+      "pushes": 9,
       "win_pct": 48.9,
       "units": 0.82,
       "roi": 52.8,
-      "clv": -0.11
+      "clv": -0.1
     },
     "last2weeks": {
       "n": 2,
@@ -124,7 +124,7 @@
       "roi": 98.7,
       "clv": 0.0
     },
-    "mae": 9.27,
+    "mae": 9.23,
     "by_edge": [
       {
         "bucket": "0-1",
@@ -150,14 +150,14 @@
       },
       {
         "bucket": "2-3",
-        "n": 63,
+        "n": 64,
         "wins": 27,
         "losses": 33,
-        "pushes": 3,
+        "pushes": 4,
         "win_pct": 45.0,
         "units": 0.0,
         "roi": 0.0,
-        "clv": 0.02
+        "clv": 0.04
       },
       {
         "bucket": "3-5",
@@ -332,7 +332,7 @@
     },
     {
       "week": 16,
-      "games": 15,
+      "games": 16,
       "total_units": 0.0,
       "spread_units": 0.0,
       "played": 0,
