@@ -316,12 +316,12 @@ OKC,3133626,Kenrich Williams,34,G
 UTA,4684682,Jonas Aidoo,13,C
 UTA,4873138,Ace Bailey,19,G
 UTA,4277919,Mo Bamba,44,C
-UTA,4683736,Kobe Bufkin,0,G
 UTA,4683766,Isaiah Collier,8,G
 UTA,4684793,Kyle Filipowski,2,F
 UTA,4433627,Keyonte George,3,G
 UTA,4432811,Josh Green,5,G
 UTA,4397077,Jaxson Hayes,11,C
+UTA,4590360,Chucky Hepburn,,G
 UTA,4433618,Harrison Ingram,0,F
 UTA,4277961,Jaren Jackson Jr.,20,F
 UTA,4066336,Lauri Markkanen,23,F
@@ -335,14 +335,16 @@ WAS,4278129,Deandre Ayton,8,C
 WAS,4845374,Bub Carrington,7,G
 WAS,4432907,Justin Champagnie,9,F
 WAS,5104155,Bilal Coulibaly,0,G
-WAS,6583,Anthony Davis,23,F
 WAS,5142718,AJ Dybantsa,4,F
 WAS,5174563,Kyshawn George,18,F
 WAS,2581184,Anthony Gill,16,F
+WAS,6589,Draymond Green,23,F
 WAS,5238230,Tre Johnson,12,G
 WAS,4432819,Tre Mann,1,G
 WAS,6609,Khris Middleton,22,F
+WAS,4432171,Moses Moody,4,G
 WAS,5105841,Felix Okpara,34,F
+WAS,3102531,Kristaps Porzingis,,C
 WAS,5144126,Will Riley,27,G
 WAS,5160992,Alex Sarr,20,C
 WAS,5106708,John Ukomadu,14,F
@@ -433,7 +435,6 @@ CHI,2990984,Buddy Hield,7,G
 CHI,4395626,Tre Jones,30,G
 CHI,5044385,Leonard Miller,11,F
 CHI,4432822,Isaac Okoro,35,F
-CHI,4397689,Drew Peterson,13,F
 CHI,2595516,Norman Powell,24,G
 CHI,4898010,Jaylin Sellers,22,G
 CHI,4397189,Jalen Smith,25,F
@@ -514,17 +515,15 @@ GSW,4397886,Charles Bassey,28,C
 GSW,6430,Jimmy Butler III,10,F
 GSW,4433149,LJ Cryer,18,G
 GSW,3975,Stephen Curry,30,G
-GSW,6589,Draymond Green,23,F
+GSW,6583,Anthony Davis,,F
 GSW,3213,Al Horford,20,C
 GSW,4703396,Graham Ike,45,F
 GSW,5175737,Yaxel Lendeborg,1,F
 GSW,4897449,Malevy Leons,33,F
 GSW,4066436,De'Anthony Melton,8,G
-GSW,4432171,Moses Moody,4,G
 GSW,2990969,Georges Niang,32,F
 GSW,3134903,Gary Payton II,0,G
 GSW,4709138,Brandin Podziemski,2,G
-GSW,3102531,Kristaps Porzingis,7,C
 GSW,4897262,Will Richard,3,G
 GSW,4997536,Gui Santos,15,F
 GSW,4397040,Brandon Williams,12,G
