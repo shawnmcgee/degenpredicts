@@ -29659,7 +29659,7 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401874425,2026,1,postseason,2026-12-29,False,"Tue Dec 29, 5:30 PM",Clemson,Oklahoma State,21.0,44.0,65.0,-23.0,True,False,ACC,Big 12,True,2026-12-29T17:30:00-05:00,Tue,fbs,fbs
 401874426,2026,1,postseason,2026-12-29,False,"Tue Dec 29, 9:00 PM",Oregon,Houston,38.0,16.0,54.0,22.0,True,False,Big Ten,Big 12,True,2026-12-29T21:00:00-05:00,Tue,fbs,fbs
 401874299,2026,1,postseason,2026-12-30,False,"Wed Dec 30, 7:30 PM",Utah,Miami,,,,,True,False,Big 12,ACC,False,2026-12-30T19:30:00-05:00,Wed,fbs,fbs
-401874427,2026,1,postseason,2026-12-30,False,"Wed Dec 30, 11:30 AM",Auburn,Louisville,,,,,True,False,SEC,ACC,False,2026-12-30T11:30:00-05:00,Wed,fbs,fbs
+401874427,2026,1,postseason,2026-12-30,False,"Wed Dec 30, 11:30 AM",Auburn,Louisville,61.0,17.0,78.0,44.0,True,False,SEC,ACC,True,2026-12-30T11:30:00-05:00,Wed,fbs,fbs
 401874428,2026,1,postseason,2026-12-30,False,"Wed Dec 30, 3:00 PM",Kentucky,Penn State,,,,,True,False,SEC,Big Ten,False,2026-12-30T15:00:00-05:00,Wed,fbs,fbs
 401874396,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 2:00 PM",UCLA,SMU,,,,,True,False,Big Ten,ACC,False,2026-12-31T14:00:00-05:00,Thu,fbs,fbs
 401874429,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 12:00 PM",Nebraska,Florida,,,,,True,False,Big Ten,SEC,False,2026-12-31T12:00:00-05:00,Thu,fbs,fbs
