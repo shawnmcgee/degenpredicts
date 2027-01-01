@@ -4073,3 +4073,15 @@ pulled_at,date,game_id,side,team,goalie,goalie_id,status,matched_by
 2026-12-31T20:55:59+00:00,2027-01-01,2026020652,a,NJD,Connor Hellebuyck,8476945,projected,name
 2026-12-31T20:55:59+00:00,2027-01-01,2026020654,h,PIT,Arturs Silovs,8481668,projected,name
 2026-12-31T20:55:59+00:00,2027-01-01,2026020654,a,MIN,Jesper Wallstedt,8482661,confirmed,name
+2027-01-01T02:08:27+00:00,2026-12-31,2026020649,h,DAL,Casey DeSmith,8479193,confirmed,name
+2027-01-01T02:08:27+00:00,2026-12-31,2026020649,a,NYR,Joonas Korpisalo,8476914,confirmed,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020650,h,NSH,Juuse Saros,8477424,projected,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020650,a,FLA,Jacob Markstrom,8474593,projected,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020651,h,CHI,Spencer Knight,8481519,projected,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020651,a,BOS,Michael DiPietro,8480022,projected,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020653,h,SJS,Alex Nedeljkovic,8477968,projected,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020653,a,PHI,Joseph Woll,8479361,projected,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020652,h,ANA,Laurent Brossoit,8476316,confirmed,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020652,a,NJD,Connor Hellebuyck,8476945,projected,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020654,h,PIT,Arturs Silovs,8481668,projected,name
+2027-01-01T02:08:27+00:00,2027-01-01,2026020654,a,MIN,Jesper Wallstedt,8482661,confirmed,name
