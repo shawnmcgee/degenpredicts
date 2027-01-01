@@ -29661,10 +29661,10 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401874299,2026,1,postseason,2026-12-30,False,"Wed Dec 30, 7:30 PM",Utah,Miami,35.0,18.0,53.0,17.0,True,False,Big 12,ACC,True,2026-12-30T19:30:00-05:00,Wed,fbs,fbs
 401874427,2026,1,postseason,2026-12-30,False,"Wed Dec 30, 11:30 AM",Auburn,Louisville,61.0,17.0,78.0,44.0,True,False,SEC,ACC,True,2026-12-30T11:30:00-05:00,Wed,fbs,fbs
 401874428,2026,1,postseason,2026-12-30,False,"Wed Dec 30, 3:00 PM",Kentucky,Penn State,20.0,27.0,47.0,-7.0,True,False,SEC,Big Ten,True,2026-12-30T15:00:00-05:00,Wed,fbs,fbs
-401874396,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 2:00 PM",UCLA,SMU,,,,,True,False,Big Ten,ACC,False,2026-12-31T14:00:00-05:00,Thu,fbs,fbs
-401874429,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 12:00 PM",Nebraska,Florida,,,,,True,False,Big Ten,SEC,False,2026-12-31T12:00:00-05:00,Thu,fbs,fbs
-401874430,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 3:45 PM",Ole Miss,USC,,,,,True,False,SEC,Big Ten,False,2026-12-31T15:45:00-05:00,Thu,fbs,fbs
-401874431,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 7:30 PM",Missouri,Baylor,,,,,True,False,SEC,Big 12,False,2026-12-31T19:30:00-05:00,Thu,fbs,fbs
+401874396,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 2:00 PM",UCLA,SMU,30.0,0.0,30.0,30.0,True,False,Big Ten,ACC,True,2026-12-31T14:00:00-05:00,Thu,fbs,fbs
+401874429,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 12:00 PM",Nebraska,Florida,22.0,18.0,40.0,4.0,True,False,Big Ten,SEC,True,2026-12-31T12:00:00-05:00,Thu,fbs,fbs
+401874430,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 3:45 PM",Ole Miss,USC,35.0,24.0,59.0,11.0,True,False,SEC,Big Ten,True,2026-12-31T15:45:00-05:00,Thu,fbs,fbs
+401874431,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 7:30 PM",Missouri,Baylor,31.0,28.0,59.0,3.0,True,False,SEC,Big 12,True,2026-12-31T19:30:00-05:00,Thu,fbs,fbs
 401874320,2026,1,postseason,2027-01-01,False,"Fri Jan 01, 12:00 PM",Notre Dame,Iowa,,,,,True,False,FBS Independents,Big Ten,False,2027-01-01T12:00:00-05:00,Fri,fbs,fbs
 401874321,2026,1,postseason,2027-01-01,False,"Fri Jan 01, 8:00 PM",Wake Forest,Texas,,,,,True,False,ACC,SEC,False,2027-01-01T20:00:00-05:00,Fri,fbs,fbs
 401874342,2026,1,postseason,2027-01-01,False,"Fri Jan 01, 4:00 PM",Georgia,BYU,,,,,True,False,SEC,Big 12,False,2027-01-01T16:00:00-05:00,Fri,fbs,fbs
