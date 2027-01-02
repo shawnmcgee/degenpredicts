@@ -29666,9 +29666,10 @@ game_id,season,week,season_type,date,start_time_tbd,tip_et,home_team,away_team,h
 401874430,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 3:45 PM",Ole Miss,USC,35.0,24.0,59.0,11.0,True,False,SEC,Big Ten,True,2026-12-31T15:45:00-05:00,Thu,fbs,fbs
 401874431,2026,1,postseason,2026-12-31,False,"Thu Dec 31, 7:30 PM",Missouri,Baylor,31.0,28.0,59.0,3.0,True,False,SEC,Big 12,True,2026-12-31T19:30:00-05:00,Thu,fbs,fbs
 401874320,2026,1,postseason,2027-01-01,False,"Fri Jan 01, 12:00 PM",Notre Dame,Iowa,34.0,21.0,55.0,13.0,True,False,FBS Independents,Big Ten,True,2027-01-01T12:00:00-05:00,Fri,fbs,fbs
-401874342,2026,1,postseason,2027-01-01,False,"Fri Jan 01, 4:00 PM",Georgia,BYU,,,,,True,False,SEC,Big 12,False,2027-01-01T16:00:00-05:00,Fri,fbs,fbs
+401874342,2026,1,postseason,2027-01-01,False,"Fri Jan 01, 4:00 PM",Georgia,BYU,31.0,15.0,46.0,16.0,True,False,SEC,Big 12,True,2027-01-01T16:00:00-05:00,Fri,fbs,fbs
 401874321,2026,1,postseason,2027-01-02,False,"Sat Jan 02, 4:00 PM",Wake Forest,Texas,,,,,True,False,ACC,SEC,False,2027-01-02T16:00:00-05:00,Sat,fbs,fbs
 401874395,2026,1,postseason,2027-01-02,False,"Sat Jan 02, 7:30 PM",LSU,Iowa State,,,,,True,False,SEC,Big 12,False,2027-01-02T19:30:00-05:00,Sat,fbs,fbs
 401874432,2026,1,postseason,2027-01-02,False,"Sat Jan 02, 12:00 PM",Wisconsin,Oklahoma,,,,,True,False,Big Ten,SEC,False,2027-01-02T12:00:00-05:00,Sat,fbs,fbs
-401874433,2026,1,postseason,2027-01-02,False,"Sat Jan 02, 3:30 PM",Louisiana Tech,Memphis,,,,,True,False,Sun Belt,American Athletic,False,2027-01-02T15:30:00-05:00,Sat,fbs,fbs
+401874433,2026,1,postseason,2027-01-02,False,"Sat Jan 02, 4:00 PM",Louisiana Tech,Memphis,,,,,True,False,Sun Belt,American Athletic,False,2027-01-02T16:00:00-05:00,Sat,fbs,fbs
 401923399,2026,1,postseason,2027-01-02,False,"Sat Jan 02, 4:30 PM",North Dakota State,Ohio,,,,,True,False,Mountain West,Mid-American,False,2027-01-02T16:30:00-05:00,Sat,fbs,fbs
+401874301,2026,1,postseason,2027-01-15,False,"Fri Jan 15, 7:30 PM",Utah,Notre Dame,,,,,True,False,Big 12,FBS Independents,False,2027-01-15T19:30:00-05:00,Fri,fbs,fbs
