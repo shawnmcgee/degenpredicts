@@ -13414,12 +13414,12 @@ game_id,season,week,date,home_team,away_team,spread_home,spread_open,total_line,
 401874429,2026,1,2026-12-31,Nebraska,Florida,1.0,2.5,48.5,47.0,Bovada,2
 401874430,2026,1,2026-12-31,Ole Miss,USC,-7.5,-1.0,71.5,58.5,Bovada,2
 401874431,2026,1,2026-12-31,Missouri,Baylor,-3.5,-7.0,45.5,48.0,Bovada,2
-401874432,2026,1,2027-01-02,Wisconsin,Oklahoma,1.5,5.0,38.5,37.5,Bovada,2
-401874433,2026,1,2027-01-02,Louisiana Tech,Memphis,14.0,-2.5,54.5,59.5,Bovada,2
+401874432,2026,1,2027-01-02,Wisconsin,Oklahoma,-3.5,5.0,39.0,37.5,Bovada,2
+401874433,2026,1,2027-01-02,Louisiana Tech,Memphis,14.5,-2.5,52.5,59.5,Bovada,2
 401915245,2026,1,2026-12-23,Oregon State,Stanford,-1.5,-1.5,65.5,66.0,Bovada,2
 401915453,2026,1,2026-12-28,Arizona,Duke,-12.5,-5.5,50.5,51.0,Bovada,2
-401923399,2026,1,2027-01-02,North Dakota State,Ohio,-10.0,-10.0,44.0,44.5,Bovada,2
+401923399,2026,1,2027-01-02,North Dakota State,Ohio,-7.0,-10.0,43.0,44.5,Bovada,2
 401932016,2026,1,2026-12-16,Fresno State,South Alabama,-3.0,-6.0,54.5,55.5,Bovada,2
-401934117,2026,1,2027-01-11,Montana State,South Dakota State,1.5,-1.5,52.5,50.5,DraftKings,1
+401934117,2026,1,2027-01-11,Montana State,South Dakota State,1.5,-1.5,54.5,50.5,DraftKings,1
 401935634,2026,1,2026-12-19,South Dakota State,South Dakota,-12.5,-11.5,57.5,54.5,DraftKings,1
 401935635,2026,1,2026-12-19,Montana State,Stephen F. Austin,-9.5,-8.5,62.5,58.5,DraftKings,1
